@@ -1,0 +1,8 @@
+<Project>
+    <PropertyGroup>
+        <!-- Copy this file to Directory.Build.props and edit the paths. -->
+        <!-- MegaDot is only needed when PckPacker skips unsupported scene files. -->
+        <GodotPath>C:\megadot\MegaDot_v4.5.1-stable_mono_win64.exe</GodotPath>
+        <Sts2Path>D:\SteamLibrary\steamapps\common\Slay the Spire 2</Sts2Path>
+    </PropertyGroup>
+</Project>
