@@ -6,7 +6,7 @@ Last updated: 2026-11-28
 
 - GitHub: `https://github.com/miku-la/st2`
 - Branch: `main`
-- Latest code commit: `0e8bac9`
+- Latest code commit: `e1e02c5`
 - Git identity for this repo: `miku-la <361916887+miku-la@users.noreply.github.com>`
 
 ## Current status
@@ -59,6 +59,21 @@ Last updated: 2026-11-28
   BaseLib 3.4.8 and MyCharMod then loaded normally.
 - If the error reappears, check for a RitsuLib-dependent mod that references an
   old `sts2` API before blaming MyCharMod.
+
+## Distribution / copyright status (2026-11-28)
+
+- The six Chrono Ark-derived card images are **not tracked by Git**. They remain
+  on the local disk under `MyCharMod/images/card_portraits/` only so the local
+  test build keeps the sword/shield icons.
+- The image paths are listed in `.gitignore`; `reference/` is ignored entirely.
+- Git history was rewritten to remove the six image blobs from all reachable
+  commits, and `main` was force-pushed. The public tree no longer contains them.
+- GitHub may retain unreachable old blobs in its backend cache; for complete
+  removal, delete and recreate the remote repository.
+- Do **not** upload the current local `.pck` to the Steam Workshop: it still
+  contains the local test art. Rebuild a public package after replacing those
+  images with original/licensed art.
+- See `docs/DISTRIBUTION.md`.
 
 ## Known issues / decisions
 
