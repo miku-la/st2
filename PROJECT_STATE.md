@@ -73,6 +73,9 @@ Last updated: 2026-11-28
 - Do **not** upload the current local `.pck` to the Steam Workshop: it still
   contains the local test art. Rebuild a public package after replacing those
   images with original/licensed art.
+- Public distribution policy: third-party Chrono Ark art is kept local only.
+  "Other mods do it" is not a license; a public GitHub/Workshop release needs
+  original, commissioned, CC0, or explicitly permitted art.
 - See `docs/DISTRIBUTION.md`.
 
 ## Known issues / decisions
@@ -95,9 +98,10 @@ Last updated: 2026-11-28
    - still to verify: play both Strike and Defend, upgrade them, end a turn,
      save and reload.
 2. Record the test result in this file.
-3. Replace placeholder art/localization.
-4. Bump `MyCharMod.json` version before a public release.
-5. Upload the release files to the Steam Workshop.
+3. Replace placeholder/local-only art with original or licensed art.
+4. Build a clean public PCK and test a clean install.
+5. Bump `MyCharMod.json` version before a public release.
+6. Upload the release files to the Steam Workshop.
 
 ## How to use this file
 

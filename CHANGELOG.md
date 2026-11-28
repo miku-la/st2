@@ -4,9 +4,14 @@
 
 - Initial `MyCharMod` character scaffold.
 - Added English character and Architect localization placeholders.
+- Added custom `MyCharModStrike` / `MyCharModDefend` cards with a 4/4 starting deck.
+- Added Chinese and English card localization.
+- Added local Chrono Ark basic attack/protect art for personal testing.
+- Verified game launch, character run start, and custom card icon loading.
 - Added PCK packing through `BSchneppe.StS2.PckPacker`.
 - Added local `dist/` output for inspection and upload.
-- Added testing and publishing notes.
+- Added testing, publishing, and distribution/copyright notes.
+- Removed third-party card art from the public Git history; it remains local-only.
 
 ## Release format
 
