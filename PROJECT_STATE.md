@@ -6,7 +6,7 @@ Last updated: 2026-11-28
 
 - GitHub: `https://github.com/miku-la/st2`
 - Branch: `main`
-- Latest commit: `faab7d8`
+- Latest code commit: `0e8bac9`
 - Git identity for this repo: `miku-la <361916887+miku-la@users.noreply.github.com>`
 
 ## Current status
@@ -20,8 +20,10 @@ Last updated: 2026-11-28
 - The custom cards use Chrono Ark's Basic Attack / Basic Protect icon art
   (`DefultSkill_0_0` / `DefultSkill_2_0`), copied into
   `MyCharMod/images/card_portraits/` and its `big/` and `beta/` variants.
-- In-game verification is **not yet confirmed** in this file. Update this section
-  after the first successful character-select/combat test.
+- In-game verification: the game launches, the MyCharMod character can start a
+  run, and the custom Strike/Defend cards load with the Chrono Ark sword/shield
+  icons (verified 2026-11-28). Full combat and save/reload testing is still
+  pending.
 
 ## Toolchain
 
@@ -46,17 +48,17 @@ Last updated: 2026-11-28
 - Assets are not committed to GitHub because the artwork belongs to Chrono Ark
   and its rights holders.
 
-## Current blocker (2026-11-28)
+## Resolved startup blocker (2026-11-28)
 
-- The game is on the Steam `public-beta` branch and reports `v0.114.0`.
-- BaseLib `3.4.8` (current latest release) fails during `LatePostInit` with
+- Symptom: the game aborted at startup with
   `TypeLoadException: MegaCrit.Sts2.Core.Models.Powers.FreeCardPower`.
-- The failure is inside `BaseLib.Patches.PostModInitPatch`, after MyCharMod has
-  initialized. It is a BaseLib/game-branch mismatch, not a MyCharMod card error.
-- Short-term testing plan: switch Steam beta participation to `None` (main
-  branch), rebuild/publish against that game assembly, then test.
-- Alternative: stay on beta and wait for a BaseLib build that supports
-  `0.114.0`; MyCharMod cannot load without BaseLib.
+- The stack pointed at `BaseLib.Patches.PostModInitPatch.LatePostInit`, but the
+  actual conflict was caused by **RitsuLib and its dependent mods** on the
+  `0.114.0` public-beta game.
+- Unsubscribing RitsuLib and the related mods resolved the startup failure;
+  BaseLib 3.4.8 and MyCharMod then loaded normally.
+- If the error reappears, check for a RitsuLib-dependent mod that references an
+  old `sts2` API before blaming MyCharMod.
 
 ## Known issues / decisions
 
@@ -65,17 +67,18 @@ Last updated: 2026-11-28
 - If `.tscn`, `.gdshader`, or `.gdscript` files are added, PckPacker will skip
   and the build falls back to MegaDot; revisit the assembly-resolution issue then.
 - Current art and English localization are placeholders.
+- `AliceDefectCard` / `regentCardsAnimeRework` may log "font entry not matched"
+  for the custom cards; this is a cosmetic warning from those mods, and the card
+  icons themselves load correctly.
 - The starter deck/relic are placeholders from the template, not final design.
 - `dist/` is a convenience copy; the game loads from `mods/MyCharMod/`.
 
 ## Next steps
 
-1. Test the mod in game:
-   - enable BaseLib and MyCharMod;
-   - check character select;
-   - enter combat, play a card, end a turn;
-   - save and reload;
-   - check `%APPDATA%\SlayTheSpire2\logs\godot.log`.
+1. Finish the in-game test:
+   - already verified: launch, character select/run start, custom card icons;
+   - still to verify: play both Strike and Defend, upgrade them, end a turn,
+     save and reload.
 2. Record the test result in this file.
 3. Replace placeholder art/localization.
 4. Bump `MyCharMod.json` version before a public release.
