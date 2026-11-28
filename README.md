@@ -85,6 +85,13 @@ screenshots/                   gameplay screenshots
 .github/                       GitHub issue templates
 ```
 
+## Lucy reference assets
+
+`reference/lucy/` is a **local-only** research library for the Lucy character
+design. It contains `catalog.json`, the skill icons, and character/passive
+art, and is ignored by Git because the images belong to Chrono Ark / its
+rights holders. See `reference/lucy/README.md` for the layout and data sources.
+
 ## Notes
 
 - Do not commit `sts2.dll`, `BaseLib.dll`, or extracted base-game assets.
