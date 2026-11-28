@@ -3,6 +3,14 @@ bin/
 obj/
 dist/
 reference/
+
+# Chrono Ark-derived card art: local testing only, never commit to GitHub
+MyCharMod/images/card_portraits/my_char_mod_strike.png
+MyCharMod/images/card_portraits/my_char_mod_defend.png
+MyCharMod/images/card_portraits/big/my_char_mod_strike.png
+MyCharMod/images/card_portraits/big/my_char_mod_defend.png
+MyCharMod/images/card_portraits/beta/my_char_mod_strike.png
+MyCharMod/images/card_portraits/beta/my_char_mod_defend.png
 /android/
 .git/
 .idea/

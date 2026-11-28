@@ -92,6 +92,16 @@ design. It contains `catalog.json`, the skill icons, and character/passive
 art, and is ignored by Git because the images belong to Chrono Ark / its
 rights holders. See `reference/lucy/README.md` for the layout and data sources.
 
+## Art and distribution
+
+The Chrono Ark reference images and the local test card art are **not**
+redistributed. `reference/` and the six Chrono Ark-derived card images are
+ignored by Git; a fresh clone falls back to the template card art until
+licensed replacement art is supplied.
+
+See [docs/DISTRIBUTION.md](docs/DISTRIBUTION.md) for what may be uploaded to
+GitHub and the Steam Workshop.
+
 ## Notes
 
 - Do not commit `sts2.dll`, `BaseLib.dll`, or extracted base-game assets.
