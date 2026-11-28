@@ -1,3 +1,6 @@
 {
-  
+  "MYCHARMOD-MY_CHAR_MOD_STRIKE.title": "Strike",
+  "MYCHARMOD-MY_CHAR_MOD_STRIKE.description": "Deal {Damage:diff()} damage.",
+  "MYCHARMOD-MY_CHAR_MOD_DEFEND.title": "Defend",
+  "MYCHARMOD-MY_CHAR_MOD_DEFEND.description": "Gain {Block:diff()} Block."
 }

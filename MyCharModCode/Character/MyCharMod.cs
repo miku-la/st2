@@ -1,5 +1,6 @@
 using BaseLib.Abstracts;
 using BaseLib.Utils.NodeFactories;
+using MyCharMod.MyCharModCode.Cards;
 using MyCharMod.MyCharModCode.Extensions;
 using Godot;
 using MegaCrit.Sts2.Core.Entities.Characters;
@@ -20,16 +21,14 @@ public class MyCharMod : PlaceholderCharacterModel
     public override int StartingHp => 70;
     
     public override IEnumerable<CardModel> StartingDeck => [
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<DefendIronclad>(),
-        ModelDb.Card<DefendIronclad>(),
-        ModelDb.Card<DefendIronclad>(),
-        ModelDb.Card<DefendIronclad>(),
-        ModelDb.Card<DefendIronclad>()
+        ModelDb.Card<MyCharModStrike>(),
+        ModelDb.Card<MyCharModStrike>(),
+        ModelDb.Card<MyCharModStrike>(),
+        ModelDb.Card<MyCharModStrike>(),
+        ModelDb.Card<MyCharModDefend>(),
+        ModelDb.Card<MyCharModDefend>(),
+        ModelDb.Card<MyCharModDefend>(),
+        ModelDb.Card<MyCharModDefend>()
     ];
 
     public override IReadOnlyList<RelicModel> StartingRelics =>

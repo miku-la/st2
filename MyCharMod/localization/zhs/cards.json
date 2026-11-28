@@ -1,0 +1,6 @@
+{
+  "MYCHARMOD-MY_CHAR_MOD_STRIKE.title": "打击",
+  "MYCHARMOD-MY_CHAR_MOD_STRIKE.description": "造成 {Damage:diff()} 点伤害。",
+  "MYCHARMOD-MY_CHAR_MOD_DEFEND.title": "防御",
+  "MYCHARMOD-MY_CHAR_MOD_DEFEND.description": "获得 {Block:diff()} 点格挡。"
+}
