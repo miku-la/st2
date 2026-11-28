@@ -6,7 +6,7 @@ Last updated: 2026-11-28
 
 - GitHub: `https://github.com/miku-la/st2`
 - Branch: `main`
-- Latest known commit before the context files: `44f19f2`
+- Latest commit: `faab7d8`
 - Git identity for this repo: `miku-la <361916887+miku-la@users.noreply.github.com>`
 
 ## Current status
@@ -25,6 +25,21 @@ Last updated: 2026-11-28
 - PckPacker: 0.1.1
 - Game: `D:\SteamLibrary\steamapps\common\Slay the Spire 2`
 - MegaDot fallback path is stored in the local `Directory.Build.props` only.
+
+## Lucy reference material
+
+- Local-only reference library: `reference/lucy/` (ignored by Git).
+- `catalog.json` / `catalog.csv`: 102 skill entries with Chinese names,
+  descriptions, AP, IDs, groups, and image paths.
+- `icons/`: 100 skill icon files at 440×280 where available.
+- Character art: `character_lucy.png`, `character_lucy_sword.png`,
+  `passive_lucy_sword.png`.
+- Reference document for review:
+  `C:\Users\ASUS\Desktop\超时空方舟_露西技能整理.docx`.
+- The document follows the requested layout: image, name/metadata,
+  description, then local image path.
+- Assets are not committed to GitHub because the artwork belongs to Chrono Ark
+  and its rights holders.
 
 ## Known issues / decisions
 
