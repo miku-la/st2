@@ -46,6 +46,18 @@ Last updated: 2026-11-28
 - Assets are not committed to GitHub because the artwork belongs to Chrono Ark
   and its rights holders.
 
+## Current blocker (2026-11-28)
+
+- The game is on the Steam `public-beta` branch and reports `v0.114.0`.
+- BaseLib `3.4.8` (current latest release) fails during `LatePostInit` with
+  `TypeLoadException: MegaCrit.Sts2.Core.Models.Powers.FreeCardPower`.
+- The failure is inside `BaseLib.Patches.PostModInitPatch`, after MyCharMod has
+  initialized. It is a BaseLib/game-branch mismatch, not a MyCharMod card error.
+- Short-term testing plan: switch Steam beta participation to `None` (main
+  branch), rebuild/publish against that game assembly, then test.
+- Alternative: stay on beta and wait for a BaseLib build that supports
+  `0.114.0`; MyCharMod cannot load without BaseLib.
+
 ## Known issues / decisions
 
 - The old MegaDot export logged `FileNotFoundException: sts2`. This is avoided
