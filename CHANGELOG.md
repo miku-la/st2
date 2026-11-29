@@ -24,6 +24,8 @@
 - Added a static Lucy battle portrait and starting-relic retry logic.
 - Displacement is resolved by a sealed `LucyCard.OnPlay` wrapper instead of a
   card hook, and the battle portrait is scaled to 120×342.
+- Displacement keywords now display “位移1” / “位移2”; the state skips the
+  granting card’s first AfterCardPlayed event.
 
 ## Release format
 

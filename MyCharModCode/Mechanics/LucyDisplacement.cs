@@ -12,11 +12,18 @@ namespace MyCharMod.MyCharModCode.Mechanics;
 /// </summary>
 public static class LucyDisplacement
 {
+    private static CardKeyword KeywordFor(int amount) =>
+        amount >= 2
+            ? LucyKeywords.Displacement2
+            : LucyKeywords.Displacement1;
+
     public static int GetAmount(CardModel card) =>
         LucyKeywords.DisplacementAmount[card];
 
     public static bool HasDisplacement(CardModel card) =>
-        GetAmount(card) > 0 || card.Keywords.Contains(LucyKeywords.Displacement);
+        GetAmount(card) > 0
+        || card.Keywords.Contains(LucyKeywords.Displacement1)
+        || card.Keywords.Contains(LucyKeywords.Displacement2);
 
     public static void AddToCard(CardModel card, int amount)
     {
@@ -25,21 +32,29 @@ public static class LucyDisplacement
             return;
         }
 
-        LucyKeywords.DisplacementAmount[card] = GetAmount(card) + amount;
-        card.AddKeyword(LucyKeywords.Displacement);
+        var total = GetAmount(card) + amount;
+        LucyKeywords.DisplacementAmount[card] = total;
+        card.RemoveKeyword(LucyKeywords.Displacement1);
+        card.RemoveKeyword(LucyKeywords.Displacement2);
+        card.AddKeyword(KeywordFor(total));
     }
 
     public static int TakeFromCard(CardModel card)
     {
+        var hadOne = card.Keywords.Contains(LucyKeywords.Displacement1);
+        var hadTwo = card.Keywords.Contains(LucyKeywords.Displacement2);
         var amount = GetAmount(card);
-        if (amount <= 0 && !card.Keywords.Contains(LucyKeywords.Displacement))
-        {
-            return 0;
-        }
 
         LucyKeywords.DisplacementAmount[card] = 0;
-        card.RemoveKeyword(LucyKeywords.Displacement);
-        return amount;
+        card.RemoveKeyword(LucyKeywords.Displacement1);
+        card.RemoveKeyword(LucyKeywords.Displacement2);
+
+        if (amount > 0)
+        {
+            return amount;
+        }
+
+        return hadTwo ? 2 : hadOne ? 1 : 0;
     }
 
     public static bool IsInDisplacement(Creature creature) =>
@@ -63,11 +78,13 @@ public static class LucyDisplacement
         }
 
         var power = await PowerCmd.Apply<DisplacementPower>(
-            choiceContext, owner, amount, owner, source);
+            choiceContext, owner, amount, owner, source)
+            ?? owner.GetPower<DisplacementPower>();
 
         if (power != null)
         {
             power.AppliedBy = source;
+            power.SkipNextPlay = true;
         }
     }
 }

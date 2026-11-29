@@ -44,7 +44,8 @@ Last updated: 2026-11-29
     草莓味药丸, 星之手, 狂战士之血, 燃烧的羽毛,
     白月刀, 滚开！
 - Custom tags: `LucyTags.Weapon`, `LucyTags.Armor`.
-- Custom keyword: `LucyKeywords.Displacement` with a saved per-card amount.
+- Custom keyword: `LucyKeywords.Displacement1` / `Displacement2` with a saved
+  per-card amount; card text displays “位移1” / “位移2”.
 - Powers: `DisplacementPower`, `ArmedPower`, `HealthLimitPower`,
   `TemporaryHpPower`, `TemporaryHpProtectionPower`.
 
@@ -52,6 +53,8 @@ Last updated: 2026-11-29
 
 - A card with the Displacement keyword enters the player’s Displacement state
   after its own effect completes through the sealed `LucyCard.OnPlay` wrapper.
+- `DisplacementPower` skips the first AfterCardPlayed event (the card that
+  granted it) and is consumed by the next card.
 - White Moon Sword doubles the cost reduction from Displacement.
 - 大祭司的遗产 only offers draw-pile cards without Displacement.
 - Health Limit converts to Temporary HP on unblocked damage, and the newly

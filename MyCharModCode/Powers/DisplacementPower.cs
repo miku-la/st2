@@ -19,9 +19,15 @@ public class DisplacementPower : MyCharModPower
     public override PowerStackType StackType => PowerStackType.Counter;
 
     /// <summary>
-    /// The card that granted this state. Playing it should not immediately remove the state.
+    /// The card that granted this state. Kept for debugging/inspection.
     /// </summary>
     public CardModel? AppliedBy { get; set; }
+
+    /// <summary>
+    /// The AfterCardPlayed hook runs once for the card that granted this
+    /// state. Skip that first event, then consume the state on the next card.
+    /// </summary>
+    public bool SkipNextPlay { get; set; }
 
     public override bool TryModifyEnergyCostInCombat(
         CardModel card,
@@ -49,8 +55,9 @@ public class DisplacementPower : MyCharModPower
             return;
         }
 
-        if (cardPlay.Card == AppliedBy)
+        if (SkipNextPlay)
         {
+            SkipNextPlay = false;
             return;
         }
 

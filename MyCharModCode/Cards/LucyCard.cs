@@ -83,7 +83,7 @@ public abstract class LucyCard(
     {
         await OnPlayInternal(choiceContext, cardPlay);
 
-        var hadKeyword = Keywords.Contains(LucyKeywords.Displacement);
+        var hadKeyword = LucyDisplacement.HasDisplacement(this);
         var amount = LucyDisplacement.TakeFromCard(this);
         if (hadKeyword && amount <= 0)
         {

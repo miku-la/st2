@@ -1,4 +1,6 @@
 {
-  "MYCHARMOD-LUCY_DISPLACEMENT.title": "位移",
-  "MYCHARMOD-LUCY_DISPLACEMENT.description": "使用此牌后进入“位移X”状态：下一张手牌费用降低X点，使用后退出“位移”状态。"
+  "MYCHARMOD-LUCY_DISPLACEMENT_1.title": "位移1",
+  "MYCHARMOD-LUCY_DISPLACEMENT_1.description": "使用此牌后进入“位移1”状态：下一张手牌费用降低1点，使用后退出“位移”状态。",
+  "MYCHARMOD-LUCY_DISPLACEMENT_2.title": "位移2",
+  "MYCHARMOD-LUCY_DISPLACEMENT_2.description": "使用此牌后进入“位移2”状态：下一张手牌费用降低2点，使用后退出“位移”状态。"
 }
