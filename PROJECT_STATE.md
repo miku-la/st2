@@ -101,6 +101,10 @@ Last updated: 2026-11-29
 
 ## Known issues
 
+- `AliceDefectCard.PortraitPatch.TryReplacePortrait` throws
+  `ObjectDisposedException` from `NCard.UpdateVisuals` / `NCardGrid.InitGrid`.
+  This aborts card-grid layout and makes cards appear stacked in the top-left.
+  It is an AliceDefectCard compatibility bug; disable/update that mod and retest.
 - `AliceDefectCard` / `regentCardsAnimeRework` may log “font entry not matched”
   for custom cards; cosmetic only.
 - RitsuLib and dependent mods caused a `FreeCardPower` startup failure on the

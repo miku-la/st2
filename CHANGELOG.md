@@ -28,6 +28,7 @@
   granting card’s first AfterCardPlayed event.
 - Basic Strike/Defend now inherit `LucyCard`, so keywords granted to them also
   enter Displacement.
+- Documented the AliceDefectCard card-grid `ObjectDisposedException` conflict.
 
 ## Release format
 
