@@ -32,6 +32,9 @@
 - Added sidebar hover tips for Weapon, Armor, Armed, Health Limit, and
   Temporary HP.
 - Health Limit no longer clears the Temporary HP created by the same hit.
+- Confirmed Displacement, hover tips, and Temporary HP behavior in combat.
+- Published a private test package at
+  `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-11-29.zip`.
 
 ## Release format
 
