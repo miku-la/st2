@@ -37,14 +37,7 @@ public class HealthLimitPower : MyCharModPower
         }
 
         SetAmount(Amount - convert);
-        var temporaryHp = await PowerCmd.Apply<TemporaryHpPower>(
+        await PowerCmd.Apply<TemporaryHpPower>(
             choiceContext, Owner, convert, Owner, cardSource);
-
-        // The same unblocked damage clears Temporary HP, unless Burning Feather
-        // protects it for this turn.
-        if (temporaryHp != null && !Owner.HasPower<TemporaryHpProtectionPower>())
-        {
-            await PowerCmd.Remove(temporaryHp);
-        }
     }
 }

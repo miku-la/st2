@@ -29,6 +29,9 @@
 - Basic Strike/Defend now inherit `LucyCard`, so keywords granted to them also
   enter Displacement.
 - Documented the AliceDefectCard card-grid `ObjectDisposedException` conflict.
+- Added sidebar hover tips for Weapon, Armor, Armed, Health Limit, and
+  Temporary HP.
+- Health Limit no longer clears the Temporary HP created by the same hit.
 
 ## Release format
 

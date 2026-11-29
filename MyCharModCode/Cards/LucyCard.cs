@@ -2,6 +2,7 @@ using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.CardSelection;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Models;
 using MyCharMod.MyCharModCode.Character;
@@ -105,4 +106,42 @@ public abstract class LucyCard(
         {
             Cancelable = true
         };
+
+    protected override IEnumerable<IHoverTip> ExtraHoverTips
+    {
+        get
+        {
+            var tips = new List<IHoverTip>();
+
+            if (IsWeapon)
+            {
+                tips.Add(HoverTipFactory.Static(LucyHoverTips.Weapon));
+            }
+
+            if (IsArmor)
+            {
+                tips.Add(HoverTipFactory.Static(LucyHoverTips.Armor));
+            }
+
+            if (IsWeapon || IsArmor || DynamicVars.ContainsKey("ArmedPower"))
+            {
+                tips.Add(HoverTipFactory.FromPower<ArmedPower>());
+            }
+
+            if (DynamicVars.ContainsKey("HealthLimitPower")
+                || this is LucyBerserkerBlood
+                || this is LucyStarHand)
+            {
+                tips.Add(HoverTipFactory.FromPower<HealthLimitPower>());
+            }
+
+            if (this is LucyBurningFeather)
+            {
+                tips.Add(HoverTipFactory.FromPower<TemporaryHpPower>());
+                tips.Add(HoverTipFactory.FromPower<TemporaryHpProtectionPower>());
+            }
+
+            return tips;
+        }
+    }
 }
