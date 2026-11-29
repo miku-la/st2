@@ -12,6 +12,7 @@
 - Added local `dist/` output for inspection and upload.
 - Added testing, publishing, and distribution/copyright notes.
 - Removed third-party card art from the public Git history; it remains local-only.
+- Added a 104-item purple/orange equipment reference catalog and review document.
 
 ## Release format
 

@@ -48,6 +48,19 @@ Last updated: 2026-11-28
 - Assets are not committed to GitHub because the artwork belongs to Chrono Ark
   and its rights holders.
 
+## Equipment reference material
+
+- Local-only reference library: `reference/equipment/` (ignored by Git).
+- `catalog.json` / `catalog.csv`: 104 equipment records with Chinese names,
+  descriptions, rarity, IDs, and image paths.
+  - 64 purple (Unique / 英雄)
+  - 40 orange (Legendary / 传说)
+- `icons/`: 103 equipment icon files, one per unique image.
+- Review document:
+  `C:\Users\ASUS\Desktop\·\action\lucy\超时空方舟_紫色以上装备整理.docx`.
+- The document follows the same layout as the Lucy document: icon above,
+  name/rarity metadata, description, then the local image path.
+
 ## Resolved startup blocker (2026-11-28)
 
 - Symptom: the game aborted at startup with
