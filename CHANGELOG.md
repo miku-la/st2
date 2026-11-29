@@ -22,6 +22,8 @@
 - High Priest's Legacy only targets cards without Displacement.
 - Health Limit now clears same-hit Temporary HP unless Burning Feather protects it.
 - Added a static Lucy battle portrait and starting-relic retry logic.
+- Displacement is resolved by a sealed `LucyCard.OnPlay` wrapper instead of a
+  card hook, and the battle portrait is scaled to 120×342.
 
 ## Release format
 

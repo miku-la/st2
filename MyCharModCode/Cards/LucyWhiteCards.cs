@@ -1,4 +1,4 @@
-using BaseLib.Utils;
+﻿using BaseLib.Utils;
 using MegaCrit.Sts2.Core.CardSelection;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -27,7 +27,7 @@ public class LucyDisplacementStrike : LucyCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new DamageVar(8, ValueProp.Move)];
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -69,7 +69,7 @@ public class LucyAcceleration : LucyCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new DynamicVar("Displacement", 1), new CardsVar(2)];
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -113,7 +113,7 @@ public class LucyDraw : LucyCard, IDoesNotConsumeDisplacement
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new CardsVar(2)];
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -141,7 +141,7 @@ public class LucyEmergencyEquip : LucyCard
 
     public override bool GainsBlock => true;
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -173,7 +173,7 @@ public class LucyShadowDagger : LucyCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new DamageVar(6, ValueProp.Move), new PowerVar<VulnerablePower>(1)];
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -215,7 +215,7 @@ public class LucyAmbush : LucyCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new DamageVar(6, ValueProp.Move)];
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -253,7 +253,7 @@ public class LucyBeg : LucyCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new PowerVar<WeakPower>(2)];
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -290,7 +290,7 @@ public class LucyExecute : LucyCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new DamageVar(16, ValueProp.Move)];
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -330,7 +330,7 @@ public class LucyHighPriestLegacy : LucyCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new DynamicVar("Displacement", 1)];
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -370,7 +370,7 @@ public class LucyDeliberation : LucyCard
 
     public override bool GainsBlock => true;
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -400,7 +400,7 @@ public class LucyDarkCross : LucyCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new DamageVar(7, ValueProp.Move)];
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -435,7 +435,7 @@ public class LucyTacticalPreparation : LucyCard
 
     public override bool GainsBlock => true;
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -469,7 +469,7 @@ public class LucyGuardianCertificate : LucyCard
 
     public override bool GainsBlock => true;
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -516,7 +516,7 @@ public class LucyFrozenDart : LucyCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new DamageVar(8, ValueProp.Move)];
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -551,7 +551,7 @@ public class LucyWarmUp : LucyCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new CardsVar(1)];
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -588,7 +588,7 @@ public class LucyDemonHunter : LucyCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new DamageVar(6, ValueProp.Move), new HitCountVar(3)];
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -623,7 +623,7 @@ public class LucyStrawberryPill : LucyCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new PowerVar<HealthLimitPower>(4), new CardsVar(2)];
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -655,7 +655,7 @@ public class LucyStarHand : LucyCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new DamageVar(3, ValueProp.Move)];
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -703,7 +703,7 @@ public class LucyBerserkerBlood : LucyCard
 
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -739,7 +739,7 @@ public class LucyBurningFeather : LucyCard
     {
     }
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -770,7 +770,7 @@ public class LucyWhiteMoonSword : LucyCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new DamageVar(27, ValueProp.Move)];
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -805,7 +805,7 @@ public class LucyGetAway : LucyCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new DamageVar(13, ValueProp.Move)];
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
@@ -826,4 +826,5 @@ public class LucyGetAway : LucyCard
         DynamicVars.Damage.UpgradeValueBy(4);
     }
 }
+
 

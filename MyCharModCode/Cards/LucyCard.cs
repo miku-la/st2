@@ -74,24 +74,31 @@ public abstract class LucyCard(
     }
 
     /// <summary>
-    /// Cards that received the Displacement keyword from another effect enter
-    /// Displacement after they are played.
+    /// Resolve the card's Displacement keyword after its own effect completes.
+    /// This is done in the base wrapper so every Lucy card behaves consistently.
     /// </summary>
-    public override async Task AfterCardPlayed(
+    protected sealed override async Task OnPlay(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
-        if (cardPlay.Card != this)
+        await OnPlayInternal(choiceContext, cardPlay);
+
+        var hadKeyword = Keywords.Contains(LucyKeywords.Displacement);
+        var amount = LucyDisplacement.TakeFromCard(this);
+        if (hadKeyword && amount <= 0)
         {
-            return;
+            amount = 1;
         }
 
-        var amount = LucyDisplacement.TakeFromCard(this);
         if (amount > 0)
         {
             await EnterDisplacement(choiceContext, amount);
         }
     }
+
+    protected abstract Task OnPlayInternal(
+        PlayerChoiceContext choiceContext,
+        CardPlay cardPlay);
 
     protected static CardSelectorPrefs Prompt(string key, int count = 1) =>
         new(new LocString("card_selection", key), count)

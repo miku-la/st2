@@ -18,8 +18,6 @@ Last updated: 2026-11-29
 - Starting deck: 4 `MyCharModStrike`, 4 `MyCharModDefend`,
   `LucyDisplacementStrike`, and `LucyAcceleration`.
 - Starting relic: `LucyPocketWatch` (“露西的怀表”, temporary icon).
-- In-combat visuals use a static `character_lucy_battle.png` through
-  `CreateCustomVisuals()`.
 - Build/publish pass; the game loads MyCharMod and the card library renders all
   new cards without localization formatting errors.
 - Full combat testing of the new mechanics is still required.
@@ -53,7 +51,7 @@ Last updated: 2026-11-29
 ### Implemented behavior
 
 - A card with the Displacement keyword enters the player’s Displacement state
-  after it is played (`LucyCard.AfterCardPlayed`).
+  after its own effect completes through the sealed `LucyCard.OnPlay` wrapper.
 - White Moon Sword doubles the cost reduction from Displacement.
 - 大祭司的遗产 only offers draw-pile cards without Displacement.
 - Health Limit converts to Temporary HP on unblocked damage, and the newly
@@ -62,6 +60,7 @@ Last updated: 2026-11-29
 - LucyPocketWatch retries at the first player turn if the draw pile was empty
   during `BeforeCombatStart`.
 - `LucyDraw` does not consume Displacement.
+- In-combat visuals use a static `character_lucy_battle.png` scaled to 120×342.
 
 ### Open question
 
