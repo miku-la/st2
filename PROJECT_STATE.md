@@ -53,6 +53,8 @@ Last updated: 2026-11-29
 
 - A card with the Displacement keyword enters the player’s Displacement state
   after its own effect completes through the sealed `LucyCard.OnPlay` wrapper.
+- `MyCharModStrike` and `MyCharModDefend` now inherit `LucyCard`; this was the
+  actual reason a keyword granted to a basic Strike/Defend did nothing.
 - `DisplacementPower` skips the first AfterCardPlayed event (the card that
   granted it) and is consumed by the next card.
 - White Moon Sword doubles the cost reduction from Displacement.

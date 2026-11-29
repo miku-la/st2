@@ -11,7 +11,7 @@ namespace MyCharMod.MyCharModCode.Cards;
 /// The mod character's basic Defend. Uses the Chrono Ark "Basic Protect" art.
 /// </summary>
 [Pool(typeof(MyCharModCardPool))]
-public class MyCharModDefend : MyCharModCard
+public class MyCharModDefend : LucyCard
 {
     public MyCharModDefend()
         : base(1, CardType.Skill, CardRarity.Basic, TargetType.Self)
@@ -25,7 +25,7 @@ public class MyCharModDefend : MyCharModCard
 
     public override bool GainsBlock => true;
 
-    protected override async Task OnPlay(
+    protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {

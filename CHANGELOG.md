@@ -26,6 +26,8 @@
   card hook, and the battle portrait is scaled to 120×342.
 - Displacement keywords now display “位移1” / “位移2”; the state skips the
   granting card’s first AfterCardPlayed event.
+- Basic Strike/Defend now inherit `LucyCard`, so keywords granted to them also
+  enter Displacement.
 
 ## Release format
 
