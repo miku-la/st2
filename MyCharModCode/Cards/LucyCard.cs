@@ -73,6 +73,26 @@ public abstract class LucyCard(
         await LucyDisplacement.EnterState(choiceContext, Owner.Creature, amount, this);
     }
 
+    /// <summary>
+    /// Cards that received the Displacement keyword from another effect enter
+    /// Displacement after they are played.
+    /// </summary>
+    public override async Task AfterCardPlayed(
+        PlayerChoiceContext choiceContext,
+        CardPlay cardPlay)
+    {
+        if (cardPlay.Card != this)
+        {
+            return;
+        }
+
+        var amount = LucyDisplacement.TakeFromCard(this);
+        if (amount > 0)
+        {
+            await EnterDisplacement(choiceContext, amount);
+        }
+    }
+
     protected static CardSelectorPrefs Prompt(string key, int count = 1) =>
         new(new LocString("card_selection", key), count)
         {

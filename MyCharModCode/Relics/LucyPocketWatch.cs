@@ -1,4 +1,6 @@
+using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Relics;
+using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MyCharMod.MyCharModCode.Mechanics;
 
 namespace MyCharMod.MyCharModCode.Relics;
@@ -9,14 +11,34 @@ namespace MyCharMod.MyCharModCode.Relics;
 /// </summary>
 public class LucyPocketWatch : MyCharModRelic
 {
+    private bool _pending;
+
     public override RelicRarity Rarity => RelicRarity.Starter;
 
     public override Task BeforeCombatStart()
     {
+        _pending = !TryApply();
+        return Task.CompletedTask;
+    }
+
+    public override Task AfterPlayerTurnStart(
+        PlayerChoiceContext choiceContext,
+        Player player)
+    {
+        if (_pending)
+        {
+            _pending = !TryApply();
+        }
+
+        return Task.CompletedTask;
+    }
+
+    private bool TryApply()
+    {
         var drawPile = Owner.PlayerCombatState?.DrawPile.Cards;
         if (drawPile == null || drawPile.Count == 0)
         {
-            return Task.CompletedTask;
+            return false;
         }
 
         var candidates = drawPile
@@ -25,15 +47,16 @@ public class LucyPocketWatch : MyCharModRelic
 
         if (candidates.Count == 0)
         {
-            return Task.CompletedTask;
+            return true;
         }
 
         var card = Owner.RunState.Rng.CombatCardSelection.NextItem(candidates);
-        if (card != null)
+        if (card == null)
         {
-            LucyDisplacement.AddToCard(card, 1);
+            return false;
         }
 
-        return Task.CompletedTask;
+        LucyDisplacement.AddToCard(card, 1);
+        return true;
     }
 }

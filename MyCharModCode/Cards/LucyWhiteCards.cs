@@ -339,7 +339,7 @@ public class LucyHighPriestLegacy : LucyCard
             Owner.PlayerCombatState!.DrawPile,
             Owner,
             Prompt("TO_DISPLACE_DRAW"),
-            _ => true);
+            card => !LucyDisplacement.HasDisplacement(card));
 
         var card = selected.FirstOrDefault();
         if (card == null)

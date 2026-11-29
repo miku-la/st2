@@ -17,6 +17,11 @@
 - Added Displacement, Armed, Health Limit, and Temporary HP mechanics.
 - Added Lucy's Pocket Watch starter relic.
 - Pinned BaseLib to 3.4.8 for the installed Workshop version.
+- Fixed Displacement keyword cards not entering the Displacement state.
+- White Moon Sword now doubles Displacement cost reduction.
+- High Priest's Legacy only targets cards without Displacement.
+- Health Limit now clears same-hit Temporary HP unless Burning Feather protects it.
+- Added a static Lucy battle portrait and starting-relic retry logic.
 
 ## Release format
 

@@ -3,6 +3,7 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models;
+using MyCharMod.MyCharModCode.Cards;
 using MyCharMod.MyCharModCode.Mechanics;
 
 namespace MyCharMod.MyCharModCode.Powers;
@@ -34,7 +35,8 @@ public class DisplacementPower : MyCharModPower
             return false;
         }
 
-        modifiedCost = Math.Max(0m, originalCost - Amount);
+        var reduction = card is LucyWhiteMoonSword ? Amount * 2 : Amount;
+        modifiedCost = Math.Max(0m, originalCost - reduction);
         return true;
     }
 
