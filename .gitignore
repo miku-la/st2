@@ -11,6 +11,25 @@ MyCharMod/images/card_portraits/big/my_char_mod_strike.png
 MyCharMod/images/card_portraits/big/my_char_mod_defend.png
 MyCharMod/images/card_portraits/beta/my_char_mod_strike.png
 MyCharMod/images/card_portraits/beta/my_char_mod_defend.png
+
+# Lucy card/relic art: local testing only, copied from Chrono Ark
+MyCharMod/images/card_portraits/lucy_*.png
+MyCharMod/images/card_portraits/big/lucy_*.png
+MyCharMod/images/card_portraits/beta/lucy_*.png
+MyCharMod/images/relics/lucy_pocket_watch*.png
+MyCharMod/images/relics/big/lucy_pocket_watch*.png
+
+# Local placeholder power icons
+MyCharMod/images/powers/armed_power.png
+MyCharMod/images/powers/displacement_power.png
+MyCharMod/images/powers/health_limit_power.png
+MyCharMod/images/powers/temporary_hp_power.png
+MyCharMod/images/powers/temporary_hp_protection_power.png
+MyCharMod/images/powers/big/armed_power.png
+MyCharMod/images/powers/big/displacement_power.png
+MyCharMod/images/powers/big/health_limit_power.png
+MyCharMod/images/powers/big/temporary_hp_power.png
+MyCharMod/images/powers/big/temporary_hp_protection_power.png
 /android/
 .git/
 .idea/

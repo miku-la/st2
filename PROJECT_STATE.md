@@ -61,6 +61,38 @@ Last updated: 2026-11-28
 - The document follows the same layout as the Lucy document: icon above,
   name/rarity metadata, description, then the local image path.
 
+## Lucy cards (2026-11-29)
+
+- Added the two starter uniques `LucyDisplacementStrike` and `LucyAcceleration`.
+- Added 20 white cards under `MyCharModCode/Cards/LucyWhiteCards.cs`.
+- Added custom mechanics:
+  - `LucyTags.Weapon` / `LucyTags.Armor` card tags;
+  - `LucyKeywords.Displacement` keyword with per-card saved value;
+  - `DisplacementPower`, `ArmedPower`, `HealthLimitPower`, `TemporaryHpPower`,
+    and `TemporaryHpProtectionPower`.
+- Added `LucyPocketWatch` as the starting relic: at combat start, a random card
+  in the draw pile without Displacement gets Displacement 1.
+- Character now starts with 4 Strike, 4 Defend, Displacement Strike, and
+  Acceleration.
+- BaseLib NuGet is pinned to 3.4.8 to match the installed Workshop BaseLib;
+  the manifest dependency is maintained at 3.4.8.
+- Build and publish pass; the game loads MyCharMod, the card library renders all
+  new cards, and there are no localization formatting errors.
+- Power icons are local placeholder copies and are ignored by Git.
+- Card/relic art is local-only and ignored by Git; GitHub remains code-only.
+
+### Open questions / not implemented
+
+- In-combat character portrait replacement: not implemented; it needs a custom
+  `NCreatureVisuals` scene/animation rather than a static portrait.
+- White Moon Sword's "Displacement has double effect" is not implemented; the
+  card currently performs a normal 27/33 damage attack.
+- Execute is currently treated as a Weapon even before upgrade.
+- Health Limit / Temporary HP edge cases (especially Berserker Blood losing HP)
+  are implemented approximately and need in-game testing.
+- Star Hand grants Health Limit based on unblocked damage; confirm whether it
+  should use total damage instead.
+
 ## Resolved startup blocker (2026-11-28)
 
 - Symptom: the game aborted at startup with

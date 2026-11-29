@@ -1,3 +1,17 @@
 {
-  
+  "MYCHARMOD-DISPLACEMENT_POWER.title": "Displacement",
+  "MYCHARMOD-DISPLACEMENT_POWER.description": "The next card you play costs {Amount} less. Removed after that card is played.",
+  "MYCHARMOD-DISPLACEMENT_POWER.smartDescription": "The next card you play costs {Amount} less.",
+  "MYCHARMOD-ARMED_POWER.title": "Armed",
+  "MYCHARMOD-ARMED_POWER.description": "When you play a Weapon, consume all Armed to increase its damage. When you play Armor, consume all Armed to increase its Block.",
+  "MYCHARMOD-ARMED_POWER.smartDescription": "Weapon cards consume Armed for damage; Armor cards consume Armed for Block.",
+  "MYCHARMOD-HEALTH_LIMIT_POWER.title": "Health Limit",
+  "MYCHARMOD-HEALTH_LIMIT_POWER.description": "When you take unblocked damage or lose HP, consume up to that many stacks and gain that much Temporary HP.",
+  "MYCHARMOD-HEALTH_LIMIT_POWER.smartDescription": "Unblocked damage converts stacks into Temporary HP.",
+  "MYCHARMOD-TEMPORARY_HP_POWER.title": "Temporary HP",
+  "MYCHARMOD-TEMPORARY_HP_POWER.description": "Heal this much at combat end. Cleared when you take unblocked damage.",
+  "MYCHARMOD-TEMPORARY_HP_POWER.smartDescription": "Heals at combat end; cleared by unblocked damage.",
+  "MYCHARMOD-TEMPORARY_HP_PROTECTION_POWER.title": "Burning Feather",
+  "MYCHARMOD-TEMPORARY_HP_PROTECTION_POWER.description": "Your Temporary HP is not cleared by damage this turn.",
+  "MYCHARMOD-TEMPORARY_HP_PROTECTION_POWER.smartDescription": "Temporary HP is protected from damage this turn."
 }

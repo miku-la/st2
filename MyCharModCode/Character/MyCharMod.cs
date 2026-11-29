@@ -2,6 +2,7 @@ using BaseLib.Abstracts;
 using BaseLib.Utils.NodeFactories;
 using MyCharMod.MyCharModCode.Cards;
 using MyCharMod.MyCharModCode.Extensions;
+using MyCharMod.MyCharModCode.Relics;
 using Godot;
 using MegaCrit.Sts2.Core.Entities.Characters;
 using MegaCrit.Sts2.Core.Models;
@@ -21,6 +22,8 @@ public class MyCharMod : PlaceholderCharacterModel
     public override int StartingHp => 70;
     
     public override IEnumerable<CardModel> StartingDeck => [
+        ModelDb.Card<LucyDisplacementStrike>(),
+        ModelDb.Card<LucyAcceleration>(),
         ModelDb.Card<MyCharModStrike>(),
         ModelDb.Card<MyCharModStrike>(),
         ModelDb.Card<MyCharModStrike>(),
@@ -33,7 +36,7 @@ public class MyCharMod : PlaceholderCharacterModel
 
     public override IReadOnlyList<RelicModel> StartingRelics =>
     [
-        ModelDb.Relic<BurningBlood>()
+        ModelDb.Relic<LucyPocketWatch>()
     ];
     
     public override CardPoolModel CardPool => ModelDb.CardPool<MyCharModCardPool>();

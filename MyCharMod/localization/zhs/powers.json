@@ -1,0 +1,17 @@
+{
+  "MYCHARMOD-DISPLACEMENT_POWER.title": "位移",
+  "MYCHARMOD-DISPLACEMENT_POWER.description": "下一张打出的手牌费用降低 {Amount} 点。打出后移除此状态。",
+  "MYCHARMOD-DISPLACEMENT_POWER.smartDescription": "下一张手牌费用降低 {Amount} 点。",
+  "MYCHARMOD-ARMED_POWER.title": "武装",
+  "MYCHARMOD-ARMED_POWER.description": "打出武器牌时，消耗所有层数增加伤害；打出防具牌时，消耗所有层数增加格挡。",
+  "MYCHARMOD-ARMED_POWER.smartDescription": "武器牌消耗武装增加伤害；防具牌消耗武装增加格挡。",
+  "MYCHARMOD-HEALTH_LIMIT_POWER.title": "体力极限",
+  "MYCHARMOD-HEALTH_LIMIT_POWER.description": "受到未被格挡的伤害或失去生命时，消耗最多等量的层数，转化为等量“临时体力”。",
+  "MYCHARMOD-HEALTH_LIMIT_POWER.smartDescription": "未被格挡的伤害会将层数转化为临时体力。",
+  "MYCHARMOD-TEMPORARY_HP_POWER.title": "临时体力",
+  "MYCHARMOD-TEMPORARY_HP_POWER.description": "战斗结束时恢复等量生命。受到未被格挡的伤害时清除。",
+  "MYCHARMOD-TEMPORARY_HP_POWER.smartDescription": "战斗结束时恢复生命；受到未被格挡的伤害时清除。",
+  "MYCHARMOD-TEMPORARY_HP_PROTECTION_POWER.title": "燃烧的羽毛",
+  "MYCHARMOD-TEMPORARY_HP_PROTECTION_POWER.description": "本回合内，你的“临时体力”不会因为受到伤害而消失。",
+  "MYCHARMOD-TEMPORARY_HP_PROTECTION_POWER.smartDescription": "本回合内临时体力不会被伤害清除。"
+}

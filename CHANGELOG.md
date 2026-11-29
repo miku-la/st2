@@ -13,6 +13,10 @@
 - Added testing, publishing, and distribution/copyright notes.
 - Removed third-party card art from the public Git history; it remains local-only.
 - Added a 104-item purple/orange equipment reference catalog and review document.
+- Added Lucy's two starter uniques and 20 white cards.
+- Added Displacement, Armed, Health Limit, and Temporary HP mechanics.
+- Added Lucy's Pocket Watch starter relic.
+- Pinned BaseLib to 3.4.8 for the installed Workshop version.
 
 ## Release format
 
