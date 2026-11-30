@@ -71,8 +71,8 @@ Last updated: 2026-11-29
 - LucyPocketWatch retries at the first player turn if the draw pile was empty
   during `BeforeCombatStart`.
 - `LucyDraw` does not consume Displacement.
-- Cards now show sidebar hover tips for Weapon, Armor, Armed, Health Limit, and
-  Temporary HP as applicable.
+- Cards now show sidebar hover tips for Weapon, Armor, Armed, Health Limit,
+  Temporary HP, and Displacement (位移1/位移2).
 - In-combat visuals use a static `character_lucy_battle.png` scaled to 120×342.
 
 ### Open question

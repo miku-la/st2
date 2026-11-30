@@ -128,6 +128,34 @@ public abstract class LucyCard(
                 tips.Add(HoverTipFactory.FromPower<ArmedPower>());
             }
 
+            var hasDisplacement1 = Keywords.Contains(LucyKeywords.Displacement1);
+            var hasDisplacement2 = Keywords.Contains(LucyKeywords.Displacement2);
+            if (hasDisplacement2)
+            {
+                tips.Add(HoverTipFactory.FromKeyword(LucyKeywords.Displacement2));
+            }
+            else if (hasDisplacement1)
+            {
+                tips.Add(HoverTipFactory.FromKeyword(LucyKeywords.Displacement1));
+            }
+            else if (this is LucyAcceleration or LucyHighPriestLegacy)
+            {
+                tips.Add(HoverTipFactory.FromKeyword(
+                    IsUpgraded ? LucyKeywords.Displacement2 : LucyKeywords.Displacement1));
+            }
+            else if (this is LucyDisplacementStrike
+                     or LucyDraw
+                     or LucyEmergencyEquip
+                     or LucyAmbush
+                     or LucyExecute
+                     or LucyDeliberation
+                     or LucyDarkCross
+                     or LucyFrozenDart
+                     or LucyWhiteMoonSword)
+            {
+                tips.Add(HoverTipFactory.FromKeyword(LucyKeywords.Displacement1));
+            }
+
             if (DynamicVars.ContainsKey("HealthLimitPower")
                 || this is LucyBerserkerBlood
                 || this is LucyStarHand)

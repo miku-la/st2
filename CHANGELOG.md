@@ -34,6 +34,8 @@
 - Health Limit no longer clears the Temporary HP created by the same hit.
 - Dark Cross now displays its per-Displacement damage via a dynamic variable;
   the upgraded card shows 3 without a hardcoded parenthetical.
+- Added a Displacement hover tip to keyword cards and cards that mention the
+  Displacement state.
 - Confirmed Displacement, hover tips, and Temporary HP behavior in combat.
 - Published a private test package at
   `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-11-30.zip`.
