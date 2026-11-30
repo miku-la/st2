@@ -36,7 +36,7 @@
   the upgraded card shows 3 without a hardcoded parenthetical.
 - Confirmed Displacement, hover tips, and Temporary HP behavior in combat.
 - Published a private test package at
-  `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-11-29.zip`.
+  `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-11-30.zip`.
 
 ## Release format
 

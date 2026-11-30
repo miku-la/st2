@@ -25,7 +25,7 @@ Last updated: 2026-11-29
 - Latest feature commit: `a3af4d0`; the public `main` branch is synchronized
   with GitHub.
 - Private test package:
-  `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-11-29.zip`.
+  `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-11-30.zip`.
 
 ## Toolchain
 
