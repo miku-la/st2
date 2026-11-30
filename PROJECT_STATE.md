@@ -1,6 +1,6 @@
 # Project State
 
-Last updated: 2026-11-29
+Last updated: 2026-11-30
 
 ## Repository
 
@@ -22,7 +22,7 @@ Last updated: 2026-11-29
   new cards without localization formatting errors.
 - User confirmed in combat that Displacement, hover tips, and the new
   Health Limit/Temporary HP behavior work.
-- Latest feature commit: `a3af4d0`; the public `main` branch is synchronized
+- Latest feature commit: `af47486`; the public `main` branch is synchronized
   with GitHub.
 - Private test package:
   `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-11-30.zip`.
@@ -119,18 +119,26 @@ Last updated: 2026-11-29
   0.114 beta; keep them disabled until fixed.
 - `dist/` is a convenience copy; the game loads from `mods/MyCharMod/`.
 
+## Blue card design (in progress)
+
+- The user is still designing the blue cards.
+- The blue card design document has **not** been sent yet.
+- No blue card code or localization has been added.
+- Do not implement blue cards until the complete design is provided.
+
 ## Next steps
 
-1. Test in combat:
+1. Wait for the completed blue card design, then implement it.
+2. Test in combat:
    - starting relic adds Displacement 1 to a draw-pile card;
    - playing that card enters Displacement;
    - next card cost is reduced and state is consumed;
    - `LucyDraw` does not consume the state;
    - Armed, Health Limit, and Temporary HP behave as specified.
-2. Test the static battle portrait’s scale/position.
-3. Confirm the starting relic name/icon.
-4. Finish the full combat/save/reload test.
-5. Replace local third-party art before any public release.
+3. Test the static battle portrait’s scale/position.
+4. Confirm the starting relic name/icon.
+5. Finish the full combat/save/reload test.
+6. Replace local third-party art before any public release.
 
 ## How to use this file
 

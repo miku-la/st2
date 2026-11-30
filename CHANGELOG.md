@@ -39,6 +39,8 @@
 - Confirmed Displacement, hover tips, and Temporary HP behavior in combat.
 - Published a private test package at
   `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-11-30.zip`.
+- Blue card design started by the user; implementation is waiting for the
+  complete design document.
 
 ## Release format
 
