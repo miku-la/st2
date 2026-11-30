@@ -25,7 +25,7 @@
   "MYCHARMOD-LUCY_DELIBERATION.title": "深思熟虑",
   "MYCHARMOD-LUCY_DELIBERATION.description": "获得两次 {Block:diff()} 点格挡。若你处于“位移”状态，则再获得一次。",
   "MYCHARMOD-LUCY_DARK_CROSS.title": "暗黑十字",
-  "MYCHARMOD-LUCY_DARK_CROSS.description": "对所有敌人造成 {Damage:diff()} 点伤害。每层“位移”使伤害增加 2 点（升级后 3 点）。武器。",
+  "MYCHARMOD-LUCY_DARK_CROSS.description": "对所有敌人造成 {Damage:diff()} 点伤害。每层“位移”使伤害增加 {PerDisplacement:diff()} 点。武器。",
   "MYCHARMOD-LUCY_TACTICAL_PREPARATION.title": "战术准备",
   "MYCHARMOD-LUCY_TACTICAL_PREPARATION.description": "获得 {Block:diff()} 点格挡，获得 {ArmedPower:diff()} 层“武装”。",
   "MYCHARMOD-LUCY_GUARDIAN_CERTIFICATE.title": "守护者的证书",

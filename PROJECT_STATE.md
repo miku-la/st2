@@ -63,6 +63,8 @@ Last updated: 2026-11-29
 - `DisplacementPower` skips the first AfterCardPlayed event (the card that
   granted it) and is consumed by the next card.
 - White Moon Sword doubles the cost reduction from Displacement.
+- Dark Cross uses a `PerDisplacement` dynamic variable (2, upgraded to 3)
+  instead of hardcoding the upgraded value in its card text.
 - 大祭司的遗产 only offers draw-pile cards without Displacement.
 - Health Limit converts to Temporary HP on unblocked damage. The newly created
   Temporary HP is **not** cleared by the same hit.

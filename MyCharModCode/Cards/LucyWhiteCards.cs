@@ -1,4 +1,4 @@
-﻿using BaseLib.Utils;
+using BaseLib.Utils;
 using MegaCrit.Sts2.Core.CardSelection;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -398,14 +398,14 @@ public class LucyDarkCross : LucyCard
     protected override HashSet<CardTag> CanonicalTags => [LucyTags.Weapon];
 
     protected override IEnumerable<DynamicVar> CanonicalVars =>
-        [new DamageVar(7, ValueProp.Move)];
+        [new DamageVar(7, ValueProp.Move), new DynamicVar("PerDisplacement", 2)];
 
     protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
         var bonus = await ConsumeArmedForDamage();
-        var perDisplacement = IsUpgraded ? 3 : 2;
+        var perDisplacement = DynamicVars["PerDisplacement"].IntValue;
         var damage = DynamicVars.Damage.BaseValue
                      + bonus
                      + CurrentDisplacement * perDisplacement;
@@ -419,6 +419,7 @@ public class LucyDarkCross : LucyCard
     protected override void OnUpgrade()
     {
         DynamicVars.Damage.UpgradeValueBy(2);
+        DynamicVars["PerDisplacement"].UpgradeValueBy(1);
     }
 }
 

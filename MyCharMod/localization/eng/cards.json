@@ -1,4 +1,4 @@
-﻿{
+{
   "MYCHARMOD-MY_CHAR_MOD_STRIKE.title": "Strike",
   "MYCHARMOD-MY_CHAR_MOD_STRIKE.description": "Deal {Damage:diff()} damage.",
   "MYCHARMOD-MY_CHAR_MOD_DEFEND.title": "Defend",
@@ -25,7 +25,7 @@
   "MYCHARMOD-LUCY_DELIBERATION.title": "Deliberation",
   "MYCHARMOD-LUCY_DELIBERATION.description": "Gain {Block:diff()} Block twice. If you are in Displacement, gain it a third time.",
   "MYCHARMOD-LUCY_DARK_CROSS.title": "Dark Cross",
-  "MYCHARMOD-LUCY_DARK_CROSS.description": "Deal {Damage:diff()} damage to ALL enemies. Deals 2 additional damage per Displacement (3 when upgraded). Weapon.",
+  "MYCHARMOD-LUCY_DARK_CROSS.description": "Deal {Damage:diff()} damage to ALL enemies. Deals {PerDisplacement:diff()} additional damage per Displacement. Weapon.",
   "MYCHARMOD-LUCY_TACTICAL_PREPARATION.title": "Tactical Preparation",
   "MYCHARMOD-LUCY_TACTICAL_PREPARATION.description": "Gain {Block:diff()} Block. Gain {ArmedPower:diff()} Armed.",
   "MYCHARMOD-LUCY_GUARDIAN_CERTIFICATE.title": "Guardian's Certificate",
