@@ -45,6 +45,8 @@
 - Renamed the character to 露西/Lucy, replaced the character description with
   the official 预言少女 passive text, and updated the selection art, Q-style
   avatar, and starting-relic pocket-watch icon.
+- Added a full-screen Lucy character-select background overlay without shipping
+  a .tscn scene.
 - Confirmed Displacement, hover tips, and Temporary HP behavior in combat.
 - Published a private test package at
   `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-01.zip`.
