@@ -25,6 +25,18 @@ public static class LucyDisplacement
         || card.Keywords.Contains(LucyKeywords.Displacement1)
         || card.Keywords.Contains(LucyKeywords.Displacement2);
 
+    public static bool MentionsDisplacement(CardModel card)
+    {
+        if (HasDisplacement(card))
+        {
+            return true;
+        }
+
+        var text = card.GetDescriptionForPile(PileType.None);
+        return text.Contains("位移", StringComparison.Ordinal)
+               || text.Contains("displacement", StringComparison.OrdinalIgnoreCase);
+    }
+
     public static void AddToCard(CardModel card, int amount)
     {
         if (amount <= 0)

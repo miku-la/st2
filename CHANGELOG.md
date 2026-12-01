@@ -36,6 +36,9 @@
   the upgraded card shows 3 without a hardcoded parenthetical.
 - Added a Displacement hover tip to keyword cards and cards that mention the
   Displacement state.
+- Added 26 blue cards, three blue ability powers, and the Unfinished Phantom
+  Sword token.
+- Deferred trigger/counter blue cards pending design clarification.
 - Confirmed Displacement, hover tips, and Temporary HP behavior in combat.
 - Published a private test package at
   `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-11-30.zip`.

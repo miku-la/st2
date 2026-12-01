@@ -13,5 +13,14 @@
   "MYCHARMOD-TEMPORARY_HP_POWER.smartDescription": "Heals at combat end; cleared by unblocked damage.",
   "MYCHARMOD-TEMPORARY_HP_PROTECTION_POWER.title": "Burning Feather",
   "MYCHARMOD-TEMPORARY_HP_PROTECTION_POWER.description": "Your Temporary HP is not cleared by damage this turn.",
-  "MYCHARMOD-TEMPORARY_HP_PROTECTION_POWER.smartDescription": "Temporary HP is protected from damage this turn."
+  "MYCHARMOD-TEMPORARY_HP_PROTECTION_POWER.smartDescription": "Temporary HP is protected from damage this turn.",
+  "MYCHARMOD-INK_BARRIER_POWER.title": "Ink Barrier",
+  "MYCHARMOD-INK_BARRIER_POWER.description": "At the start of each turn, gain Health Limit equal to this power's amount.",
+  "MYCHARMOD-INK_BARRIER_POWER.smartDescription": "Gain Health Limit at the start of each turn.",
+  "MYCHARMOD-STRATEGIZE_POWER.title": "Strategize",
+  "MYCHARMOD-STRATEGIZE_POWER.description": "At the start of each turn, gain Armed equal to this power's amount.",
+  "MYCHARMOD-STRATEGIZE_POWER.smartDescription": "Gain Armed at the start of each turn.",
+  "MYCHARMOD-MESSIAH_PROTOTYPE_POWER.title": "Messiah Blade Prototype",
+  "MYCHARMOD-MESSIAH_PROTOTYPE_POWER.description": "At the start of each turn, add an Unfinished Phantom Sword to your hand.",
+  "MYCHARMOD-MESSIAH_PROTOTYPE_POWER.smartDescription": "Add an Unfinished Phantom Sword each turn."
 }

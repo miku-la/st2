@@ -13,5 +13,14 @@
   "MYCHARMOD-TEMPORARY_HP_POWER.smartDescription": "战斗结束时恢复生命；受到未被格挡的伤害时清除。",
   "MYCHARMOD-TEMPORARY_HP_PROTECTION_POWER.title": "燃烧的羽毛",
   "MYCHARMOD-TEMPORARY_HP_PROTECTION_POWER.description": "本回合内，你的“临时体力”不会因为受到伤害而消失。",
-  "MYCHARMOD-TEMPORARY_HP_PROTECTION_POWER.smartDescription": "本回合内临时体力不会被伤害清除。"
+  "MYCHARMOD-TEMPORARY_HP_PROTECTION_POWER.smartDescription": "本回合内临时体力不会被伤害清除。",
+  "MYCHARMOD-INK_BARRIER_POWER.title": "墨水保护罩",
+  "MYCHARMOD-INK_BARRIER_POWER.description": "每回合开始时获得等同于层数的“体力极限”。",
+  "MYCHARMOD-INK_BARRIER_POWER.smartDescription": "每回合开始时获得“体力极限”。",
+  "MYCHARMOD-STRATEGIZE_POWER.title": "运筹帷幄",
+  "MYCHARMOD-STRATEGIZE_POWER.description": "每回合开始时获得等同于层数的“武装”。",
+  "MYCHARMOD-STRATEGIZE_POWER.smartDescription": "每回合开始时获得“武装”。",
+  "MYCHARMOD-MESSIAH_PROTOTYPE_POWER.title": "弥赛亚刀锋原型",
+  "MYCHARMOD-MESSIAH_PROTOTYPE_POWER.description": "每回合开始时，将 1 张“未完成幻影剑”加入手牌。",
+  "MYCHARMOD-MESSIAH_PROTOTYPE_POWER.smartDescription": "每回合开始时生成 1 张“未完成幻影剑”。"
 }

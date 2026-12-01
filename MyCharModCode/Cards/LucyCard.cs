@@ -158,9 +158,23 @@ public abstract class LucyCard(
 
             if (DynamicVars.ContainsKey("HealthLimitPower")
                 || this is LucyBerserkerBlood
-                || this is LucyStarHand)
+                || this is LucyStarHand
+                || this is LucyFireRebirth)
             {
                 tips.Add(HoverTipFactory.FromPower<HealthLimitPower>());
+            }
+
+            if (this is LucyRally
+                or LucyAvenger
+                or LucyAngelRing
+                or LucyAngelSword)
+            {
+                tips.Add(HoverTipFactory.FromPower<TemporaryHpPower>());
+            }
+
+            if (this is LucyAngelRing or LucyAngelSword)
+            {
+                tips.Add(HoverTipFactory.FromPower<TemporaryHpProtectionPower>());
             }
 
             if (this is LucyBurningFeather)
