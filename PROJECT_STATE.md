@@ -77,9 +77,11 @@ Last updated: 2026-12-01
 - Character presentation:
   - display name: 露西 / Lucy;
   - description uses the official “预言少女” passive text;
-  - character-select background: full-screen 1920×1080 overlay using the
-    official `Lucy.png` art, installed through a Harmony postfix on
+  - character-select background: full-screen 1920×1080 `R.jpg` overlay,
+    installed through a Harmony postfix on
     `NCharacterSelectScreen.SelectCharacter`;
+  - rest-site background: Chrono Ark forest art with the Chrono Ark bonfire,
+    installed through a postfix on `NRestSiteRoom._Ready`;
   - character-select button icon: official `Lucy.png`, composed to 600×900;
   - avatar: official Lucy dialogue-face head (`F_Lucy_0`), 128×128;
   - starting relic icon: Chrono Ark Gambler's Watch pocket-watch icon;
