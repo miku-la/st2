@@ -74,6 +74,13 @@ Last updated: 2026-12-01
 - Cards now show sidebar hover tips for Weapon, Armor, Armed, Health Limit,
   Temporary HP, and Displacement (位移1/位移2).
 - In-combat visuals use a static `character_lucy_battle.png` scaled to 120×342.
+- Character presentation:
+  - display name: 露西 / Lucy;
+  - description uses the official “预言少女” passive text;
+  - character-select art: official `Lucy.png` source, composed to 600×900;
+  - avatar: official Lucy dialogue-face head (`F_Lucy_0`), 128×128;
+  - starting relic icon: Chrono Ark Gambler's Watch pocket-watch icon;
+  - all character UI art is local-only and ignored by Git.
 
 ## Blue cards (2026-12-01)
 

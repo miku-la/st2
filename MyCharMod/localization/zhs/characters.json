@@ -1,0 +1,17 @@
+{
+  "MYCHARMOD-MY_CHAR_MOD.title": "露西",
+  "MYCHARMOD-MY_CHAR_MOD.shortTitle": "露西",
+  "MYCHARMOD-MY_CHAR_MOD.titleObject": "露西",
+  "MYCHARMOD-MY_CHAR_MOD.description": "每一次循环时的记忆都会留在露西的潜意识中，由于这一特殊设定，在重复经历无数次循环后，露西拥有了毫不逊色于调查员的战斗能力。",
+  "MYCHARMOD-MY_CHAR_MOD.pronounObject": "她",
+  "MYCHARMOD-MY_CHAR_MOD.possessiveAdjective": "她的",
+  "MYCHARMOD-MY_CHAR_MOD.pronounPossessive": "她的",
+  "MYCHARMOD-MY_CHAR_MOD.pronounSubject": "她",
+  "MYCHARMOD-MY_CHAR_MOD.goldMonologue": "金币，总是有用的。",
+  "MYCHARMOD-MY_CHAR_MOD.eventDeathPrevention": "我还没有结束。",
+  "MYCHARMOD-MY_CHAR_MOD.aromaPrinciple": "另一条道路的淡淡气息。",
+  "MYCHARMOD-MY_CHAR_MOD.cardsModifierTitle": "露西的卡牌",
+  "MYCHARMOD-MY_CHAR_MOD.cardsModifierDescription": "露西的卡牌现在会出现在奖励和商店中。",
+  "MYCHARMOD-MY_CHAR_MOD.banter.alive.endTurnPing": "随时可以开始。",
+  "MYCHARMOD-MY_CHAR_MOD.banter.dead.endTurnPing": "……"
+}

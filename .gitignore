@@ -20,6 +20,16 @@ MyCharMod/images/relics/lucy_pocket_watch*.png
 MyCharMod/images/relics/big/lucy_pocket_watch*.png
 MyCharMod/images/charui/character_lucy_battle.png
 
+# Lucy character-select/avatar art: local only
+MyCharMod/images/charui/char_select_char_name.png
+MyCharMod/images/charui/char_select_char_name.png.import
+MyCharMod/images/charui/char_select_char_name_locked.png
+MyCharMod/images/charui/char_select_char_name_locked.png.import
+MyCharMod/images/charui/character_icon_char_name.png
+MyCharMod/images/charui/character_icon_char_name.png.import
+MyCharMod/images/charui/map_marker_char_name.png
+MyCharMod/images/charui/map_marker_char_name.png.import
+
 # Local placeholder power icons
 MyCharMod/images/powers/armed_power.png
 MyCharMod/images/powers/displacement_power.png

@@ -42,6 +42,9 @@
   the 29 荆棘王冠 entry; all 36 numbered blue cards are implemented.
 - Converted blue-card upgrade values to dynamic variables so upgrades change
   the actual numbers without hardcoded “升级后 X” text.
+- Renamed the character to 露西/Lucy, replaced the character description with
+  the official 预言少女 passive text, and updated the selection art, Q-style
+  avatar, and starting-relic pocket-watch icon.
 - Confirmed Displacement, hover tips, and Temporary HP behavior in combat.
 - Published a private test package at
   `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-01.zip`.
