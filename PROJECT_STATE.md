@@ -159,6 +159,24 @@ Last updated: 2026-12-01
 - No blue card code or localization has been added.
 - Do not implement blue cards until the complete design is provided.
 
+## End-of-day status (2026-12-01)
+
+- All 36 numbered blue cards are implemented, plus the Unfinished Phantom Sword
+  token and their trigger/ability powers.
+- Blue-card upgrade values are dynamic; no “升级后 X” text is hardcoded in the
+  card descriptions.
+- Character presentation is Lucy:
+  - name 露西 / Lucy;
+  - official 预言少女 description;
+  - `R.jpg` character-select background with `KeepAspectCentered`;
+  - Q-style Lucy avatar;
+  - Gambler's Watch starting-relic icon;
+  - Chrono Ark forest + bonfire rest-site background.
+- Build/publish pass with 0 warnings and 0 errors; MyCharMod loads normally.
+- Latest feature/background commits: `70c6376`, `88234f9`.
+- Test package:
+  `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-01.zip`.
+
 ## Next steps
 
 1. Wait for the completed blue card design, then implement it.
