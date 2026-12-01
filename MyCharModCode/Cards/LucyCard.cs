@@ -123,7 +123,8 @@ public abstract class LucyCard(
                 tips.Add(HoverTipFactory.Static(LucyHoverTips.Armor));
             }
 
-            if (IsWeapon || IsArmor || DynamicVars.ContainsKey("ArmedPower"))
+            if (IsWeapon || IsArmor || DynamicVars.ContainsKey("ArmedPower")
+                || this is LucyCrownOfThorns)
             {
                 tips.Add(HoverTipFactory.FromPower<ArmedPower>());
             }
@@ -143,15 +144,7 @@ public abstract class LucyCard(
                 tips.Add(HoverTipFactory.FromKeyword(
                     IsUpgraded ? LucyKeywords.Displacement2 : LucyKeywords.Displacement1));
             }
-            else if (this is LucyDisplacementStrike
-                     or LucyDraw
-                     or LucyEmergencyEquip
-                     or LucyAmbush
-                     or LucyExecute
-                     or LucyDeliberation
-                     or LucyDarkCross
-                     or LucyFrozenDart
-                     or LucyWhiteMoonSword)
+            else if (LucyDisplacement.MentionsDisplacement(this))
             {
                 tips.Add(HoverTipFactory.FromKeyword(LucyKeywords.Displacement1));
             }
@@ -159,7 +152,8 @@ public abstract class LucyCard(
             if (DynamicVars.ContainsKey("HealthLimitPower")
                 || this is LucyBerserkerBlood
                 || this is LucyStarHand
-                || this is LucyFireRebirth)
+                || this is LucyFireRebirth
+                || this is LucyLateResponse)
             {
                 tips.Add(HoverTipFactory.FromPower<HealthLimitPower>());
             }

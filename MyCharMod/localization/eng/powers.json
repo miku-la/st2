@@ -22,5 +22,20 @@
   "MYCHARMOD-STRATEGIZE_POWER.smartDescription": "Gain Armed at the start of each turn.",
   "MYCHARMOD-MESSIAH_PROTOTYPE_POWER.title": "Messiah Blade Prototype",
   "MYCHARMOD-MESSIAH_PROTOTYPE_POWER.description": "At the start of each turn, add an Unfinished Phantom Sword to your hand.",
-  "MYCHARMOD-MESSIAH_PROTOTYPE_POWER.smartDescription": "Add an Unfinished Phantom Sword each turn."
+  "MYCHARMOD-MESSIAH_PROTOTYPE_POWER.smartDescription": "Add an Unfinished Phantom Sword each turn.",
+  "MYCHARMOD-SCALE_ARMOR_POWER.title": "Scale Armor",
+  "MYCHARMOD-SCALE_ARMOR_POWER.description": "Whenever you enter Displacement, gain this much Block.",
+  "MYCHARMOD-SCALE_ARMOR_POWER.smartDescription": "Gain Block whenever you enter Displacement.",
+  "MYCHARMOD-FISHING_POWER.title": "Fishing",
+  "MYCHARMOD-FISHING_POWER.description": "The first Skill or Attack with a Displacement description each turn draws this many cards.",
+  "MYCHARMOD-FISHING_POWER.smartDescription": "Draw when playing the first Displacement-described Skill/Attack each turn.",
+  "MYCHARMOD-LATE_RESPONSE_POWER.title": "Late Response",
+  "MYCHARMOD-LATE_RESPONSE_POWER.description": "Whenever you gain Health Limit, deal this much damage to ALL enemies.",
+  "MYCHARMOD-LATE_RESPONSE_POWER.smartDescription": "Deal damage when gaining Health Limit.",
+  "MYCHARMOD-COPY_POWER.title": "Copy",
+  "MYCHARMOD-COPY_POWER.description": "The first card with a Displacement keyword played each turn is copied into your hand.",
+  "MYCHARMOD-COPY_POWER.smartDescription": "Copy the first Displacement card played each turn.",
+  "MYCHARMOD-OVERACCELERATION_POWER.title": "Overacceleration",
+  "MYCHARMOD-OVERACCELERATION_POWER.description": "Every third Displacement entry in a turn grants 1 Energy.",
+  "MYCHARMOD-OVERACCELERATION_POWER.smartDescription": "Every 3 Displacement entries in a turn grants 1 Energy."
 }

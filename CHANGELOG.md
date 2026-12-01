@@ -38,7 +38,8 @@
   Displacement state.
 - Added 26 blue cards, three blue ability powers, and the Unfinished Phantom
   Sword token.
-- Deferred trigger/counter blue cards pending design clarification.
+- Completed the remaining 10 blue cards, including trigger/ability effects and
+  the 29 荆棘王冠 entry; all 36 numbered blue cards are implemented.
 - Confirmed Displacement, hover tips, and Temporary HP behavior in combat.
 - Published a private test package at
   `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-11-30.zip`.

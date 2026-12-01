@@ -12,6 +12,12 @@ namespace MyCharMod.MyCharModCode.Mechanics;
 /// </summary>
 public static class LucyDisplacement
 {
+    /// <summary>
+    /// Raised after a player enters Displacement. The amount is the number of
+    /// layers gained and the source is the card that granted it.
+    /// </summary>
+    public static event Func<PlayerChoiceContext, Creature, int, CardModel, Task>? StateEntered;
+
     private static CardKeyword KeywordFor(int amount) =>
         amount >= 2
             ? LucyKeywords.Displacement2
@@ -97,6 +103,17 @@ public static class LucyDisplacement
         {
             power.AppliedBy = source;
             power.SkipNextPlay = true;
+        }
+
+        if (StateEntered == null)
+        {
+            return;
+        }
+
+        foreach (var handler in StateEntered.GetInvocationList()
+                     .Cast<Func<PlayerChoiceContext, Creature, int, CardModel, Task>>())
+        {
+            await handler(choiceContext, owner, amount, source);
         }
     }
 }

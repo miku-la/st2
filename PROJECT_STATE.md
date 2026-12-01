@@ -77,26 +77,22 @@ Last updated: 2026-12-01
 
 ## Blue cards (2026-12-01)
 
-- Implemented 26 blue cards and the Unfinished Phantom Sword token:
-  - 重振旗鼓, 集中生智, 烈火重生, 荒野的旋律, 自然之冠,
-    注入魔法, 盾牌破坏者, 双管散弹枪, 放风筝, 圣剑卡尔萨迦,
-    乘胜追击, 超加速, 战术改变, 复仇者, 野营, 咔擦！,
-    提议, 天使之环, 天使之剑, 特工的眼镜, 冲浪, 堆沙堡,
-    拾取, 墨水保护罩, 运筹帷幄, 弥赛亚刀锋原型.
-- Added InkBarrierPower, StrategizePower, and MessiahPrototypePower.
-- Added the token `LucyUnfinishedPhantomSword`.
-- Build/publish pass with 0 warnings and 0 errors; MyCharMod loads.
-- Deferred pending design clarification:
-  - 1 信仰法杖
-  - 3 贝斯拉德
-  - 7 集中一击
-  - 10 鳞甲
-  - 20 钓鱼
-  - 24 迟来的应对
-  - 28 复制
-  - 29 (number missing from the design)
-  - 30 可能性
-  - 31 超加速（能力）
+- Implemented all 36 numbered blue cards:
+  - 1 信仰法杖, 2 重振旗鼓, 3 贝斯拉德, 4 集中生智,
+    5 烈火重生, 6 荒野的旋律, 7 集中一击, 8 自然之冠,
+    9 注入魔法, 10 鳞甲, 11 盾牌破坏者, 12 双管散弹枪,
+    13 放风筝, 14 圣剑卡尔萨迦, 15 墨水保护罩, 16 乘胜追击,
+    17 超加速, 18 战术改变, 19 运筹帷幄, 20 钓鱼,
+    21 复仇者, 22 野营, 23 咔擦！, 24 迟来的应对,
+    25 提议, 26 天使之环, 27 天使之剑, 28 复制,
+    29 荆棘王冠, 30 可能性, 31 超加速（能力）,
+    32 弥赛亚刀锋原型, 33 特工的眼镜, 34 冲浪,
+    35 堆沙堡, 36 拾取.
+- Added the Unfinished Phantom Sword token.
+- Added trigger/ability powers for entry-based, turn-based, and
+  health-limit-based effects.
+- Build/publish pass with 0 warnings and 0 errors; MyCharMod loads without
+  startup errors.
 
 ### Open question
 

@@ -22,5 +22,20 @@
   "MYCHARMOD-STRATEGIZE_POWER.smartDescription": "每回合开始时获得“武装”。",
   "MYCHARMOD-MESSIAH_PROTOTYPE_POWER.title": "弥赛亚刀锋原型",
   "MYCHARMOD-MESSIAH_PROTOTYPE_POWER.description": "每回合开始时，将 1 张“未完成幻影剑”加入手牌。",
-  "MYCHARMOD-MESSIAH_PROTOTYPE_POWER.smartDescription": "每回合开始时生成 1 张“未完成幻影剑”。"
+  "MYCHARMOD-MESSIAH_PROTOTYPE_POWER.smartDescription": "每回合开始时生成 1 张“未完成幻影剑”。",
+  "MYCHARMOD-SCALE_ARMOR_POWER.title": "鳞甲",
+  "MYCHARMOD-SCALE_ARMOR_POWER.description": "每当你进入“位移”状态时，获得等同于层数的格挡。",
+  "MYCHARMOD-SCALE_ARMOR_POWER.smartDescription": "进入“位移”状态时获得格挡。",
+  "MYCHARMOD-FISHING_POWER.title": "钓鱼",
+  "MYCHARMOD-FISHING_POWER.description": "每回合第一张有“位移”描述的技能或攻击牌，抽等同于层数的牌。",
+  "MYCHARMOD-FISHING_POWER.smartDescription": "每回合第一张“位移”技能/攻击牌抽牌。",
+  "MYCHARMOD-LATE_RESPONSE_POWER.title": "迟来的应对",
+  "MYCHARMOD-LATE_RESPONSE_POWER.description": "每当你获得“体力极限”时，对所有敌人造成等同于层数的伤害。",
+  "MYCHARMOD-LATE_RESPONSE_POWER.smartDescription": "获得“体力极限”时对所有敌人造成伤害。",
+  "MYCHARMOD-COPY_POWER.title": "复制",
+  "MYCHARMOD-COPY_POWER.description": "每回合第一张有“位移”词条的牌会被复制并放入手牌。",
+  "MYCHARMOD-COPY_POWER.smartDescription": "复制每回合第一张“位移”牌。",
+  "MYCHARMOD-OVERACCELERATION_POWER.title": "超加速",
+  "MYCHARMOD-OVERACCELERATION_POWER.description": "一个回合内每进入三次“位移”状态，获得 1 点能量。",
+  "MYCHARMOD-OVERACCELERATION_POWER.smartDescription": "每 3 次进入“位移”获得 1 点能量。"
 }
