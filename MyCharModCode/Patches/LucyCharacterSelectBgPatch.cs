@@ -44,7 +44,7 @@ internal static class LucyCharacterSelectBgPatch
             Name = NodeName,
             Texture = texture,
             ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize,
-            StretchMode = TextureRect.StretchModeEnum.KeepAspectCovered,
+            StretchMode = TextureRect.StretchModeEnum.KeepAspectCentered,
             MouseFilter = Control.MouseFilterEnum.Ignore,
         };
         rect.SetAnchorsAndOffsetsPreset(Control.LayoutPreset.FullRect);

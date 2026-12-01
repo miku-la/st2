@@ -49,6 +49,8 @@
   a .tscn scene.
 - Replaced the character-select background with the requested `R.jpg` art and
   added a Chrono Ark forest/bonfire rest-site background.
+- Switched the R.jpg background to `KeepAspectCentered` and a sharpened
+  1280×720 texture so the full image is visible instead of being cropped.
 - Confirmed Displacement, hover tips, and Temporary HP behavior in combat.
 - Published a private test package at
   `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-01.zip`.
