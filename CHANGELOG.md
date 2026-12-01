@@ -1,4 +1,4 @@
-﻿# Changelog
+# Changelog
 
 ## Unreleased
 
@@ -40,6 +40,8 @@
   Sword token.
 - Completed the remaining 10 blue cards, including trigger/ability effects and
   the 29 荆棘王冠 entry; all 36 numbered blue cards are implemented.
+- Converted blue-card upgrade values to dynamic variables so upgrades change
+  the actual numbers without hardcoded “升级后 X” text.
 - Confirmed Displacement, hover tips, and Temporary HP behavior in combat.
 - Published a private test package at
   `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-01.zip`.

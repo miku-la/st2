@@ -91,6 +91,8 @@ Last updated: 2026-12-01
 - Added the Unfinished Phantom Sword token.
 - Added trigger/ability powers for entry-based, turn-based, and
   health-limit-based effects.
+- Blue-card upgrade values use dynamic variables; card text no longer hardcodes
+  “升级后 X” parentheticals. Upgrades actually change the relevant values.
 - Build/publish pass with 0 warnings and 0 errors; MyCharMod loads without
   startup errors.
 

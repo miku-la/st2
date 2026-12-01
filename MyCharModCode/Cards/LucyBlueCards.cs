@@ -92,6 +92,9 @@ public class LucyFireRebirth : LucyCard
     {
     }
 
+    protected override IEnumerable<DynamicVar> CanonicalVars =>
+        [new DynamicVar("EnergyGain", 2)];
+
     protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
@@ -103,7 +106,12 @@ public class LucyFireRebirth : LucyCard
         }
 
         await PowerCmd.Remove(limit);
-        await PlayerCmd.GainEnergy(IsUpgraded ? 3 : 2, Owner);
+        await PlayerCmd.GainEnergy(DynamicVars["EnergyGain"].IntValue, Owner);
+    }
+
+    protected override void OnUpgrade()
+    {
+        DynamicVars["EnergyGain"].UpgradeValueBy(1);
     }
 }
 
@@ -193,7 +201,7 @@ public class LucyInjectMagic : LucyCard
     }
 
     protected override IEnumerable<DynamicVar> CanonicalVars =>
-        [new BlockVar(7, ValueProp.Move)];
+        [new BlockVar(7, ValueProp.Move), new DynamicVar("Targets", 1)];
 
     public override bool GainsBlock => true;
 
@@ -203,7 +211,7 @@ public class LucyInjectMagic : LucyCard
     {
         await CreatureCmd.GainBlock(Owner.Creature, DynamicVars.Block, cardPlay);
 
-        var count = IsUpgraded ? 2 : 1;
+        var count = DynamicVars["Targets"].IntValue;
         var selected = await CardSelectCmd.FromHand(
             choiceContext,
             Owner,
@@ -223,6 +231,7 @@ public class LucyInjectMagic : LucyCard
     protected override void OnUpgrade()
     {
         DynamicVars.Block.UpgradeValueBy(1);
+        DynamicVars["Targets"].UpgradeValueBy(1);
     }
 }
 
@@ -309,12 +318,15 @@ public class LucyKiteFlying : LucyCard
     {
     }
 
+    protected override IEnumerable<DynamicVar> CanonicalVars =>
+        [new DynamicVar("ArmedGain", 5)];
+
     protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
         var current = Owner.Creature.GetPower<ArmedPower>()?.Amount ?? 0;
-        var gained = current + (IsUpgraded ? 7 : 5);
+        var gained = current + DynamicVars["ArmedGain"].IntValue;
         var extra = gained / 5 * 3;
         var existing = Owner.Creature.GetPower<ArmedPower>();
         if (existing != null)
@@ -328,6 +340,11 @@ public class LucyKiteFlying : LucyCard
             gained + extra,
             Owner.Creature,
             this);
+    }
+
+    protected override void OnUpgrade()
+    {
+        DynamicVars["ArmedGain"].UpgradeValueBy(2);
     }
 }
 
@@ -370,7 +387,7 @@ public class LucyPursuit : LucyCard
     }
 
     protected override IEnumerable<DynamicVar> CanonicalVars =>
-        [new DamageVar(15, ValueProp.Move)];
+        [new DamageVar(15, ValueProp.Move), new DynamicVar("EnergyGain", 3)];
 
     protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
@@ -389,13 +406,14 @@ public class LucyPursuit : LucyCard
 
         if (target.IsDead && !target.IsSecondaryEnemy)
         {
-            await PlayerCmd.GainEnergy(IsUpgraded ? 4 : 3, Owner);
+            await PlayerCmd.GainEnergy(DynamicVars["EnergyGain"].IntValue, Owner);
         }
     }
 
     protected override void OnUpgrade()
     {
         DynamicVars.Damage.UpgradeValueBy(5);
+        DynamicVars["EnergyGain"].UpgradeValueBy(1);
     }
 }
 
@@ -432,6 +450,9 @@ public class LucyTacticalChange : LucyCard
     {
     }
 
+    protected override IEnumerable<DynamicVar> CanonicalVars =>
+        [new DynamicVar("ExtraDraw", 0)];
+
     protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
@@ -446,7 +467,14 @@ public class LucyTacticalChange : LucyCard
         }
 
         await CardPileCmd.Draw(
-            choiceContext, cards.Count + (IsUpgraded ? 1 : 0), Owner);
+            choiceContext,
+            cards.Count + DynamicVars["ExtraDraw"].IntValue,
+            Owner);
+    }
+
+    protected override void OnUpgrade()
+    {
+        DynamicVars["ExtraDraw"].UpgradeValueBy(1);
     }
 }
 
@@ -499,11 +527,14 @@ public class LucyCamping : LucyCard
     {
     }
 
+    protected override IEnumerable<DynamicVar> CanonicalVars =>
+        [new DynamicVar("CampCards", 3)];
+
     protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
-        var count = IsUpgraded ? 4 : 3;
+        var count = DynamicVars["CampCards"].IntValue;
         var selected = await CardSelectCmd.FromHand(
             choiceContext,
             Owner,
@@ -519,6 +550,11 @@ public class LucyCamping : LucyCard
 
         PlayerCmd.EndTurn(Owner, canBackOut: true);
     }
+
+    protected override void OnUpgrade()
+    {
+        DynamicVars["CampCards"].UpgradeValueBy(1);
+    }
 }
 
 [Pool(typeof(MyCharMod.MyCharModCode.Character.MyCharModCardPool))]
@@ -529,6 +565,9 @@ public class LucyClick : LucyCard
     {
     }
 
+    protected override IEnumerable<DynamicVar> CanonicalVars =>
+        [new DynamicVar("EnergyGain", 1)];
+
     protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
@@ -537,8 +576,13 @@ public class LucyClick : LucyCard
         await CardPileCmd.Draw(choiceContext, 1, Owner);
         if (empty)
         {
-            await PlayerCmd.GainEnergy(IsUpgraded ? 2 : 1, Owner);
+            await PlayerCmd.GainEnergy(DynamicVars["EnergyGain"].IntValue, Owner);
         }
+    }
+
+    protected override void OnUpgrade()
+    {
+        DynamicVars["EnergyGain"].UpgradeValueBy(1);
     }
 }
 
@@ -549,6 +593,9 @@ public class LucyProposal : LucyCard
         : base(1, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
     {
     }
+
+    protected override IEnumerable<DynamicVar> CanonicalVars =>
+        [new DynamicVar("Displacement", 1)];
 
     protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
@@ -567,8 +614,13 @@ public class LucyProposal : LucyCard
             return;
         }
 
-        LucyDisplacement.AddToCard(card, IsUpgraded ? 2 : 1);
+        LucyDisplacement.AddToCard(card, DynamicVars["Displacement"].IntValue);
         await CardPileCmd.Add(card, PileType.Draw, CardPilePosition.Top);
+    }
+
+    protected override void OnUpgrade()
+    {
+        DynamicVars["Displacement"].UpgradeValueBy(1);
     }
 }
 
@@ -675,6 +727,9 @@ public class LucySurf : LucyCard
     {
     }
 
+    protected override IEnumerable<DynamicVar> CanonicalVars =>
+        [new DynamicVar("BlockPerCost", 6), new DynamicVar("SpecialBlock", 12)];
+
     protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
@@ -697,10 +752,16 @@ public class LucySurf : LucyCard
         await CardCmd.Exhaust(choiceContext, card);
 
         var block = type is CardType.Status or CardType.Curse or CardType.Quest
-            ? (IsUpgraded ? 15 : 12)
-            : (IsUpgraded ? 8 : 6) * Math.Max(cost, 1);
+            ? DynamicVars["SpecialBlock"].IntValue
+            : DynamicVars["BlockPerCost"].IntValue * Math.Max(cost, 1);
 
         await CreatureCmd.GainBlock(Owner.Creature, block, ValueProp.Move, cardPlay);
+    }
+
+    protected override void OnUpgrade()
+    {
+        DynamicVars["BlockPerCost"].UpgradeValueBy(2);
+        DynamicVars["SpecialBlock"].UpgradeValueBy(3);
     }
 }
 
@@ -712,6 +773,9 @@ public class LucySandcastle : LucyCard
     {
     }
 
+    protected override IEnumerable<DynamicVar> CanonicalVars =>
+        [new DynamicVar("EnergyGain", 1)];
+
     protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
@@ -720,8 +784,13 @@ public class LucySandcastle : LucyCard
 
         if (Owner.PlayerCombatState!.Hand.Cards.Count <= 5)
         {
-            await PlayerCmd.GainEnergy(IsUpgraded ? 2 : 1, Owner);
+            await PlayerCmd.GainEnergy(DynamicVars["EnergyGain"].IntValue, Owner);
         }
+    }
+
+    protected override void OnUpgrade()
+    {
+        DynamicVars["EnergyGain"].UpgradeValueBy(1);
     }
 }
 
