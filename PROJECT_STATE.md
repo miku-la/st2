@@ -1,4 +1,4 @@
-# Project State
+﻿# Project State
 
 Last updated: 2026-12-04
 
@@ -25,7 +25,7 @@ Last updated: 2026-12-04
 - Latest feature commit: `af47486`; the public `main` branch is synchronized
   with GitHub.
 - Private test package:
-  `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-01.zip`.
+  `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-04.zip`.
 
 ## Toolchain
 
@@ -190,7 +190,7 @@ Last updated: 2026-12-04
 - Build/publish pass with 0 warnings and 0 errors; MyCharMod loads normally.
 - Latest feature/background commits: `70c6376`, `88234f9`.
 - Test package:
-  `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-01.zip`.
+  `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-04.zip`.
 
 ## Next steps
 
@@ -216,3 +216,4 @@ E:\st2mod\MyCharMod\PROJECT_STATE.md
 ```
 
 At the end of a session, update this file and `CHANGELOG.md`, then commit/push.
+
