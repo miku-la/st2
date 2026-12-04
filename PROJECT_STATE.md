@@ -177,8 +177,10 @@ Last updated: 2026-12-04
 - 弥赛亚刀锋原型 now generates a sword immediately on play and at each turn
   start; the token now inherits `LucyCard`.
 - Fixed canonical-card cloning (`CreateCloneForPlayer` on `ModelDb.Card<T>()`)
-  by making a mutable clone first; this was the actual cause of the missing
-  sword and the stuck hand/combat turn.
+  by using the game's combat/run `CreateCard` factory; this is the actual cause
+  of the missing sword and the stuck hand/combat turn.
+- The previous mutable-clone attempt produced an uninitialized card and a
+  NullReferenceException; it has been replaced by `CreateCard`.
 
 ## End-of-day status (2026-12-01)
 

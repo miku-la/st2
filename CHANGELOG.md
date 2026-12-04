@@ -66,8 +66,10 @@
   hid the internal Displacement counter/trigger powers, and fixed 弥赛亚刀锋原型
   to generate a sword immediately and use a playable LucyCard token.
 - Fixed the actual Messiah failure: canonical `ModelDb.Card<T>()` instances
-  are now made mutable before cloning, so the generated sword no longer throws
-  `CanonicalModelException` and no longer freezes combat.
+  are now created through the game's `CombatState.CreateCard` factory instead
+  of cloned directly, so the generated sword no longer throws
+  `CanonicalModelException` / `NullReferenceException` and combat no longer
+  freezes.
 - Confirmed Displacement, hover tips, and Temporary HP behavior in combat.
 - Published a private test package at
   `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-04.zip`.
