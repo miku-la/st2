@@ -53,6 +53,9 @@
   1280×720 texture so the full image is visible instead of being cropped.
 - Closed out the 2026-12-01 session: all 36 blue cards and Lucy presentation
   assets are implemented and the test package is refreshed.
+- Added 15 gold cards, the gold ability powers, and the ancient card 深呼吸.
+- Prepared the 管理员的力量 card art from `aaa.webp`; the remaining gold/ancient
+  cards await design clarification.
 - Confirmed Displacement, hover tips, and Temporary HP behavior in combat.
 - Published a private test package at
   `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-01.zip`.

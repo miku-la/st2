@@ -58,6 +58,11 @@ public abstract class LucyCard(
 
     private async Task<int> ConsumeArmed()
     {
+        if (Owner.Creature.HasPower<ArmedLockPower>())
+        {
+            return 0;
+        }
+
         var power = Owner.Creature.GetPower<ArmedPower>();
         if (power == null || power.Amount <= 0)
         {
