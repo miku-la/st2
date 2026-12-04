@@ -152,5 +152,15 @@
   "MYCHARMOD-LUCY_SMALL_CAMERA.title": "Small Camera",
   "MYCHARMOD-LUCY_SMALL_CAMERA.description": "Cards with a Displacement keyword upgrade after you play them.",
   "MYCHARMOD-LUCY_DEEP_BREATH.title": "Deep Breath",
-  "MYCHARMOD-LUCY_DEEP_BREATH.description": "Give every card in your hand Displacement 1. If you are in Displacement, draw 2 cards."
+  "MYCHARMOD-LUCY_DEEP_BREATH.description": "Give every card in your hand Displacement 1. If you are in Displacement, draw 2 cards.",
+  "MYCHARMOD-LUCY_AUTO_CHARGE.title": "Auto Charge",
+  "MYCHARMOD-LUCY_AUTO_CHARGE.description": "At the end of this turn, replay each card you played this turn in order. They cost no Energy.",
+  "MYCHARMOD-LUCY_BLOOD_MIST.title": "Blood Mist",
+  "MYCHARMOD-LUCY_BLOOD_MIST.description": "You no longer enter Displacement. Whenever you would, gain 3 Strength instead.",
+  "MYCHARMOD-LUCY_LAST_HIT.title": "Last Hit",
+  "MYCHARMOD-LUCY_LAST_HIT.description": "Deal {Damage:diff()} damage and Stun the enemy. Exhaust.",
+  "MYCHARMOD-LUCY_TOTAL_ATTACK.title": "Total Attack",
+  "MYCHARMOD-LUCY_TOTAL_ATTACK.description": "Play every card in your hand with the highest Energy cost. Targets are random.",
+  "MYCHARMOD-LUCY_REFLECT_ARMOR.title": "Black Thorn Armor",
+  "MYCHARMOD-LUCY_REFLECT_ARMOR.description": "Gain {Block:diff()} Block. All damage you receive this turn is reflected to the attacker. Armor."
 }

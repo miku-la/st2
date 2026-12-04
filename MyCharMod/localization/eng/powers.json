@@ -55,5 +55,14 @@
   "MYCHARMOD-BREAK_LIMIT_POWER.smartDescription": "Protect Temporary HP after a Displacement card.",
   "MYCHARMOD-SMALL_CAMERA_POWER.title": "Small Camera",
   "MYCHARMOD-SMALL_CAMERA_POWER.description": "Displacement-keyword cards upgrade after being played.",
-  "MYCHARMOD-SMALL_CAMERA_POWER.smartDescription": "Upgrade Displacement cards after playing them."
+  "MYCHARMOD-SMALL_CAMERA_POWER.smartDescription": "Upgrade Displacement cards after playing them.",
+  "MYCHARMOD-AUTO_CHARGE_POWER.title": "Auto Charge",
+  "MYCHARMOD-AUTO_CHARGE_POWER.description": "Replay cards played this turn at end of turn.",
+  "MYCHARMOD-AUTO_CHARGE_POWER.smartDescription": "Replay this turn's cards at end of turn.",
+  "MYCHARMOD-BLOOD_MIST_POWER.title": "Blood Mist",
+  "MYCHARMOD-BLOOD_MIST_POWER.description": "Displacement entry is replaced by gaining 3 Strength.",
+  "MYCHARMOD-BLOOD_MIST_POWER.smartDescription": "Gain Strength instead of entering Displacement.",
+  "MYCHARMOD-REFLECT_DAMAGE_POWER.title": "Black Thorn Armor",
+  "MYCHARMOD-REFLECT_DAMAGE_POWER.description": "All damage received this turn is reflected to the attacker.",
+  "MYCHARMOD-REFLECT_DAMAGE_POWER.smartDescription": "Reflect all damage to the attacker this turn."
 }

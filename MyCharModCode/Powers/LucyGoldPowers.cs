@@ -1,3 +1,4 @@
+using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
@@ -5,6 +6,8 @@ using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.ValueProps;
+using MyCharMod.MyCharModCode.Cards;
 using MyCharMod.MyCharModCode.Mechanics;
 
 namespace MyCharMod.MyCharModCode.Powers;
@@ -179,3 +182,100 @@ public class SmallCameraPower : MyCharModPower
         return Task.CompletedTask;
     }
 }
+
+/// <summary>自动蓄力: replay cards played this turn at end of turn.</summary>
+public class AutoChargePower : MyCharModPower
+{
+    private readonly List<CardModel> _played = [];
+    private bool _replaying;
+
+    public override PowerType Type => PowerType.Buff;
+
+    public override PowerStackType StackType => PowerStackType.Single;
+
+    public override Task AfterCardPlayed(
+        PlayerChoiceContext choiceContext,
+        CardPlay cardPlay)
+    {
+        if (!_replaying
+            && cardPlay.Card.Owner == Owner.Player
+            && cardPlay.Card is not LucyAutoCharge)
+        {
+            _played.Add(cardPlay.Card);
+        }
+
+        return Task.CompletedTask;
+    }
+
+    public override async Task BeforeSideTurnEnd(
+        PlayerChoiceContext choiceContext,
+        CombatSide side,
+        IEnumerable<Creature> participants)
+    {
+        if (side != CombatSide.Player || Owner.Player == null || _played.Count == 0)
+        {
+            return;
+        }
+
+        _replaying = true;
+        var cards = _played.ToList();
+        _played.Clear();
+
+        foreach (var card in cards)
+        {
+            await CardCmd.AutoPlay(choiceContext, card, null);
+        }
+
+        _replaying = false;
+    }
+}
+
+/// <summary>血色迷雾: entering Displacement is replaced by gaining Strength.</summary>
+public class BloodMistPower : MyCharModPower
+{
+    public override PowerType Type => PowerType.Buff;
+
+    public override PowerStackType StackType => PowerStackType.Single;
+}
+
+/// <summary>黑色荆棘铠甲: reflect all damage received this turn to the attacker.</summary>
+public class ReflectDamagePower : MyCharModPower
+{
+    public override PowerType Type => PowerType.Buff;
+
+    public override PowerStackType StackType => PowerStackType.Single;
+
+    public override async Task AfterPlayerTurnStart(
+        PlayerChoiceContext choiceContext,
+        Player player)
+    {
+        if (player == Owner.Player)
+        {
+            await PowerCmd.Remove(this);
+        }
+    }
+
+    public override async Task AfterDamageReceived(
+        PlayerChoiceContext choiceContext,
+        Creature target,
+        DamageResult result,
+        ValueProp props,
+        Creature? dealer,
+        CardModel? cardSource)
+    {
+        if (target != Owner || dealer == null || result.TotalDamage <= 0)
+        {
+            return;
+        }
+
+        await CreatureCmd.Damage(
+            choiceContext,
+            dealer,
+            result.TotalDamage,
+            ValueProp.Unpowered,
+            Owner,
+            null,
+            null);
+    }
+}
+

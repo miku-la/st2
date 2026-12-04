@@ -152,5 +152,15 @@
   "MYCHARMOD-LUCY_SMALL_CAMERA.title": "小型相机",
   "MYCHARMOD-LUCY_SMALL_CAMERA.description": "有“位移”词条的牌打出后会升级。",
   "MYCHARMOD-LUCY_DEEP_BREATH.title": "深呼吸",
-  "MYCHARMOD-LUCY_DEEP_BREATH.description": "为你手牌中的所有牌添加“位移1”。若你处于“位移”状态，抽 2 张牌。"
+  "MYCHARMOD-LUCY_DEEP_BREATH.description": "为你手牌中的所有牌添加“位移1”。若你处于“位移”状态，抽 2 张牌。",
+  "MYCHARMOD-LUCY_AUTO_CHARGE.title": "自动蓄力",
+  "MYCHARMOD-LUCY_AUTO_CHARGE.description": "本回合结束时，按本回合打出的顺序再次打出这些牌。无需支付费用。",
+  "MYCHARMOD-LUCY_BLOOD_MIST.title": "血色迷雾",
+  "MYCHARMOD-LUCY_BLOOD_MIST.description": "你不再进入“位移”状态。每当你本应进入“位移”时，改为获得 3 点力量。",
+  "MYCHARMOD-LUCY_LAST_HIT.title": "最后一击",
+  "MYCHARMOD-LUCY_LAST_HIT.description": "造成 {Damage:diff()} 点伤害并击晕敌人。消耗。",
+  "MYCHARMOD-LUCY_TOTAL_ATTACK.title": "总攻",
+  "MYCHARMOD-LUCY_TOTAL_ATTACK.description": "打出你手牌中所有费用最高的牌。目标随机。",
+  "MYCHARMOD-LUCY_REFLECT_ARMOR.title": "黑色荆棘铠甲",
+  "MYCHARMOD-LUCY_REFLECT_ARMOR.description": "获得 {Block:diff()} 点格挡。你本回合受到的所有伤害都会反弹给攻击者。防具。"
 }

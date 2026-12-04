@@ -55,5 +55,14 @@
   "MYCHARMOD-BREAK_LIMIT_POWER.smartDescription": "位移牌后保护临时体力。",
   "MYCHARMOD-SMALL_CAMERA_POWER.title": "小型相机",
   "MYCHARMOD-SMALL_CAMERA_POWER.description": "有“位移”词条的牌打出后升级。",
-  "MYCHARMOD-SMALL_CAMERA_POWER.smartDescription": "位移牌使用后升级。"
+  "MYCHARMOD-SMALL_CAMERA_POWER.smartDescription": "位移牌使用后升级。",
+  "MYCHARMOD-AUTO_CHARGE_POWER.title": "自动蓄力",
+  "MYCHARMOD-AUTO_CHARGE_POWER.description": "回合结束时再次打出本回合打出的牌。",
+  "MYCHARMOD-AUTO_CHARGE_POWER.smartDescription": "回合结束时再次打出本回合的牌。",
+  "MYCHARMOD-BLOOD_MIST_POWER.title": "血色迷雾",
+  "MYCHARMOD-BLOOD_MIST_POWER.description": "进入“位移”改为获得 3 点力量。",
+  "MYCHARMOD-BLOOD_MIST_POWER.smartDescription": "以力量代替进入位移。",
+  "MYCHARMOD-REFLECT_DAMAGE_POWER.title": "黑色荆棘铠甲",
+  "MYCHARMOD-REFLECT_DAMAGE_POWER.description": "本回合受到的所有伤害反弹给攻击者。",
+  "MYCHARMOD-REFLECT_DAMAGE_POWER.smartDescription": "将本回合伤害反弹给攻击者。"
 }

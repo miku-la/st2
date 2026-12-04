@@ -3,6 +3,7 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Models.Powers;
 using MyCharMod.MyCharModCode.Powers;
 
 namespace MyCharMod.MyCharModCode.Mechanics;
@@ -86,6 +87,13 @@ public static class LucyDisplacement
     {
         if (amount <= 0)
         {
+            return;
+        }
+
+        if (owner.HasPower<BloodMistPower>())
+        {
+            await PowerCmd.Apply<StrengthPower>(
+                choiceContext, owner, 3, owner, source);
             return;
         }
 

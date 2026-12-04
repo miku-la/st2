@@ -1,4 +1,4 @@
-﻿# Changelog
+# Changelog
 
 ## Unreleased
 
@@ -54,6 +54,8 @@
 - Closed out the 2026-12-01 session: all 36 blue cards and Lucy presentation
   assets are implemented and the test package is refreshed.
 - Added 15 gold cards, the gold ability powers, and the ancient card 深呼吸.
+- Added 5 more gold cards including 自动蓄力, 血色迷雾, 最后一击, 总攻,
+  and 黑色荆棘铠甲.
 - Prepared the 管理员的力量 card art from `aaa.webp`; the remaining gold/ancient
   cards await design clarification.
 - Confirmed Displacement, hover tips, and Temporary HP behavior in combat.
