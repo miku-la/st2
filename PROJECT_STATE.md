@@ -1,4 +1,4 @@
-# Project State
+﻿# Project State
 
 Last updated: 2026-12-05
 
@@ -22,7 +22,7 @@ Last updated: 2026-12-05
   new cards without localization formatting errors.
 - User confirmed in combat that Displacement, hover tips, and the new
   Health Limit/Temporary HP behavior work.
-- Latest feature commit: `ea39aca`; the public `main` branch is synchronized
+- Latest feature commit: `2067393`; the public `main` branch is synchronized
   with GitHub.
 - Private test package:
   `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-05.zip`.
@@ -182,7 +182,7 @@ Last updated: 2026-12-05
 - 混乱打击 now uses official art and `{CalculatedDamage:diff()}`; the internal
   Displacement counter/trigger powers are hidden.
 - Build/publish pass with 0 warnings and 0 errors.
-- Latest commit: `ea39aca`.
+- Latest commit: `2067393`.
 - Test package:
   `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-05.zip`.
 
@@ -234,4 +234,5 @@ E:\st2mod\MyCharMod\PROJECT_STATE.md
 ```
 
 At the end of a session, update this file and `CHANGELOG.md`, then commit/push.
+
 
