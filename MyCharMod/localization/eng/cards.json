@@ -164,7 +164,7 @@
   "MYCHARMOD-LUCY_REFLECT_ARMOR.title": "Black Thorn Armor",
   "MYCHARMOD-LUCY_REFLECT_ARMOR.description": "Gain {Block:diff()} Block. All damage you receive this turn is reflected to the attacker. Armor.",
   "MYCHARMOD-LUCY_CHAOS_STRIKE.title": "Chaos Strike",
-  "MYCHARMOD-LUCY_CHAOS_STRIKE.description": "Deal {Damage:diff()} damage. Damage increases by 5 for each Displacement entry this combat, and is doubled while you are in Displacement.",
+  "MYCHARMOD-LUCY_CHAOS_STRIKE.description": "Deal {CalculatedDamage:diff()} damage. Damage increases by 5 for each Displacement entry this combat, and is doubled while you are in Displacement.",
   "MYCHARMOD-LUCY_GOLD_SPADE_ACE.title": "Golden Ace of Spades",
   "MYCHARMOD-LUCY_GOLD_SPADE_ACE.description": "Gain {Block:diff()} Block. Generate a Dark Ace of Spades; Dark Aces are free and cannot generate Golden Aces this turn.",
   "MYCHARMOD-LUCY_DARK_SPADE_ACE.title": "Dark Ace of Spades",

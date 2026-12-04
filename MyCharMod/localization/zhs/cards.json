@@ -164,7 +164,7 @@
   "MYCHARMOD-LUCY_REFLECT_ARMOR.title": "黑色荆棘铠甲",
   "MYCHARMOD-LUCY_REFLECT_ARMOR.description": "获得 {Block:diff()} 点格挡。你本回合受到的所有伤害都会反弹给攻击者。防具。",
   "MYCHARMOD-LUCY_CHAOS_STRIKE.title": "混乱打击",
-  "MYCHARMOD-LUCY_CHAOS_STRIKE.description": "造成 {Damage:diff()} 点伤害。本场战斗每进入一次“位移”，伤害增加 5 点；处于“位移”状态时伤害翻倍。",
+  "MYCHARMOD-LUCY_CHAOS_STRIKE.description": "造成 {CalculatedDamage:diff()} 点伤害。本场战斗每进入一次“位移”，伤害增加 5 点；处于“位移”状态时伤害翻倍。",
   "MYCHARMOD-LUCY_GOLD_SPADE_ACE.title": "黄金黑桃A",
   "MYCHARMOD-LUCY_GOLD_SPADE_ACE.description": "获得 {Block:diff()} 点格挡。生成一张“暗金黑桃A”；本回合暗金黑桃A费用为0，且不能再生成黄金黑桃A。",
   "MYCHARMOD-LUCY_DARK_SPADE_ACE.title": "暗金黑桃A",

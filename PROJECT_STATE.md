@@ -1,6 +1,6 @@
 # Project State
 
-Last updated: 2026-12-04
+Last updated: 2026-12-05
 
 ## Repository
 
@@ -22,10 +22,10 @@ Last updated: 2026-12-04
   new cards without localization formatting errors.
 - User confirmed in combat that Displacement, hover tips, and the new
   Health Limit/Temporary HP behavior work.
-- Latest feature commit: `af47486`; the public `main` branch is synchronized
+- Latest feature commit: `ea39aca`; the public `main` branch is synchronized
   with GitHub.
 - Private test package:
-  `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-04.zip`.
+  `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-05.zip`.
 
 ## Toolchain
 
@@ -107,10 +107,6 @@ Last updated: 2026-12-04
 - Build/publish pass with 0 warnings and 0 errors; MyCharMod loads without
   startup errors.
 
-### Open question
-
-- Confirm the final name/icon for the starting relic. Current placeholder:
-  “露西的怀表” + a Lucy skill icon.
 
 ## Lucy reference material
 
@@ -151,12 +147,6 @@ Last updated: 2026-12-04
   0.114 beta; keep them disabled until fixed.
 - `dist/` is a convenience copy; the game loads from `mods/MyCharMod/`.
 
-## Blue card design (in progress)
-
-- The user is still designing the blue cards.
-- The blue card design document has **not** been sent yet.
-- No blue card code or localization has been added.
-- Do not implement blue cards until the complete design is provided.
 
 ## Gold / ancient cards (2026-12-04)
 
@@ -182,6 +172,20 @@ Last updated: 2026-12-04
 - The previous mutable-clone attempt produced an uninitialized card and a
   NullReferenceException; it has been replaced by `CreateCard`.
 
+## End-of-day status (2026-12-05)
+
+- All 25 gold cards and both ancient cards are implemented.
+- 弥赛亚刀锋原型 was fixed by using the game's own
+  `CombatState.CreateCard` factory instead of cloning canonical cards. The
+  latest log shows the generated `MYCHARMOD-LUCY_UNFINISHED_PHANTOM_SWORD`
+  being played repeatedly, with no CanonicalModelException or NullReference.
+- 混乱打击 now uses official art and `{CalculatedDamage:diff()}`; the internal
+  Displacement counter/trigger powers are hidden.
+- Build/publish pass with 0 warnings and 0 errors.
+- Latest commit: `ea39aca`.
+- Test package:
+  `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-05.zip`.
+
 ## End-of-day status (2026-12-01)
 
 - All 36 numbered blue cards are implemented, plus the Unfinished Phantom Sword
@@ -198,7 +202,7 @@ Last updated: 2026-12-04
 - Build/publish pass with 0 warnings and 0 errors; MyCharMod loads normally.
 - Latest feature/background commits: `70c6376`, `88234f9`.
 - Test package:
-  `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-04.zip`.
+  `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-05.zip`.
 
 ## Next steps
 

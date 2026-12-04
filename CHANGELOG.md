@@ -72,9 +72,11 @@
   freezes.
 - Confirmed Displacement, hover tips, and Temporary HP behavior in combat.
 - Published a private test package at
-  `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-04.zip`.
-- Blue card design started by the user; implementation is waiting for the
-  complete design document.
+  `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-05.zip`.
+- All 25 gold cards and both ancient cards are now implemented.
+- Confirmed the Messiah fix in the game log: generated phantom swords are
+  played normally, with no canonical/null exceptions.
+- Fixed 混乱打击's `{CalculatedDamage}` localization selector.
 
 ## Release format
 
