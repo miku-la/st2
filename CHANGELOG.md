@@ -62,6 +62,9 @@
 - Added ancient card 管理员的力量 with a two-button draw/energy popup.
 - Fixed Displacement keywords on status and other non-Lucy cards so they enter
   the Displacement state after being played.
+- Replaced 混乱打击's incorrect casino art with the official `LucyC_6_0` art,
+  hid the internal Displacement counter/trigger powers, and fixed 弥赛亚刀锋原型
+  to generate a sword immediately and use a playable LucyCard token.
 - Confirmed Displacement, hover tips, and Temporary HP behavior in combat.
 - Published a private test package at
   `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-04.zip`.

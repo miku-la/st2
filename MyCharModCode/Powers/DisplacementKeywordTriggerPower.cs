@@ -16,6 +16,8 @@ public class DisplacementKeywordTriggerPower : MyCharModPower
 
     public override PowerStackType StackType => PowerStackType.Single;
 
+    protected override bool IsVisibleInternal => false;
+
     public override async Task AfterCardPlayed(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)

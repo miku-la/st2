@@ -98,7 +98,7 @@
   "MYCHARMOD-LUCY_STRATEGIZE.title": "Strategize",
   "MYCHARMOD-LUCY_STRATEGIZE.description": "At the start of each turn, gain {StrategizePower:diff()} Armed.",
   "MYCHARMOD-LUCY_MESSIAH_PROTOTYPE.title": "Messiah Blade Prototype",
-  "MYCHARMOD-LUCY_MESSIAH_PROTOTYPE.description": "At the start of each turn, add an Unfinished Phantom Sword to your hand.",
+  "MYCHARMOD-LUCY_MESSIAH_PROTOTYPE.description": "When played and at the start of each turn, add 1 Unfinished Phantom Sword to your hand.",
   "MYCHARMOD-LUCY_UNFINISHED_PHANTOM_SWORD.title": "Unfinished Phantom Sword",
   "MYCHARMOD-LUCY_UNFINISHED_PHANTOM_SWORD.description": "Deal {Damage:diff()} damage. Enter Displacement 1. Exhaust. Weapon.",
   "MYCHARMOD-LUCY_FAITH_STAFF.title": "Staff of Faith",

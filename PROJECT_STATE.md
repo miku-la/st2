@@ -171,7 +171,11 @@ Last updated: 2026-12-04
 - 管理员的力量 uses an `NVerticalPopup` with “抽 2 张牌” / “回复 1 点能量” buttons.
 - Build/publish pass with 0 warnings and 0 errors; Mod loads normally.
 - Fixed Displacement keywords on status/non-Lucy cards through
-  `DisplacementKeywordTriggerPower`, applied by the starter relic.
+  `DisplacementKeywordTriggerPower`, applied by the starter relic; its counter
+  and trigger powers are hidden from the status bar.
+- Fixed 混乱打击 artwork to use the official `LucyC_6_0` art.
+- 弥赛亚刀锋原型 now generates a sword immediately on play and at each turn
+  start; the token now inherits `LucyCard`.
 
 ## End-of-day status (2026-12-01)
 

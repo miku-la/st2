@@ -98,7 +98,7 @@
   "MYCHARMOD-LUCY_STRATEGIZE.title": "运筹帷幄",
   "MYCHARMOD-LUCY_STRATEGIZE.description": "每回合开始时获得 {StrategizePower:diff()} 层“武装”。",
   "MYCHARMOD-LUCY_MESSIAH_PROTOTYPE.title": "弥赛亚刀锋原型",
-  "MYCHARMOD-LUCY_MESSIAH_PROTOTYPE.description": "每回合开始时，将 1 张“未完成幻影剑”加入手牌。",
+  "MYCHARMOD-LUCY_MESSIAH_PROTOTYPE.description": "打出时及每回合开始时，将 1 张“未完成幻影剑”加入手牌。",
   "MYCHARMOD-LUCY_UNFINISHED_PHANTOM_SWORD.title": "未完成幻影剑",
   "MYCHARMOD-LUCY_UNFINISHED_PHANTOM_SWORD.description": "造成 {Damage:diff()} 点伤害。进入“位移1”状态。消耗。武器。",
   "MYCHARMOD-LUCY_FAITH_STAFF.title": "信仰法杖",

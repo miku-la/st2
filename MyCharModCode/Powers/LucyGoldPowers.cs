@@ -189,6 +189,8 @@ public class DisplacementEntryCounterPower : MyCharModPower
     public override PowerType Type => PowerType.Buff;
 
     public override PowerStackType StackType => PowerStackType.Counter;
+
+    protected override bool IsVisibleInternal => false;
 }
 
 /// <summary>Prevents the two spade aces from generating each other repeatedly.</summary>
@@ -200,6 +202,8 @@ public class SpadeLockPower : MyCharModPower
     public override PowerType Type => PowerType.Buff;
 
     public override PowerStackType StackType => PowerStackType.Single;
+
+    protected override bool IsVisibleInternal => false;
 
     public override Task AfterPlayerTurnStart(
         PlayerChoiceContext choiceContext,

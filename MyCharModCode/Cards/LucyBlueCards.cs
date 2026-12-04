@@ -903,6 +903,11 @@ public class LucyMessiahPrototype : LucyCard
     {
         await PowerCmd.Apply<MessiahPrototypePower>(
             choiceContext, Owner.Creature, 1, Owner.Creature, this);
+
+        var token = ModelDb.Card<LucyUnfinishedPhantomSword>()
+            .CreateCloneForPlayer(Owner);
+        await CardPileCmd.AddGeneratedCardToCombat(
+            token, PileType.Hand, Owner, CardPilePosition.Bottom);
     }
 
     protected override void OnUpgrade()
