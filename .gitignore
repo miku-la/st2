@@ -55,3 +55,6 @@ packages/
 *.log
 *.tmp
 Directory.Build.props
+# Local Chrono Ark-derived power icon
+MyCharMod/images/powers/messiah_prototype_power.png
+MyCharMod/images/powers/big/messiah_prototype_power.png
