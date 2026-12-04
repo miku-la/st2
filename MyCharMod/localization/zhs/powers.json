@@ -76,5 +76,8 @@
   "MYCHARMOD-ADMINISTRATOR_POWER.smartDescription": "位移牌后选择抽牌或回复能量。",
   "MYCHARMOD-ADMINISTRATOR_POWER.choice": "选择一项：",
   "MYCHARMOD-ADMINISTRATOR_POWER.draw": "抽 2 张牌",
-  "MYCHARMOD-ADMINISTRATOR_POWER.energy": "回复 1 点能量"
+  "MYCHARMOD-ADMINISTRATOR_POWER.energy": "回复 1 点能量",
+  "MYCHARMOD-DISPLACEMENT_KEYWORD_TRIGGER_POWER.title": "位移触发",
+  "MYCHARMOD-DISPLACEMENT_KEYWORD_TRIGGER_POWER.description": "使状态牌等非露西卡牌上的“位移”词条正常生效。",
+  "MYCHARMOD-DISPLACEMENT_KEYWORD_TRIGGER_POWER.smartDescription": "使状态牌上的位移词条生效。"
 }

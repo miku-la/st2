@@ -76,5 +76,8 @@
   "MYCHARMOD-ADMINISTRATOR_POWER.smartDescription": "Choose draw or Energy after Displacement cards.",
   "MYCHARMOD-ADMINISTRATOR_POWER.choice": "Choose one:",
   "MYCHARMOD-ADMINISTRATOR_POWER.draw": "Draw 2 cards",
-  "MYCHARMOD-ADMINISTRATOR_POWER.energy": "Gain 1 Energy"
+  "MYCHARMOD-ADMINISTRATOR_POWER.energy": "Gain 1 Energy",
+  "MYCHARMOD-DISPLACEMENT_KEYWORD_TRIGGER_POWER.title": "Displacement Trigger",
+  "MYCHARMOD-DISPLACEMENT_KEYWORD_TRIGGER_POWER.description": "Resolves Displacement keywords on status and other non-Lucy cards.",
+  "MYCHARMOD-DISPLACEMENT_KEYWORD_TRIGGER_POWER.smartDescription": "Resolves Displacement on status cards."
 }

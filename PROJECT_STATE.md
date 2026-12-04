@@ -171,6 +171,8 @@ Last updated: 2026-12-04
   - 深呼吸, 管理员的力量.
 - 管理员的力量 uses an `NVerticalPopup` with “抽 2 张牌” / “回复 1 点能量” buttons.
 - Build/publish pass with 0 warnings and 0 errors; Mod loads normally.
+- Fixed Displacement keywords on status/non-Lucy cards through
+  `DisplacementKeywordTriggerPower`, applied by the starter relic.
 
 ## End-of-day status (2026-12-01)
 

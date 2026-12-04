@@ -38,6 +38,12 @@ public class LucyPocketWatch : MyCharModRelic
                 choiceContext, player.Creature, 1, player.Creature, null);
         }
 
+        if (!player.Creature.HasPower<DisplacementKeywordTriggerPower>())
+        {
+            await PowerCmd.Apply<DisplacementKeywordTriggerPower>(
+                choiceContext, player.Creature, 1, player.Creature, null);
+        }
+
         if (_pending)
         {
             _pending = !TryApply();

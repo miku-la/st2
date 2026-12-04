@@ -59,6 +59,8 @@
 - Finished the remaining gold cards: 混乱打击, 黄金黑桃A, 暗金黑桃A,
   重复利用, 梭哈.
 - Added ancient card 管理员的力量 with a two-button draw/energy popup.
+- Fixed Displacement keywords on status and other non-Lucy cards so they enter
+  the Displacement state after being played.
 - Confirmed Displacement, hover tips, and Temporary HP behavior in combat.
 - Published a private test package at
   `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-04.zip`.
