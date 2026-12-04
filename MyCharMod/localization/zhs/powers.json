@@ -64,5 +64,17 @@
   "MYCHARMOD-BLOOD_MIST_POWER.smartDescription": "以力量代替进入位移。",
   "MYCHARMOD-REFLECT_DAMAGE_POWER.title": "黑色荆棘铠甲",
   "MYCHARMOD-REFLECT_DAMAGE_POWER.description": "本回合受到的所有伤害反弹给攻击者。",
-  "MYCHARMOD-REFLECT_DAMAGE_POWER.smartDescription": "将本回合伤害反弹给攻击者。"
+  "MYCHARMOD-REFLECT_DAMAGE_POWER.smartDescription": "将本回合伤害反弹给攻击者。",
+  "MYCHARMOD-DISPLACEMENT_ENTRY_COUNTER_POWER.title": "位移计数",
+  "MYCHARMOD-DISPLACEMENT_ENTRY_COUNTER_POWER.description": "记录本场战斗进入“位移”状态的次数。",
+  "MYCHARMOD-DISPLACEMENT_ENTRY_COUNTER_POWER.smartDescription": "记录本场战斗的位移次数。",
+  "MYCHARMOD-SPADE_LOCK_POWER.title": "黑桃锁定",
+  "MYCHARMOD-SPADE_LOCK_POWER.description": "本回合防止两张黑桃A反复生成。",
+  "MYCHARMOD-SPADE_LOCK_POWER.smartDescription": "本回合防止黑桃A循环生成。",
+  "MYCHARMOD-ADMINISTRATOR_POWER.title": "管理员的力量",
+  "MYCHARMOD-ADMINISTRATOR_POWER.description": "使用有“位移”描述的牌后，选择抽 2 张牌或回复 1 点能量。",
+  "MYCHARMOD-ADMINISTRATOR_POWER.smartDescription": "位移牌后选择抽牌或回复能量。",
+  "MYCHARMOD-ADMINISTRATOR_POWER.choice": "选择一项：",
+  "MYCHARMOD-ADMINISTRATOR_POWER.draw": "抽 2 张牌",
+  "MYCHARMOD-ADMINISTRATOR_POWER.energy": "回复 1 点能量"
 }

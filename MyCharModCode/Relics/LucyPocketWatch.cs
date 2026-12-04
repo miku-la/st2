@@ -1,7 +1,9 @@
+using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Relics;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MyCharMod.MyCharModCode.Mechanics;
+using MyCharMod.MyCharModCode.Powers;
 
 namespace MyCharMod.MyCharModCode.Relics;
 
@@ -21,16 +23,25 @@ public class LucyPocketWatch : MyCharModRelic
         return Task.CompletedTask;
     }
 
-    public override Task AfterPlayerTurnStart(
+    public override async Task AfterPlayerTurnStart(
         PlayerChoiceContext choiceContext,
         Player player)
     {
+        if (player != Owner)
+        {
+            return;
+        }
+
+        if (!player.Creature.HasPower<DisplacementEntryCounterPower>())
+        {
+            await PowerCmd.Apply<DisplacementEntryCounterPower>(
+                choiceContext, player.Creature, 1, player.Creature, null);
+        }
+
         if (_pending)
         {
             _pending = !TryApply();
         }
-
-        return Task.CompletedTask;
     }
 
     private bool TryApply()

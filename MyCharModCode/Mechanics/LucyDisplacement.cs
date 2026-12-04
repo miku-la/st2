@@ -113,6 +113,12 @@ public static class LucyDisplacement
             power.SkipNextPlay = true;
         }
 
+        if (owner.HasPower<DisplacementEntryCounterPower>())
+        {
+            await PowerCmd.Apply<DisplacementEntryCounterPower>(
+                choiceContext, owner, 1, owner, source);
+        }
+
         if (StateEntered == null)
         {
             return;

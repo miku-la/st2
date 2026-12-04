@@ -56,8 +56,9 @@
 - Added 15 gold cards, the gold ability powers, and the ancient card 深呼吸.
 - Added 5 more gold cards including 自动蓄力, 血色迷雾, 最后一击, 总攻,
   and 黑色荆棘铠甲.
-- Prepared the 管理员的力量 card art from `aaa.webp`; the remaining gold/ancient
-  cards await design clarification.
+- Finished the remaining gold cards: 混乱打击, 黄金黑桃A, 暗金黑桃A,
+  重复利用, 梭哈.
+- Added ancient card 管理员的力量 with a two-button draw/energy popup.
 - Confirmed Displacement, hover tips, and Temporary HP behavior in combat.
 - Published a private test package at
   `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-04.zip`.

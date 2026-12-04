@@ -162,5 +162,17 @@
   "MYCHARMOD-LUCY_TOTAL_ATTACK.title": "总攻",
   "MYCHARMOD-LUCY_TOTAL_ATTACK.description": "打出你手牌中所有费用最高的牌。目标随机。",
   "MYCHARMOD-LUCY_REFLECT_ARMOR.title": "黑色荆棘铠甲",
-  "MYCHARMOD-LUCY_REFLECT_ARMOR.description": "获得 {Block:diff()} 点格挡。你本回合受到的所有伤害都会反弹给攻击者。防具。"
+  "MYCHARMOD-LUCY_REFLECT_ARMOR.description": "获得 {Block:diff()} 点格挡。你本回合受到的所有伤害都会反弹给攻击者。防具。",
+  "MYCHARMOD-LUCY_CHAOS_STRIKE.title": "混乱打击",
+  "MYCHARMOD-LUCY_CHAOS_STRIKE.description": "造成 {Damage:diff()} 点伤害。本场战斗每进入一次“位移”，伤害增加 5 点；处于“位移”状态时伤害翻倍。",
+  "MYCHARMOD-LUCY_GOLD_SPADE_ACE.title": "黄金黑桃A",
+  "MYCHARMOD-LUCY_GOLD_SPADE_ACE.description": "获得 {Block:diff()} 点格挡。生成一张“暗金黑桃A”；本回合暗金黑桃A费用为0，且不能再生成黄金黑桃A。",
+  "MYCHARMOD-LUCY_DARK_SPADE_ACE.title": "暗金黑桃A",
+  "MYCHARMOD-LUCY_DARK_SPADE_ACE.description": "造成 {Damage:diff()} 点伤害。生成一张“黄金黑桃A”；本回合黄金黑桃A费用为0，且不能再生成暗金黑桃A。武器。",
+  "MYCHARMOD-LUCY_REUSE.title": "重复利用",
+  "MYCHARMOD-LUCY_REUSE.description": "抽 {Cards:diff()} 张牌，弃 2 张牌，然后将此牌返回手牌。此牌本回合费用加 1。",
+  "MYCHARMOD-LUCY_SHOWDOWN.title": "梭哈",
+  "MYCHARMOD-LUCY_SHOWDOWN.description": "本回合只能作为第一张牌使用。消耗你的所有手牌，有 {Chance:diff()}% 概率秒杀随机一名敌人。消耗。",
+  "MYCHARMOD-LUCY_ADMINISTRATOR_POWER.title": "管理员的力量",
+  "MYCHARMOD-LUCY_ADMINISTRATOR_POWER.description": "每当你使用有“位移”描述的牌时，选择一项：抽 2 张牌，或回复 1 点能量。"
 }

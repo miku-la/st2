@@ -183,6 +183,38 @@ public class SmallCameraPower : MyCharModPower
     }
 }
 
+/// <summary>Counts entries into Displacement this combat for 混乱打击.</summary>
+public class DisplacementEntryCounterPower : MyCharModPower
+{
+    public override PowerType Type => PowerType.Buff;
+
+    public override PowerStackType StackType => PowerStackType.Counter;
+}
+
+/// <summary>Prevents the two spade aces from generating each other repeatedly.</summary>
+public class SpadeLockPower : MyCharModPower
+{
+    public bool GoldLocked { get; set; }
+    public bool DarkLocked { get; set; }
+
+    public override PowerType Type => PowerType.Buff;
+
+    public override PowerStackType StackType => PowerStackType.Single;
+
+    public override Task AfterPlayerTurnStart(
+        PlayerChoiceContext choiceContext,
+        Player player)
+    {
+        if (player == Owner.Player)
+        {
+            GoldLocked = false;
+            DarkLocked = false;
+        }
+
+        return Task.CompletedTask;
+    }
+}
+
 /// <summary>自动蓄力: replay cards played this turn at end of turn.</summary>
 public class AutoChargePower : MyCharModPower
 {

@@ -161,17 +161,15 @@ Last updated: 2026-12-04
 
 ## Gold / ancient cards (2026-12-04)
 
-- Implemented 20 gold cards:
+- Implemented all 25 gold cards:
   - 战旗, 愤怒, 奇迹棱镜棒, 预言形态, 重现, 突破极限,
     加速魔法阵, 被遗忘的王之剑, 小型相机, 被遗忘的王的斗篷,
     被遗忘的王的铠甲, 豪赌客, 耍赖, 防晒霜, 狐狸珠,
-    自动蓄力, 血色迷雾, 最后一击, 总攻, 黑色荆棘铠甲.
-- Implemented ancient card 深呼吸.
-- Added AutoChargePower, BloodMistPower, and ReflectDamagePower.
-- Prepared the `aaa.webp` art as `lucy_administrator_power.png`.
-- Deferred until clarified:
-  - 混乱打击, 黄金黑桃A / 暗金黑桃A, 重复利用, 梭哈,
-    管理员的力量.
+    自动蓄力, 血色迷雾, 最后一击, 总攻, 黑色荆棘铠甲,
+    混乱打击, 黄金黑桃A, 暗金黑桃A, 重复利用, 梭哈.
+- Implemented both ancient cards:
+  - 深呼吸, 管理员的力量.
+- 管理员的力量 uses an `NVerticalPopup` with “抽 2 张牌” / “回复 1 点能量” buttons.
 - Build/publish pass with 0 warnings and 0 errors; Mod loads normally.
 
 ## End-of-day status (2026-12-01)
@@ -194,9 +192,13 @@ Last updated: 2026-12-04
 
 ## Next steps
 
-1. Finish the remaining gold/ancient cards after clarifying:
-   - 混乱打击, 黄金黑桃A / 暗金黑桃A, 重复利用, 梭哈,
-     管理员的力量.
+1. Test the new gold/ancient cards in combat, especially:
+   - 自动蓄力 replay order;
+   - 血色迷雾 + 混乱打击 counters;
+   - 黄金/暗金黑桃A free-play lock;
+   - 重复利用 return/cost stacking;
+   - 梭哈 first-card restriction;
+   - 管理员的力量 two-button popup.
 2. Test in combat:
    - starting relic adds Displacement 1 to a draw-pile card;
    - playing that card enters Displacement;

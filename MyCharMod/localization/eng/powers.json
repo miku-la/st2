@@ -64,5 +64,17 @@
   "MYCHARMOD-BLOOD_MIST_POWER.smartDescription": "Gain Strength instead of entering Displacement.",
   "MYCHARMOD-REFLECT_DAMAGE_POWER.title": "Black Thorn Armor",
   "MYCHARMOD-REFLECT_DAMAGE_POWER.description": "All damage received this turn is reflected to the attacker.",
-  "MYCHARMOD-REFLECT_DAMAGE_POWER.smartDescription": "Reflect all damage to the attacker this turn."
+  "MYCHARMOD-REFLECT_DAMAGE_POWER.smartDescription": "Reflect all damage to the attacker this turn.",
+  "MYCHARMOD-DISPLACEMENT_ENTRY_COUNTER_POWER.title": "Displacement Count",
+  "MYCHARMOD-DISPLACEMENT_ENTRY_COUNTER_POWER.description": "Tracks the number of times you entered Displacement this combat.",
+  "MYCHARMOD-DISPLACEMENT_ENTRY_COUNTER_POWER.smartDescription": "Tracks Displacement entries this combat.",
+  "MYCHARMOD-SPADE_LOCK_POWER.title": "Spade Lock",
+  "MYCHARMOD-SPADE_LOCK_POWER.description": "Prevents the two spade aces from generating each other repeatedly this turn.",
+  "MYCHARMOD-SPADE_LOCK_POWER.smartDescription": "Prevents spade ace loops this turn.",
+  "MYCHARMOD-ADMINISTRATOR_POWER.title": "The Administrator's Power",
+  "MYCHARMOD-ADMINISTRATOR_POWER.description": "After a Displacement-described card, choose to draw 2 cards or gain 1 Energy.",
+  "MYCHARMOD-ADMINISTRATOR_POWER.smartDescription": "Choose draw or Energy after Displacement cards.",
+  "MYCHARMOD-ADMINISTRATOR_POWER.choice": "Choose one:",
+  "MYCHARMOD-ADMINISTRATOR_POWER.draw": "Draw 2 cards",
+  "MYCHARMOD-ADMINISTRATOR_POWER.energy": "Gain 1 Energy"
 }
