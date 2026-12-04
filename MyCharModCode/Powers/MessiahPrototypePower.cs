@@ -6,6 +6,8 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models;
 using MyCharMod.MyCharModCode.Cards;
 
+using MyCharMod.MyCharModCode.Extensions;
+
 namespace MyCharMod.MyCharModCode.Powers;
 
 /// <summary>
@@ -27,7 +29,7 @@ public class MessiahPrototypePower : MyCharModPower
         }
 
         var token = ModelDb.Card<LucyUnfinishedPhantomSword>()
-            .CreateCloneForPlayer(Owner.Player!);
+            .CloneForPlayer(Owner.Player!);
         await CardPileCmd.AddGeneratedCardToCombat(
             token, PileType.Hand, Owner.Player, CardPilePosition.Bottom);
     }

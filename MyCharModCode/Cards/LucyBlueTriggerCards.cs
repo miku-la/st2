@@ -13,6 +13,8 @@ using MegaCrit.Sts2.Core.ValueProps;
 using MyCharMod.MyCharModCode.Mechanics;
 using MyCharMod.MyCharModCode.Powers;
 
+using MyCharMod.MyCharModCode.Extensions;
+
 namespace MyCharMod.MyCharModCode.Cards;
 
 // ---------------------------------------------------------------------------
@@ -418,7 +420,7 @@ public class LucyPossibility : LucyCard
             return;
         }
 
-        var copy = model.CreateCloneForPlayer(Owner);
+        var copy = model.CloneForPlayer(Owner);
         LucyDisplacement.AddToCard(copy, 1);
         await CardPileCmd.AddGeneratedCardToCombat(
             copy, PileType.Hand, Owner, CardPilePosition.Bottom);

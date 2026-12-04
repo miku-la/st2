@@ -10,6 +10,8 @@ using MegaCrit.Sts2.Core.ValueProps;
 using MyCharMod.MyCharModCode.Mechanics;
 using MyCharMod.MyCharModCode.Powers;
 
+using MyCharMod.MyCharModCode.Extensions;
+
 namespace MyCharMod.MyCharModCode.Cards;
 
 [Pool(typeof(MyCharMod.MyCharModCode.Character.MyCharModCardPool))]
@@ -98,7 +100,7 @@ public class LucyGoldSpadeAce : LucyCard
         }
 
         lockPower.GoldLocked = true;
-        var copy = ModelDb.Card<LucyDarkSpadeAce>().CreateCloneForPlayer(Owner);
+        var copy = ModelDb.Card<LucyDarkSpadeAce>().CloneForPlayer(Owner);
         copy.EnergyCost.SetThisTurnOrUntilPlayed(0);
         await CardPileCmd.AddGeneratedCardToCombat(
             copy, PileType.Hand, Owner, CardPilePosition.Bottom);
@@ -152,7 +154,7 @@ public class LucyDarkSpadeAce : LucyCard
         }
 
         lockPower.DarkLocked = true;
-        var copy = ModelDb.Card<LucyGoldSpadeAce>().CreateCloneForPlayer(Owner);
+        var copy = ModelDb.Card<LucyGoldSpadeAce>().CloneForPlayer(Owner);
         copy.EnergyCost.SetThisTurnOrUntilPlayed(0);
         await CardPileCmd.AddGeneratedCardToCombat(
             copy, PileType.Hand, Owner, CardPilePosition.Bottom);
@@ -198,7 +200,7 @@ public class LucyReuse : LucyCard
             }
         }
 
-        var copy = CreateCloneForPlayer(Owner);
+        var copy = this.CloneForPlayer(Owner);
         copy.EnergyCost.AddThisTurn(1);
         await CardPileCmd.AddGeneratedCardToCombat(
             copy, PileType.Hand, Owner, CardPilePosition.Bottom);

@@ -10,6 +10,8 @@ using MegaCrit.Sts2.Core.ValueProps;
 using MyCharMod.MyCharModCode.Mechanics;
 using MyCharMod.MyCharModCode.Powers;
 
+using MyCharMod.MyCharModCode.Extensions;
+
 namespace MyCharMod.MyCharModCode.Cards;
 
 // ---------------------------------------------------------------------------
@@ -130,7 +132,7 @@ public class LucyReappearance : LucyCard
         var hand = Owner.PlayerCombatState!.Hand.Cards.ToList();
         foreach (var card in hand)
         {
-            var copy = card.CreateCloneForPlayer(Owner);
+            var copy = card.CloneForPlayer(Owner);
             copy.AddKeyword(CardKeyword.Ethereal);
             LucyDisplacement.AddToCard(copy, 1);
             await CardPileCmd.AddGeneratedCardToCombat(
@@ -331,7 +333,7 @@ public class LucyGambler : LucyCard
                 break;
             }
 
-            var copy = model.CreateCloneForPlayer(Owner);
+            var copy = model.CloneForPlayer(Owner);
             await CardPileCmd.AddGeneratedCardToCombat(
                 copy, PileType.Hand, Owner, CardPilePosition.Bottom);
         }

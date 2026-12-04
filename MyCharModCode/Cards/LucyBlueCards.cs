@@ -11,6 +11,8 @@ using MegaCrit.Sts2.Core.ValueProps;
 using MyCharMod.MyCharModCode.Mechanics;
 using MyCharMod.MyCharModCode.Powers;
 
+using MyCharMod.MyCharModCode.Extensions;
+
 namespace MyCharMod.MyCharModCode.Cards;
 
 // ---------------------------------------------------------------------------
@@ -905,7 +907,7 @@ public class LucyMessiahPrototype : LucyCard
             choiceContext, Owner.Creature, 1, Owner.Creature, this);
 
         var token = ModelDb.Card<LucyUnfinishedPhantomSword>()
-            .CreateCloneForPlayer(Owner);
+            .CloneForPlayer(Owner);
         await CardPileCmd.AddGeneratedCardToCombat(
             token, PileType.Hand, Owner, CardPilePosition.Bottom);
     }

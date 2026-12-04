@@ -176,6 +176,9 @@ Last updated: 2026-12-04
 - Fixed 混乱打击 artwork to use the official `LucyC_6_0` art.
 - 弥赛亚刀锋原型 now generates a sword immediately on play and at each turn
   start; the token now inherits `LucyCard`.
+- Fixed canonical-card cloning (`CreateCloneForPlayer` on `ModelDb.Card<T>()`)
+  by making a mutable clone first; this was the actual cause of the missing
+  sword and the stuck hand/combat turn.
 
 ## End-of-day status (2026-12-01)
 
