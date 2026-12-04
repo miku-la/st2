@@ -77,9 +77,8 @@ Last updated: 2026-12-04
 - Character presentation:
   - display name: 露西 / Lucy;
   - description uses the official “预言少女” passive text;
-  - character-select background: full-screen `R.jpg` overlay displayed with
-    `KeepAspectCentered` so the whole image is visible; the art is stored at
-    1280×720 with light sharpening;
+  - character-select background: full-screen `smile.jpg` overlay displayed with
+    `KeepAspectCentered` so the whole image is visible;
   - rest-site background: Chrono Ark forest art with the Chrono Ark bonfire,
     installed through a postfix on `NRestSiteRoom._Ready`;
   - character-select button icon: official `Lucy.png`, composed to 600×900;

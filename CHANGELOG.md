@@ -51,6 +51,7 @@
   added a Chrono Ark forest/bonfire rest-site background.
 - Switched the R.jpg background to `KeepAspectCentered` and a sharpened
   1280×720 texture so the full image is visible instead of being cropped.
+- Replaced the character-select background with the full-resolution `smile.jpg`.
 - Closed out the 2026-12-01 session: all 36 blue cards and Lucy presentation
   assets are implemented and the test package is refreshed.
 - Added 15 gold cards, the gold ability powers, and the ancient card 深呼吸.
