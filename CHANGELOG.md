@@ -99,6 +99,9 @@
   duplicate, matching 储君's 粒子墙 behavior.
 - Widened Lucy's in-combat HP bar by 45% to compensate for her narrower battle
   portrait.
+- Audited all 84 card portraits against the design references and regenerated
+  them at the correct card sizes/full-bleed crop; fixed the remaining mismatched
+  art (notably 血色迷雾).
 - Replaced the Displacement, Armed, Health Limit, and Temporary HP buff icons
   with transparent versions of the supplied desktop icons.
 - Added transparent buff icons for Overacceleration, Fishing, Anger, Copy,
