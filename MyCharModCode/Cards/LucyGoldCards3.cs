@@ -200,10 +200,18 @@ public class LucyReuse : LucyCard
             }
         }
 
-        var copy = this.CloneForPlayer(Owner);
-        copy.EnergyCost.AddThisTurn(1);
-        await CardPileCmd.AddGeneratedCardToCombat(
-            copy, PileType.Hand, Owner, CardPilePosition.Bottom);
+        EnergyCost.AddThisTurn(1);
+    }
+
+    protected override CardLocation GetResultLocationForCardPlay()
+    {
+        var location = base.GetResultLocationForCardPlay();
+        if (location.pileType == PileType.Discard)
+        {
+            location.pileType = PileType.Hand;
+        }
+
+        return location;
     }
 
     protected override void OnUpgrade()

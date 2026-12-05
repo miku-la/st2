@@ -95,6 +95,8 @@
   (same mechanism as Knowledge Demon), with two selectable option cards.
 - Fixed 管理员的力量 so cards that only carry a Displacement keyword also
   trigger; the keyword is remembered before `LucyCard` consumes it.
+- Changed 重复利用 to return the played card to the hand instead of creating a
+  duplicate, matching 储君's 粒子墙 behavior.
 - Replaced the Displacement, Armed, Health Limit, and Temporary HP buff icons
   with transparent versions of the supplied desktop icons.
 - Added transparent buff icons for Overacceleration, Fishing, Anger, Copy,
