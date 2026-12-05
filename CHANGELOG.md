@@ -1,4 +1,4 @@
-﻿# Changelog
+# Changelog
 
 ## Unreleased
 
@@ -87,6 +87,8 @@
 - Changed the starting relic from 露西的怀表 to 露西的项链, using the Chrono Ark
   necklace icon with a transparent background.
 - Changed 突破极限 to a Power card that keeps triggering every turn after it is played.
+- Filled the card art to the full card window, using black backing for Weapon
+  cards and pink backing for other cards; changed the card frame tint to pink.
 - Replaced the Displacement, Armed, Health Limit, and Temporary HP buff icons
   with transparent versions of the supplied desktop icons.
 - Added transparent buff icons for Overacceleration, Fishing, Anger, Copy,
