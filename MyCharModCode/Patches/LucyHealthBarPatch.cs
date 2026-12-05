@@ -7,16 +7,22 @@ namespace MyCharMod.MyCharModCode.Patches;
 
 /// <summary>
 /// Lucy's battle portrait is narrower than the vanilla characters, so her
-/// combat HP bar is also shorter. Widen it while keeping it centered.
+/// combat HP bar is also shorter. Feed a temporarily widened bounds rect into
+/// the vanilla layout, then restore the visual's real bounds.
 /// </summary>
 [HarmonyPatch(typeof(NHealthBar), nameof(NHealthBar.UpdateLayoutForCreatureBounds))]
 internal static class LucyHealthBarPatch
 {
     private const float WidthMultiplier = 1.45f;
 
-    [HarmonyPostfix]
-    private static void Postfix(NHealthBar __instance)
+    [HarmonyPrefix]
+    private static void Prefix(
+        NHealthBar __instance,
+        Control bounds,
+        out Vector2 __state)
     {
+        __state = bounds.Size;
+
         var creature = AccessTools
             .FieldRefAccess<NHealthBar, Creature>("_creature")(__instance);
 
@@ -26,20 +32,21 @@ internal static class LucyHealthBarPatch
             return;
         }
 
-        var oldSize = __instance.HpBarContainer.Size;
-        var newSize = new Vector2(oldSize.X * WidthMultiplier, oldSize.Y);
+        var extra = bounds.Size.X * (WidthMultiplier - 1f);
+        bounds.Size = new Vector2(bounds.Size.X + extra, bounds.Size.Y);
+        bounds.Position -= new Vector2(extra * 0.5f, 0f);
+    }
 
-        var setSize = AccessTools.Method(
-            typeof(NHealthBar), "SetHpBarContainerSizeWithOffsetsImmediately");
-        if (setSize == null)
+    [HarmonyPostfix]
+    private static void Postfix(Control bounds, Vector2 __state)
+    {
+        if (__state == Vector2.Zero || bounds.Size == __state)
         {
             return;
         }
 
-        setSize.Invoke(__instance, [newSize]);
-
-        // Keep the widened bar centered on the creature.
-        __instance.HpBarContainer.GlobalPosition -= new Vector2(
-            (newSize.X - oldSize.X) * 0.5f, 0);
+        var extra = bounds.Size.X - __state.X;
+        bounds.Size = __state;
+        bounds.Position += new Vector2(extra * 0.5f, 0f);
     }
 }
