@@ -84,6 +84,9 @@
 - Added transparent buff icons for Overacceleration, Fishing, Anger, Copy,
   Scale Armor, Messiah Prototype, Miracle Prism Staff, Blood Mist, Prophecy
   Form, Strategize, Battle Standard, and Auto Charge.
+- Added transparent buff icons for Small Camera, Break Limit, and Administrator
+  Power. Still missing custom icons: Ink Barrier, Late Response, Reflect
+  Damage, and a custom Temporary HP Protection icon.
 
 ## Release format
 
