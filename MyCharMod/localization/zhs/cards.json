@@ -132,7 +132,7 @@
   "MYCHARMOD-LUCY_REAPPEARANCE.title": "重现",
   "MYCHARMOD-LUCY_REAPPEARANCE.description": "复制你手牌中的所有牌。复制牌获得“虚无”和“位移1”。",
   "MYCHARMOD-LUCY_BREAK_LIMIT.title": "突破极限",
-  "MYCHARMOD-LUCY_BREAK_LIMIT.description": "本回合使用有“位移”描述的牌后，你的临时体力在本回合不会因受到伤害而消失。",
+  "MYCHARMOD-LUCY_BREAK_LIMIT.description": "每当你使用有“位移”描述的牌后，你的临时体力在本回合不会因受到伤害而消失。",
   "MYCHARMOD-LUCY_ACCELERATION_CIRCLE.title": "加速魔法阵",
   "MYCHARMOD-LUCY_ACCELERATION_CIRCLE.description": "抽 {Cards:diff()} 张牌。选择手牌中的 3 张牌，使其获得“位移1”。",
   "MYCHARMOD-LUCY_KINGS_SWORD.title": "被遗忘的王之剑",

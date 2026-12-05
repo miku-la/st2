@@ -175,7 +175,7 @@ Last updated: 2026-12-05
 - Fixed 混乱打击 artwork to use the official `LucyC_6_0` art.
 - 弥赛亚刀锋原型 now generates a sword immediately on play and at each turn
   start; the token now inherits `LucyCard`.
-- 突破极限 is a Power card.
+- 突破极限 is a permanent Power card; after it is played, every turn its first Displacement-described card protects Temporary HP for that turn.
 - 自动蓄力 is a Skill (not a Power); its replay effect is a hidden one-turn
   power that removes itself at end of turn.
 - 自动蓄力 replays every card type, including Power/ability cards, by creating
@@ -249,6 +249,7 @@ E:\st2mod\MyCharMod\PROJECT_STATE.md
 ```
 
 At the end of a session, update this file and `CHANGELOG.md`, then commit/push.
+
 
 
 

@@ -132,7 +132,7 @@
   "MYCHARMOD-LUCY_REAPPEARANCE.title": "Reappearance",
   "MYCHARMOD-LUCY_REAPPEARANCE.description": "Copy every card in your hand. The copies gain Ethereal and Displacement 1.",
   "MYCHARMOD-LUCY_BREAK_LIMIT.title": "Break the Limit",
-  "MYCHARMOD-LUCY_BREAK_LIMIT.description": "After you play a card with a Displacement description this turn, your Temporary HP cannot be removed by damage this turn.",
+  "MYCHARMOD-LUCY_BREAK_LIMIT.description": "Whenever you play a card with a Displacement description, your Temporary HP cannot be removed by damage this turn.",
   "MYCHARMOD-LUCY_ACCELERATION_CIRCLE.title": "Acceleration Circle",
   "MYCHARMOD-LUCY_ACCELERATION_CIRCLE.description": "Draw {Cards:diff()} cards. Choose 3 cards in your hand and give them Displacement 1.",
   "MYCHARMOD-LUCY_KINGS_SWORD.title": "The Forgotten King's Sword",
