@@ -81,6 +81,8 @@
   lasts only for the turn it was played.
 - 自动蓄力 now replays Power/ability cards too, using fresh cards created
   through `CombatState.CreateCard`.
+- Corrected the card portraits for 自动蓄力, 小型相机, 最后一击, and 总攻 to
+  their designed reference icons.
 - Replaced the Displacement, Armed, Health Limit, and Temporary HP buff icons
   with transparent versions of the supplied desktop icons.
 - Added transparent buff icons for Overacceleration, Fishing, Anger, Copy,
