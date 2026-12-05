@@ -21,6 +21,7 @@ MyCharMod/images/relics/big/lucy_pocket_watch*.png
 MyCharMod/images/charui/character_lucy_battle.png
 MyCharMod/images/charui/lucy_char_select_bg.png
 MyCharMod/images/charui/lucy_rest_bg.png
+MyCharMod/images/charui/character_lucy_merchant.png
 
 # Lucy character-select/avatar art: local only
 MyCharMod/images/charui/char_select_char_name.png
@@ -58,3 +59,9 @@ Directory.Build.props
 # Local Chrono Ark-derived power icon
 MyCharMod/images/powers/messiah_prototype_power.png
 MyCharMod/images/powers/big/messiah_prototype_power.png
+# Local generated buff icons
+MyCharMod/images/powers/*.png
+MyCharMod/images/powers/big/*.png
+# Local Lucy necklace relic icons
+MyCharMod/images/relics/lucy_necklace*.png
+MyCharMod/images/relics/big/lucy_necklace*.png

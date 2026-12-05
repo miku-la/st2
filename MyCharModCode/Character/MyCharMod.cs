@@ -1,4 +1,4 @@
-using BaseLib.Abstracts;
+﻿using BaseLib.Abstracts;
 using BaseLib.Utils.NodeFactories;
 using MyCharMod.MyCharModCode.Cards;
 using MyCharMod.MyCharModCode.Extensions;
@@ -37,7 +37,7 @@ public class MyCharMod : PlaceholderCharacterModel
 
     public override IReadOnlyList<RelicModel> StartingRelics =>
     [
-        ModelDb.Relic<LucyPocketWatch>()
+        ModelDb.Relic<LucyNecklace>()
     ];
     
     public override CardPoolModel CardPool => ModelDb.CardPool<MyCharModCardPool>();

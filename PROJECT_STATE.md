@@ -1,4 +1,4 @@
-# Project State
+﻿# Project State
 
 Last updated: 2026-12-05
 
@@ -17,7 +17,7 @@ Last updated: 2026-12-05
 - The character class is concrete and uses `PlaceholderCharacterModel`.
 - Starting deck: 4 `MyCharModStrike`, 4 `MyCharModDefend`,
   `LucyDisplacementStrike`, and `LucyAcceleration`.
-- Starting relic: `LucyPocketWatch` (“露西的怀表”, temporary icon).
+- Starting relic: `LucyNecklace` ("露西的项链"), using the Chrono Ark necklace icon.
 - Build/publish pass; the game loads MyCharMod and the card library renders all
   new cards without localization formatting errors.
 - User confirmed in combat that Displacement, hover tips, and the new
@@ -68,7 +68,7 @@ Last updated: 2026-12-05
 - 大祭司的遗产 only offers draw-pile cards without Displacement.
 - Health Limit converts to Temporary HP on unblocked damage. The newly created
   Temporary HP is **not** cleared by the same hit.
-- LucyPocketWatch retries at the first player turn if the draw pile was empty
+- LucyNecklace retries at the first player turn if the draw pile was empty
   during `BeforeCombatStart`.
 - `LucyDraw` does not consume Displacement.
 - Cards now show sidebar hover tips for Weapon, Armor, Armed, Health Limit,
@@ -83,7 +83,8 @@ Last updated: 2026-12-05
     installed through a postfix on `NRestSiteRoom._Ready`;
   - character-select button icon: official `Lucy.png`, composed to 600×900;
   - avatar: official Lucy dialogue-face head (`F_Lucy_0`), 128×128;
-  - starting relic icon: Chrono Ark Gambler's Watch pocket-watch icon;
+  - starting relic icon: Chrono Ark Lucy necklace icon;
+  - shop merchant: Lucy full-body portrait replaces the standard merchant character (local-only);
   - buff icons: transparent icons for Displacement, Armed, Health Limit,
     Temporary HP, Overacceleration, Fishing, Anger/Armed Lock, Copy, Scale
     Armor, Messiah Prototype, Miracle Prism Staff, Blood Mist, Prophecy Form,
@@ -233,7 +234,7 @@ Last updated: 2026-12-05
    - `LucyDraw` does not consume the state;
    - Armed, Health Limit, and Temporary HP behave as specified.
 3. Test the static battle portrait’s scale/position.
-4. Confirm the starting relic name/icon.
+
 5. Finish the full combat/save/reload test.
 6. Replace local third-party art before any public release.
 
@@ -247,5 +248,8 @@ E:\st2mod\MyCharMod\PROJECT_STATE.md
 ```
 
 At the end of a session, update this file and `CHANGELOG.md`, then commit/push.
+
+
+
 
 

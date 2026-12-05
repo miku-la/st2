@@ -83,6 +83,9 @@
   through `CombatState.CreateCard`.
 - Corrected the card portraits for 自动蓄力, 小型相机, 最后一击, and 总攻 to
   their designed reference icons.
+- Replaced the shop merchant character with Lucy's full-body portrait.
+- Changed the starting relic from 露西的怀表 to 露西的项链, using the Chrono Ark
+  necklace icon with a transparent background.
 - Replaced the Displacement, Armed, Health Limit, and Temporary HP buff icons
   with transparent versions of the supplied desktop icons.
 - Added transparent buff icons for Overacceleration, Fishing, Anger, Copy,

@@ -1,4 +1,4 @@
-using MegaCrit.Sts2.Core.Commands;
+﻿using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Relics;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
@@ -11,7 +11,7 @@ namespace MyCharMod.MyCharModCode.Relics;
 /// Lucy's starter relic: at combat start, give a random card in the draw pile
 /// Displacement 1 if it does not already have Displacement.
 /// </summary>
-public class LucyPocketWatch : MyCharModRelic
+public class LucyNecklace : MyCharModRelic
 {
     private bool _pending;
 
@@ -77,3 +77,4 @@ public class LucyPocketWatch : MyCharModRelic
         return true;
     }
 }
+
