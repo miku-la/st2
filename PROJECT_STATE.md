@@ -74,7 +74,7 @@ Last updated: 2026-12-05
 - Cards now show sidebar hover tips for Weapon, Armor, Armed, Health Limit,
   Temporary HP, and Displacement (位移1/位移2).
 - In-combat visuals use a static `character_lucy_battle.png` scaled to 120×342.
-- Card portraits fill the 440×280 card window; Weapon cards use black backing and other cards use pink backing. The card frame tint is pink.
+- Card portraits use the correct 250×190 hand-card size (500×380 big) and fully cover the frame; Weapon cards use black backing and other cards use pink backing. The card frame tint is pink.
 - Character presentation:
   - display name: 露西 / Lucy;
   - description uses the official “预言少女” passive text;
@@ -250,6 +250,7 @@ E:\st2mod\MyCharMod\PROJECT_STATE.md
 ```
 
 At the end of a session, update this file and `CHANGELOG.md`, then commit/push.
+
 
 
 
