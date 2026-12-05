@@ -114,6 +114,9 @@
   Weapon, Armor) in gold/bold in card and power descriptions.
 - Added context-sensitive hover tips for 武装, 体力极限, 临时体力, and
   临时体力保护 based on the card text, including previously uncovered cards.
+- Fixed highlighted hover-tip terms shrinking because the hover-tip label's
+  bold font size is smaller; they now use the normal 22px size while staying
+  gold and bold.
 - Replaced the Displacement, Armed, Health Limit, and Temporary HP buff icons
   with transparent versions of the supplied desktop icons.
 - Added transparent buff icons for Overacceleration, Fishing, Anger, Copy,
