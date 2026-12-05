@@ -110,6 +110,10 @@
 - Auto Charge's replay copies now gain Exhaust, so they no longer duplicate
   cards into the discard pile.
 - 集中一击 now counts Displacement entries this turn instead of layers.
+- Highlighted special terms (Displacement, Armed, Health Limit, Temporary HP,
+  Weapon, Armor) in gold/bold in card and power descriptions.
+- Added context-sensitive hover tips for 武装, 体力极限, 临时体力, and
+  临时体力保护 based on the card text, including previously uncovered cards.
 - Replaced the Displacement, Armed, Health Limit, and Temporary HP buff icons
   with transparent versions of the supplied desktop icons.
 - Added transparent buff icons for Overacceleration, Fishing, Anger, Copy,

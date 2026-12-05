@@ -1,6 +1,6 @@
 {
   "MYCHARMOD-WEAPON.title": "Weapon",
-  "MYCHARMOD-WEAPON.description": "When played, Weapon cards consume all Armed stacks to increase their damage.",
+  "MYCHARMOD-WEAPON.description": "When played, [gold][b]Weapon[/b][/gold] cards consume all [gold][b]Armed[/b][/gold] stacks to increase their damage.",
   "MYCHARMOD-ARMOR.title": "Armor",
-  "MYCHARMOD-ARMOR.description": "When played, Armor cards consume all Armed stacks to increase their Block."
+  "MYCHARMOD-ARMOR.description": "When played, [gold][b]Armor[/b][/gold] cards consume all [gold][b]Armed[/b][/gold] stacks to increase their Block."
 }

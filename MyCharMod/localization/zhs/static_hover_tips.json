@@ -1,6 +1,6 @@
 {
   "MYCHARMOD-WEAPON.title": "武器",
-  "MYCHARMOD-WEAPON.description": "武器牌打出时，消耗所有“武装”层数增加伤害。",
+  "MYCHARMOD-WEAPON.description": "[gold][b]武器[/b][/gold]牌打出时，消耗所有“[gold][b]武装[/b][/gold]”层数增加伤害。",
   "MYCHARMOD-ARMOR.title": "防具",
-  "MYCHARMOD-ARMOR.description": "防具牌打出时，消耗所有“武装”层数增加格挡。"
+  "MYCHARMOD-ARMOR.description": "[gold][b]防具[/b][/gold]牌打出时，消耗所有“[gold][b]武装[/b][/gold]”层数增加格挡。"
 }

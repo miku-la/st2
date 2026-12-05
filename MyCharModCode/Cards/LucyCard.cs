@@ -117,6 +117,7 @@ public abstract class LucyCard(
         get
         {
             var tips = new List<IHoverTip>();
+            var description = GetDescriptionForPile(PileType.None);
 
             if (IsWeapon)
             {
@@ -129,7 +130,9 @@ public abstract class LucyCard(
             }
 
             if (IsWeapon || IsArmor || DynamicVars.ContainsKey("ArmedPower")
-                || this is LucyCrownOfThorns)
+                || this is LucyCrownOfThorns
+                || description.Contains("武装", StringComparison.OrdinalIgnoreCase)
+                || description.Contains("Armed", StringComparison.OrdinalIgnoreCase))
             {
                 tips.Add(HoverTipFactory.FromPower<ArmedPower>());
             }
@@ -154,35 +157,43 @@ public abstract class LucyCard(
                 tips.Add(HoverTipFactory.FromKeyword(LucyKeywords.Displacement1));
             }
 
-            if (DynamicVars.ContainsKey("HealthLimitPower")
+            var hasHealthLimit = DynamicVars.ContainsKey("HealthLimitPower")
                 || this is LucyBerserkerBlood
                 || this is LucyStarHand
                 || this is LucyFireRebirth
-                || this is LucyLateResponse)
+                || this is LucyLateResponse
+                || description.Contains("体力极限", StringComparison.Ordinal)
+                || description.Contains("Health Limit", StringComparison.OrdinalIgnoreCase);
+            if (hasHealthLimit)
             {
                 tips.Add(HoverTipFactory.FromPower<HealthLimitPower>());
             }
 
-            if (this is LucyRally
+            var hasTemporaryHp = (this is LucyRally
                 or LucyAvenger
                 or LucyAngelRing
-                or LucyAngelSword)
+                or LucyAngelSword
+                or LucyBurningFeather)
+                || description.Contains("临时体力", StringComparison.Ordinal)
+                || description.Contains("Temporary HP", StringComparison.OrdinalIgnoreCase);
+            if (hasTemporaryHp)
             {
                 tips.Add(HoverTipFactory.FromPower<TemporaryHpPower>());
             }
 
-            if (this is LucyAngelRing or LucyAngelSword)
+            var protectsTemporaryHp = (this is LucyAngelRing
+                or LucyAngelSword
+                or LucyBurningFeather)
+                || description.Contains("保护你的临时体力", StringComparison.Ordinal)
+                || description.Contains("不会因受到伤害而消失", StringComparison.Ordinal)
+                || description.Contains("cannot be removed by damage", StringComparison.OrdinalIgnoreCase);
+            if (protectsTemporaryHp)
             {
-                tips.Add(HoverTipFactory.FromPower<TemporaryHpProtectionPower>());
-            }
-
-            if (this is LucyBurningFeather)
-            {
-                tips.Add(HoverTipFactory.FromPower<TemporaryHpPower>());
                 tips.Add(HoverTipFactory.FromPower<TemporaryHpProtectionPower>());
             }
 
             return tips;
         }
+
     }
 }
