@@ -22,7 +22,7 @@ Last updated: 2026-12-05
   new cards without localization formatting errors.
 - User confirmed in combat that Displacement, hover tips, and the new
   Health Limit/Temporary HP behavior work.
-- Latest feature commit: `2067393`; the public `main` branch is synchronized
+- Latest feature commit: `6e5abd6`; the public `main` branch is synchronized
   with GitHub.
 - Private test package:
   `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-05.zip`.
@@ -145,6 +145,7 @@ Last updated: 2026-12-05
 
 ## Known issues
 
+- Lucy's health-bar widening is implemented through the bounds layout patch, but the user reported no visible change / a position shift before the latest revision; it still needs an in-game visual check.
 - No buff icons are currently missing.
 
 - `AliceDefectCard.PortraitPatch.TryReplacePortrait` throws
@@ -199,6 +200,25 @@ Last updated: 2026-12-05
   Displacement counter/trigger powers are hidden.
 - Build/publish pass with 0 warnings and 0 errors.
 - Latest commit: `2067393`.
+- Test package:
+  `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-05.zip`.
+
+### Evening session additions (2026-12-05)
+
+- Regenerated all 84 card portraits from the design references at the correct
+  250×190/500×380 sizes with full-bleed crop; Weapon cards use black backing,
+  other cards use pink, and 管理员的力量 keeps its original ratio on white.
+- Replaced the shop merchant with Lucy's full-body portrait.
+- Changed the starter relic to 露西的项链 with the Chrono Ark necklace icon.
+- Fixed 复制 (keyword-only trigger, remembered before keyword consumption),
+  自动蓄力 (replay copies gain Exhaust), 集中一击 (counts entries, not layers),
+  and 奇迹棱镜棒 (player-only damage bonus).
+- Added Knowledge-Demon-style choose-a-card options for 管理员的力量 and made
+  its trigger include keyword-only cards.
+- Added gold/bold highlighting for custom terms and context-sensitive hover
+  tips; corrected hover-tip bold font size to the normal 22px.
+- 自动蓄力 is a Skill; 突破极限 is a persistent Power.
+- Latest commit: `6e5abd6`.
 - Test package:
   `C:\Users\ASUS\Desktop\MyCharMod_测试包_2026-12-05.zip`.
 

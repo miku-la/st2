@@ -128,6 +128,8 @@
 - Completed the buff icon set with transparent Ink Barrier, Late Response,
   Reflect Damage, and Temporary HP Protection icons.
 
+- Closed the 2026-12-05 session. All card portraits were audited, the merchant and starter relic were updated, copy/auto-charge/focused-strike/prism bugs were fixed, and special terms were highlighted with complete hover tips. The health-bar widening still needs an in-game visual check.
+
 ## Release format
 
 Use semantic versions in `MyCharMod.json`, for example:
