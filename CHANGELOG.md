@@ -97,6 +97,8 @@
   trigger; the keyword is remembered before `LucyCard` consumes it.
 - Changed 重复利用 to return the played card to the hand instead of creating a
   duplicate, matching 储君's 粒子墙 behavior.
+- Widened Lucy's in-combat HP bar by 45% to compensate for her narrower battle
+  portrait.
 - Replaced the Displacement, Armed, Health Limit, and Temporary HP buff icons
   with transparent versions of the supplied desktop icons.
 - Added transparent buff icons for Overacceleration, Fishing, Anger, Copy,
