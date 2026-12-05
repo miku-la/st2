@@ -222,7 +222,9 @@ public class SpadeLockPower : MyCharModPower
 /// <summary>自动蓄力: replay cards played this turn at end of turn.</summary>
 public class AutoChargePower : MyCharModPower
 {
-    private readonly List<CardModel> _played = [];
+    private sealed record PlayedCard(CardModel Canonical, int UpgradeLevel, int Displacement);
+
+    private readonly List<PlayedCard> _played = [];
     private bool _replaying;
 
     public override PowerType Type => PowerType.Buff;
@@ -239,7 +241,10 @@ public class AutoChargePower : MyCharModPower
             && cardPlay.Card.Owner == Owner.Player
             && cardPlay.Card is not LucyAutoCharge)
         {
-            _played.Add(cardPlay.Card);
+            _played.Add(new PlayedCard(
+                cardPlay.Card.CanonicalInstance,
+                cardPlay.Card.CurrentUpgradeLevel,
+                LucyDisplacement.GetAmount(cardPlay.Card)));
         }
 
         return Task.CompletedTask;
@@ -261,9 +266,28 @@ public class AutoChargePower : MyCharModPower
             var cards = _played.ToList();
             _played.Clear();
 
-            foreach (var card in cards)
+            foreach (var played in cards)
             {
-                await CardCmd.AutoPlay(choiceContext, card, null);
+                var combatState = Owner.CombatState;
+                if (combatState == null || Owner.Player == null)
+                {
+                    continue;
+                }
+
+                var copy = combatState.CreateCard(played.Canonical, Owner.Player);
+
+                for (var i = 0; i < played.UpgradeLevel && copy.IsUpgradable; i++)
+                {
+                    copy.UpgradeInternal();
+                }
+
+                if (played.Displacement > 0)
+                {
+                    LucyDisplacement.AddToCard(copy, played.Displacement);
+                }
+
+                await CardPileCmd.Add(copy, PileType.Hand);
+                await CardCmd.AutoPlay(choiceContext, copy, null);
             }
 
             _replaying = false;

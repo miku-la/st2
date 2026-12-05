@@ -176,6 +176,9 @@ Last updated: 2026-12-05
   start; the token now inherits `LucyCard`.
 - 自动蓄力 is a Skill (not a Power); its replay effect is a hidden one-turn
   power that removes itself at end of turn.
+- 自动蓄力 replays every card type, including Power/ability cards, by creating
+  fresh copies through `CombatState.CreateCard` (not reusing the played card
+  reference).
 - Fixed canonical-card cloning (`CreateCloneForPlayer` on `ModelDb.Card<T>()`)
   by using the game's combat/run `CreateCard` factory; this is the actual cause
   of the missing sword and the stuck hand/combat turn.
