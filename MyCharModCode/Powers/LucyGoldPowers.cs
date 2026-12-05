@@ -73,7 +73,10 @@ public class PrismPower : MyCharModPower
         CardModel? cardSource,
         CardPlay? cardPlay)
     {
-        if (cardSource == null || !LucyDisplacement.HasDisplacement(cardSource))
+        if (cardSource == null
+            || dealer != Owner
+            || cardSource.Owner != Owner.Player
+            || !LucyDisplacement.HasDisplacement(cardSource))
         {
             return amount;
         }

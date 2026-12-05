@@ -102,6 +102,8 @@
 - Audited all 84 card portraits against the design references and regenerated
   them at the correct card sizes/full-bleed crop; fixed the remaining mismatched
   art (notably 血色迷雾).
+- Fixed 奇迹棱镜棒 so its +50% damage only applies to Lucy's own
+  Displacement-keyword cards, not enemy attacks.
 - Replaced the Displacement, Armed, Health Limit, and Temporary HP buff icons
   with transparent versions of the supplied desktop icons.
 - Added transparent buff icons for Overacceleration, Fishing, Anger, Copy,
