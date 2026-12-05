@@ -150,7 +150,7 @@ public class LucyReappearance : LucyCard
 public class LucyBreakLimit : LucyCard
 {
     public LucyBreakLimit()
-        : base(2, CardType.Skill, CardRarity.Rare, TargetType.Self)
+        : base(2, CardType.Power, CardRarity.Rare, TargetType.Self)
     {
     }
 
