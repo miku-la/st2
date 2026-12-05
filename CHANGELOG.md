@@ -77,6 +77,8 @@
 - Confirmed the Messiah fix in the game log: generated phantom swords are
   played normally, with no canonical/null exceptions.
 - Fixed 混乱打击's `{CalculatedDamage}` localization selector.
+- Changed 自动蓄力 from a Power card to a Skill card; its replay effect now
+  lasts only for the turn it was played.
 
 ## Release format
 

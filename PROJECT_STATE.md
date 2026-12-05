@@ -1,4 +1,4 @@
-﻿# Project State
+# Project State
 
 Last updated: 2026-12-05
 
@@ -166,6 +166,8 @@ Last updated: 2026-12-05
 - Fixed 混乱打击 artwork to use the official `LucyC_6_0` art.
 - 弥赛亚刀锋原型 now generates a sword immediately on play and at each turn
   start; the token now inherits `LucyCard`.
+- 自动蓄力 is a Skill (not a Power); its replay effect is a hidden one-turn
+  power that removes itself at end of turn.
 - Fixed canonical-card cloning (`CreateCloneForPlayer` on `ModelDb.Card<T>()`)
   by using the game's combat/run `CreateCard` factory; this is the actual cause
   of the missing sword and the stuck hand/combat turn.

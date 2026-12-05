@@ -13,7 +13,7 @@ namespace MyCharMod.MyCharModCode.Cards;
 public class LucyAutoCharge : LucyCard
 {
     public LucyAutoCharge()
-        : base(2, CardType.Power, CardRarity.Rare, TargetType.Self)
+        : base(2, CardType.Skill, CardRarity.Rare, TargetType.Self)
     {
     }
 

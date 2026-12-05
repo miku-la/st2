@@ -229,6 +229,8 @@ public class AutoChargePower : MyCharModPower
 
     public override PowerStackType StackType => PowerStackType.Single;
 
+    protected override bool IsVisibleInternal => false;
+
     public override Task AfterCardPlayed(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
@@ -248,21 +250,27 @@ public class AutoChargePower : MyCharModPower
         CombatSide side,
         IEnumerable<Creature> participants)
     {
-        if (side != CombatSide.Player || Owner.Player == null || _played.Count == 0)
+        if (side != CombatSide.Player || Owner.Player == null)
         {
             return;
         }
 
-        _replaying = true;
-        var cards = _played.ToList();
-        _played.Clear();
-
-        foreach (var card in cards)
+        if (_played.Count > 0)
         {
-            await CardCmd.AutoPlay(choiceContext, card, null);
+            _replaying = true;
+            var cards = _played.ToList();
+            _played.Clear();
+
+            foreach (var card in cards)
+            {
+                await CardCmd.AutoPlay(choiceContext, card, null);
+            }
+
+            _replaying = false;
         }
 
-        _replaying = false;
+        // The effect lasts only for the turn the skill was played.
+        await PowerCmd.Remove(this);
     }
 }
 
