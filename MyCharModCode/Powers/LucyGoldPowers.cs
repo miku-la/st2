@@ -289,6 +289,9 @@ public class AutoChargePower : MyCharModPower
                     LucyDisplacement.AddToCard(copy, played.Displacement);
                 }
 
+                // Auto-played cards should not leave a second copy in the discard pile.
+                copy.AddKeyword(CardKeyword.Exhaust);
+
                 await CardPileCmd.Add(copy, PileType.Hand);
                 await CardCmd.AutoPlay(choiceContext, copy, null);
             }

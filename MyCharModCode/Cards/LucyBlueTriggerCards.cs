@@ -157,7 +157,7 @@ public class LucyVaserald : LucyCard
 public class LucyFocusedStrike : LucyCard
 {
     private bool _subscribed;
-    private int _gainedThisTurn;
+    private int _entriesThisTurn;
 
     public LucyFocusedStrike()
         : base(1, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy)
@@ -206,7 +206,7 @@ public class LucyFocusedStrike : LucyCard
     {
         if (player == Owner)
         {
-            _gainedThisTurn = 0;
+            _entriesThisTurn = 0;
             DynamicVars["Attacks"].BaseValue = 1;
         }
 
@@ -224,8 +224,8 @@ public class LucyFocusedStrike : LucyCard
             return Task.CompletedTask;
         }
 
-        _gainedThisTurn += amount;
-        DynamicVars["Attacks"].BaseValue = 1 + _gainedThisTurn;
+        _entriesThisTurn += 1;
+        DynamicVars["Attacks"].BaseValue = 1 + _entriesThisTurn;
         return Task.CompletedTask;
     }
 
@@ -240,7 +240,7 @@ public class LucyFocusedStrike : LucyCard
         }
 
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
-            .WithHitCount(1 + _gainedThisTurn)
+            .WithHitCount(1 + _entriesThisTurn)
             .FromCard(this, cardPlay)
             .Targeting(target)
             .Execute(choiceContext);
@@ -453,4 +453,5 @@ public class LucyOveraccelerationAbility : LucyCard
         EnergyCost.UpgradeBy(-1);
     }
 }
+
 

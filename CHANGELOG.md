@@ -104,6 +104,10 @@
   art (notably 血色迷雾).
 - Fixed 奇迹棱镜棒 so its +50% damage only applies to Lucy's own
   Displacement-keyword cards, not enemy attacks.
+- Fixed 复制 to remember the Displacement keyword before it is consumed.
+- Auto Charge's replay copies now gain Exhaust, so they no longer duplicate
+  cards into the discard pile.
+- 集中一击 now counts Displacement entries this turn instead of layers.
 - Replaced the Displacement, Armed, Health Limit, and Temporary HP buff icons
   with transparent versions of the supplied desktop icons.
 - Added transparent buff icons for Overacceleration, Fishing, Anger, Copy,
