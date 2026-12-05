@@ -1,11 +1,9 @@
-using Godot;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
-using MegaCrit.Sts2.Core.Helpers;
-using MegaCrit.Sts2.Core.Localization;
-using MegaCrit.Sts2.Core.Nodes.CommonUi;
+using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Models.Monsters;
 using MyCharMod.MyCharModCode.Cards;
 using MyCharMod.MyCharModCode.Mechanics;
 
@@ -32,43 +30,27 @@ public class AdministratorPower : MyCharModPower
             return;
         }
 
-        var draw = await Ask(choiceContext);
-        if (draw)
+        var player = Owner.Player;
+        var combatState = Owner.CombatState;
+        if (player == null || combatState == null)
         {
-            await CardPileCmd.Draw(choiceContext, 2, Owner.Player!);
-        }
-        else
-        {
-            await PlayerCmd.GainEnergy(1, Owner.Player!);
-        }
-    }
-
-    private static async Task<bool> Ask(PlayerChoiceContext choiceContext)
-    {
-        var modal = NModalContainer.Instance;
-        var scene = ResourceLoader.Load<PackedScene>(
-            SceneHelper.GetScenePath("ui/vertical_popup"));
-
-        if (modal == null || scene == null)
-        {
-            return true;
+            return;
         }
 
-        var popup = scene.Instantiate<NVerticalPopup>();
-        var result = new TaskCompletionSource<bool>(
-            TaskCreationOptions.RunContinuationsAsynchronously);
+        var choices = new List<CardModel>
+        {
+            combatState.CreateCard(
+                ModelDb.Card<LucyAdministratorDraw>(), player),
+            combatState.CreateCard(
+                ModelDb.Card<LucyAdministratorEnergy>(), player),
+        };
 
-        popup.SetText(
-            new LocString("powers", "MYCHARMOD-ADMINISTRATOR_POWER.title"),
-            new LocString("powers", "MYCHARMOD-ADMINISTRATOR_POWER.choice"));
-        popup.InitYesButton(
-            new LocString("powers", "MYCHARMOD-ADMINISTRATOR_POWER.draw"),
-            _ => result.TrySetResult(true));
-        popup.InitNoButton(
-            new LocString("powers", "MYCHARMOD-ADMINISTRATOR_POWER.energy"),
-            _ => result.TrySetResult(false));
+        var selected = await CardSelectCmd.FromChooseACardScreen(
+            new BlockingPlayerChoiceContext(), choices, player);
 
-        modal.Add(popup);
-        return await result.Task;
+        if (selected is KnowledgeDemon.IChoosable choosable)
+        {
+            await choosable.OnChosen();
+        }
     }
 }

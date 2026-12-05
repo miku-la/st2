@@ -174,5 +174,9 @@
   "MYCHARMOD-LUCY_SHOWDOWN.title": "Showdown",
   "MYCHARMOD-LUCY_SHOWDOWN.description": "Can only be played as your first card this turn. Exhaust your hand. {Chance:diff()}% chance to instantly kill a random enemy. Exhaust.",
   "MYCHARMOD-LUCY_ADMINISTRATOR_POWER.title": "The Administrator's Power",
-  "MYCHARMOD-LUCY_ADMINISTRATOR_POWER.description": "Whenever you play a card with a Displacement description, choose one: draw 2 cards, or gain 1 Energy."
+  "MYCHARMOD-LUCY_ADMINISTRATOR_POWER.description": "Whenever you play a card with a Displacement description, choose one: draw 2 cards, or gain 1 Energy.",
+  "MYCHARMOD-LUCY_ADMINISTRATOR_DRAW.title": "Draw 2 Cards",
+  "MYCHARMOD-LUCY_ADMINISTRATOR_DRAW.description": "Choose to draw 2 cards.",
+  "MYCHARMOD-LUCY_ADMINISTRATOR_ENERGY.title": "Gain 1 Energy",
+  "MYCHARMOD-LUCY_ADMINISTRATOR_ENERGY.description": "Choose to gain 1 Energy."
 }

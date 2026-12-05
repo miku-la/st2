@@ -168,7 +168,7 @@ Last updated: 2026-12-05
     混乱打击, 黄金黑桃A, 暗金黑桃A, 重复利用, 梭哈.
 - Implemented both ancient cards:
   - 深呼吸, 管理员的力量.
-- 管理员的力量 uses an `NVerticalPopup` with “抽 2 张牌” / “回复 1 点能量” buttons.
+- 管理员的力量 uses the game's choose-a-card screen (Knowledge Demon style) with “抽 2 张牌” / “回复 1 点能量” option cards.
 - Build/publish pass with 0 warnings and 0 errors; Mod loads normally.
 - Fixed Displacement keywords on status/non-Lucy cards through
   `DisplacementKeywordTriggerPower`, applied by the starter relic; its counter

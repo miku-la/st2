@@ -1,4 +1,4 @@
-﻿# Changelog
+# Changelog
 
 ## Unreleased
 
@@ -91,6 +91,8 @@
   cards and pink backing for other cards; changed the card frame tint to pink.
 - Restored 管理员的力量 to its original portrait proportions on a white
   background.
+- Changed 管理员的力量's choice prompt to the game's choose-a-card screen
+  (same mechanism as Knowledge Demon), with two selectable option cards.
 - Replaced the Displacement, Armed, Health Limit, and Temporary HP buff icons
   with transparent versions of the supplied desktop icons.
 - Added transparent buff icons for Overacceleration, Fishing, Anger, Copy,

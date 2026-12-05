@@ -174,5 +174,9 @@
   "MYCHARMOD-LUCY_SHOWDOWN.title": "梭哈",
   "MYCHARMOD-LUCY_SHOWDOWN.description": "本回合只能作为第一张牌使用。消耗你的所有手牌，有 {Chance:diff()}% 概率秒杀随机一名敌人。消耗。",
   "MYCHARMOD-LUCY_ADMINISTRATOR_POWER.title": "管理员的力量",
-  "MYCHARMOD-LUCY_ADMINISTRATOR_POWER.description": "每当你使用有“位移”描述的牌时，选择一项：抽 2 张牌，或回复 1 点能量。"
+  "MYCHARMOD-LUCY_ADMINISTRATOR_POWER.description": "每当你使用有“位移”描述的牌时，选择一项：抽 2 张牌，或回复 1 点能量。",
+  "MYCHARMOD-LUCY_ADMINISTRATOR_DRAW.title": "抽 2 张牌",
+  "MYCHARMOD-LUCY_ADMINISTRATOR_DRAW.description": "选择后抽 2 张牌。",
+  "MYCHARMOD-LUCY_ADMINISTRATOR_ENERGY.title": "回复 1 点能量",
+  "MYCHARMOD-LUCY_ADMINISTRATOR_ENERGY.description": "选择后回复 1 点能量。"
 }
