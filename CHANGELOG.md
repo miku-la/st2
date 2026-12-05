@@ -81,6 +81,9 @@
   lasts only for the turn it was played.
 - Replaced the Displacement, Armed, Health Limit, and Temporary HP buff icons
   with transparent versions of the supplied desktop icons.
+- Added transparent buff icons for Overacceleration, Fishing, Anger, Copy,
+  Scale Armor, Messiah Prototype, Miracle Prism Staff, Blood Mist, Prophecy
+  Form, Strategize, Battle Standard, and Auto Charge.
 
 ## Release format
 
