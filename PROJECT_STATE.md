@@ -84,6 +84,8 @@ Last updated: 2026-12-05
   - character-select button icon: official `Lucy.png`, composed to 600×900;
   - avatar: official Lucy dialogue-face head (`F_Lucy_0`), 128×128;
   - starting relic icon: Chrono Ark Gambler's Watch pocket-watch icon;
+  - buff icons: transparent Displacement/Armed/Health Limit/Temporary HP
+    icons generated from the desktop icon sources;
   - all character UI art is local-only and ignored by Git.
 
 ## Blue cards (2026-12-01)
