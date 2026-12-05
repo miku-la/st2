@@ -87,6 +87,8 @@
 - Added transparent buff icons for Small Camera, Break Limit, and Administrator
   Power. Still missing custom icons: Ink Barrier, Late Response, Reflect
   Damage, and a custom Temporary HP Protection icon.
+- Completed the buff icon set with transparent Ink Barrier, Late Response,
+  Reflect Damage, and Temporary HP Protection icons.
 
 ## Release format
 

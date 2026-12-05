@@ -87,8 +87,9 @@ Last updated: 2026-12-05
   - buff icons: transparent icons for Displacement, Armed, Health Limit,
     Temporary HP, Overacceleration, Fishing, Anger/Armed Lock, Copy, Scale
     Armor, Messiah Prototype, Miracle Prism Staff, Blood Mist, Prophecy Form,
-    Strategize, Battle Standard, Auto Charge, Small Camera, Break Limit, and
-    Administrator Power;
+    Strategize, Battle Standard, Auto Charge, Small Camera, Break Limit,
+    Administrator Power, Ink Barrier, Late Response, Reflect Damage, and
+    Temporary HP Protection;
   - all character UI art is local-only and ignored by Git.
 
 ## Blue cards (2026-12-01)
@@ -142,10 +143,7 @@ Last updated: 2026-12-05
 
 ## Known issues
 
-- Missing custom buff icons: `InkBarrierPower` (墨水保护罩),
-  `LateResponsePower` (迟来的应对), and `ReflectDamagePower`
-  (黑色荆棘铠甲). `TemporaryHpProtectionPower` still uses a generic
-  placeholder icon.
+- No buff icons are currently missing.
 
 - `AliceDefectCard.PortraitPatch.TryReplacePortrait` throws
   `ObjectDisposedException` from `NCard.UpdateVisuals` / `NCardGrid.InitGrid`.
