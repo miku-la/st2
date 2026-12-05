@@ -27,6 +27,26 @@ public static class LucyDisplacement
     public static int GetAmount(CardModel card) =>
         LucyKeywords.DisplacementAmount[card];
 
+    /// <summary>
+    /// Returns the saved amount, or infers it from the visible keyword for
+    /// cards whose keyword was defined canonically.
+    /// </summary>
+    public static int GetAmountOrKeyword(CardModel card)
+    {
+        var amount = GetAmount(card);
+        if (amount > 0)
+        {
+            return amount;
+        }
+
+        if (card.Keywords.Contains(LucyKeywords.Displacement2))
+        {
+            return 2;
+        }
+
+        return card.Keywords.Contains(LucyKeywords.Displacement1) ? 1 : 0;
+    }
+
     public static bool HasDisplacement(CardModel card) =>
         GetAmount(card) > 0
         || card.Keywords.Contains(LucyKeywords.Displacement1)

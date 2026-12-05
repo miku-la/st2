@@ -247,7 +247,7 @@ public class AutoChargePower : MyCharModPower
             _played.Add(new PlayedCard(
                 cardPlay.Card.CanonicalInstance,
                 cardPlay.Card.CurrentUpgradeLevel,
-                LucyDisplacement.GetAmount(cardPlay.Card)));
+                LucyDisplacement.GetAmountOrKeyword(cardPlay.Card)));
         }
 
         return Task.CompletedTask;

@@ -41,11 +41,11 @@ public class CopyPower : MyCharModPower
     {
         if (cardPlay.Card.Owner == Owner.Player
             && cardPlay.Card is not LucyCopy
-            && LucyDisplacement.MentionsDisplacement(cardPlay.Card))
+            && LucyDisplacement.HasDisplacement(cardPlay.Card))
         {
             _pending.Add(new PendingCard(
                 cardPlay.Card,
-                LucyDisplacement.GetAmount(cardPlay.Card)));
+                LucyDisplacement.GetAmountOrKeyword(cardPlay.Card)));
         }
 
         return Task.CompletedTask;

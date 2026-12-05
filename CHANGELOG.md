@@ -104,7 +104,9 @@
   art (notably 血色迷雾).
 - Fixed 奇迹棱镜棒 so its +50% damage only applies to Lucy's own
   Displacement-keyword cards, not enemy attacks.
-- Fixed 复制 to remember the Displacement keyword before it is consumed.
+- Fixed 复制 to remember the Displacement keyword before it is consumed and to
+  copy only cards with the actual keyword, not cards that merely mention
+  Displacement in their text.
 - Auto Charge's replay copies now gain Exhaust, so they no longer duplicate
   cards into the discard pile.
 - 集中一击 now counts Displacement entries this turn instead of layers.
