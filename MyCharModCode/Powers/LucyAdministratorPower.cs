@@ -15,17 +15,36 @@ namespace MyCharMod.MyCharModCode.Powers;
 /// </summary>
 public class AdministratorPower : MyCharModPower
 {
+    private readonly HashSet<CardModel> _displacementCards = [];
+
     public override PowerType Type => PowerType.Buff;
 
     public override PowerStackType StackType => PowerStackType.Single;
+
+    public override Task BeforeCardPlayed(CardPlay cardPlay)
+    {
+        // LucyCard consumes its Displacement keyword before AfterCardPlayed,
+        // so remember it at the start of the play.
+        if (cardPlay.Card.Owner == Owner.Player
+            && cardPlay.Card is not LucyAdministratorPower
+            && LucyDisplacement.HasDisplacement(cardPlay.Card))
+        {
+            _displacementCards.Add(cardPlay.Card);
+        }
+
+        return Task.CompletedTask;
+    }
 
     public override async Task AfterCardPlayed(
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
+        var hasDisplacement = _displacementCards.Remove(cardPlay.Card)
+            || LucyDisplacement.MentionsDisplacement(cardPlay.Card);
+
         if (cardPlay.Card.Owner != Owner.Player
             || cardPlay.Card is LucyAdministratorPower
-            || !LucyDisplacement.MentionsDisplacement(cardPlay.Card))
+            || !hasDisplacement)
         {
             return;
         }

@@ -93,6 +93,8 @@
   background.
 - Changed 管理员的力量's choice prompt to the game's choose-a-card screen
   (same mechanism as Knowledge Demon), with two selectable option cards.
+- Fixed 管理员的力量 so cards that only carry a Displacement keyword also
+  trigger; the keyword is remembered before `LucyCard` consumes it.
 - Replaced the Displacement, Armed, Health Limit, and Temporary HP buff icons
   with transparent versions of the supplied desktop icons.
 - Added transparent buff icons for Overacceleration, Fishing, Anger, Copy,
