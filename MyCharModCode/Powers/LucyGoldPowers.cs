@@ -79,7 +79,7 @@ public class PrismPower : MyCharModPower
             || cardSource.Owner != Owner.Player
             || !LucyDisplacement.HasDisplacement(cardSource))
         {
-            return amount;
+            return 1m;
         }
 
         return 1.5m;

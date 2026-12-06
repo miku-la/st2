@@ -120,7 +120,8 @@
 - Restricted 奇迹棱镜棒's damage bonus to actual `LucyCard` sources so enemy
   attacks can no longer receive it.
 - Corrected the prism damage hook to return a 1.5× multiplier instead of a
-  multiplied damage value, which was causing runaway damage.
+  multiplied damage value, which was causing runaway damage; non-qualifying
+  damage now returns 1× instead of the damage amount, matching 磨砺.
 - Added Orobas's upgraded starter relic 露西的项链+, which gives 3 random
   draw-pile cards Displacement 1 at combat start; its icon is the most ornate
   official Lucy necklace variant.
