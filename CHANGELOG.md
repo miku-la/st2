@@ -1,4 +1,4 @@
-# Changelog
+﻿# Changelog
 
 ## Unreleased
 
@@ -122,7 +122,7 @@
 - Corrected the prism damage hook to return a 1.5× multiplier instead of a
   multiplied damage value, which was causing runaway damage; non-qualifying
   damage now returns 1× instead of the damage amount, matching 磨砺.
-- 被遗忘的王之剑 now counts Weapon/Armor cards in all combat piles, not only
+- 被遗忘的王之剑 now counts Weapon/Armor cards in the player deck, not only
   the hand, and displays its current attack count in parentheses.
 - Fixed the Kings Sword description variable so it shows the numeric attack
   count instead of `Damage:diff()`. 
@@ -158,6 +158,7 @@ v0.1.0
 v0.1.1
 v0.2.0
 ```
+
 
 
 

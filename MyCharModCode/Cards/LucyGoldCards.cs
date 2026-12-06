@@ -220,8 +220,8 @@ public class LucyKingsSword : LucyCard
 
     private int CountWeaponOrArmorCards()
     {
-        var allCards = Owner?.PlayerCombatState?.AllCards;
-        return allCards?.Count(card =>
+        var deck = Owner?.Deck.Cards;
+        return deck?.Count(card =>
             card.Tags.Contains(LucyTags.Weapon)
             || card.Tags.Contains(LucyTags.Armor)) ?? 0;
     }
