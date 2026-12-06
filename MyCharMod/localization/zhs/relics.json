@@ -1,5 +1,8 @@
 {
   "MYCHARMOD-LUCY_NECKLACE.title": "露西的项链",
   "MYCHARMOD-LUCY_NECKLACE.description": "战斗开始时，为抽牌堆中随机一张没有“位移”词条的牌添加“位移1”。",
-  "MYCHARMOD-LUCY_NECKLACE.flavor": "露西一直戴着的项链，吊坠里藏着她不愿忘记的记忆。"
+  "MYCHARMOD-LUCY_NECKLACE.flavor": "露西一直戴着的项链，吊坠里藏着她不愿忘记的记忆。",
+  "MYCHARMOD-LUCY_NECKLACE_UPGRADED.title": "露西的项链+",
+  "MYCHARMOD-LUCY_NECKLACE_UPGRADED.description": "战斗开始时，为抽牌堆中随机 3 张没有“位移”词条的牌添加“位移1”。",
+  "MYCHARMOD-LUCY_NECKLACE_UPGRADED.flavor": "经过欧洛巴斯祝福的项链，吊坠中的光芒更加明亮。"
 }

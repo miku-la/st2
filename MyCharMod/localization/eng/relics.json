@@ -1,5 +1,8 @@
 {
   "MYCHARMOD-LUCY_NECKLACE.title": "Lucy's Necklace",
   "MYCHARMOD-LUCY_NECKLACE.description": "At the start of combat, give a random card in your draw pile Displacement 1.",
-  "MYCHARMOD-LUCY_NECKLACE.flavor": "The necklace Lucy always wears; its pendant holds a memory she refuses to forget."
+  "MYCHARMOD-LUCY_NECKLACE.flavor": "The necklace Lucy always wears; its pendant holds a memory she refuses to forget.",
+  "MYCHARMOD-LUCY_NECKLACE_UPGRADED.title": "Lucy's Necklace+",
+  "MYCHARMOD-LUCY_NECKLACE_UPGRADED.description": "At the start of combat, give 3 random cards in your draw pile without Displacement Displacement 1.",
+  "MYCHARMOD-LUCY_NECKLACE_UPGRADED.flavor": "A necklace blessed by Orobas; the pendant shines brighter."
 }

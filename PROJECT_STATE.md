@@ -18,6 +18,7 @@ Last updated: 2026-12-05
 - Starting deck: 4 `MyCharModStrike`, 4 `MyCharModDefend`,
   `LucyDisplacementStrike`, and `LucyAcceleration`.
 - Starting relic: `LucyNecklace` ("露西的项链"), using the Chrono Ark necklace icon.
+- Orobas upgrade: `LucyNecklaceUpgraded` ("露西的项链+") gives 3 random draw-pile cards Displacement 1; it is offered through a Touch of Orobas patch.
 - Build/publish pass; the game loads MyCharMod and the card library renders all
   new cards without localization formatting errors.
 - User confirmed in combat that Displacement, hover tips, and the new

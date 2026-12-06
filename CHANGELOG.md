@@ -119,6 +119,11 @@
   gold and bold.
 - Restricted 奇迹棱镜棒's damage bonus to actual `LucyCard` sources so enemy
   attacks can no longer receive it.
+- Corrected the prism damage hook to return a 1.5× multiplier instead of a
+  multiplied damage value, which was causing runaway damage.
+- Added Orobas's upgraded starter relic 露西的项链+, which gives 3 random
+  draw-pile cards Displacement 1 at combat start; its icon is the most ornate
+  official Lucy necklace variant.
 - 集中一击 now reads a per-turn global Displacement-entry counter, including
   entries that happened before the card was drawn.
 - Hid the Unfinished Phantom Sword and 管理员的力量 choice cards from the card

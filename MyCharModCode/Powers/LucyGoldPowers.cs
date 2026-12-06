@@ -82,7 +82,7 @@ public class PrismPower : MyCharModPower
             return amount;
         }
 
-        return amount * 1.5m;
+        return 1.5m;
     }
 }
 

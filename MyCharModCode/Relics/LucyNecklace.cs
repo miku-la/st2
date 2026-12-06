@@ -17,6 +17,8 @@ public class LucyNecklace : MyCharModRelic
 
     public override RelicRarity Rarity => RelicRarity.Starter;
 
+    protected virtual int CardsToDisplace => 1;
+
     public override Task BeforeCombatStart()
     {
         _pending = !TryApply();
@@ -73,14 +75,28 @@ public class LucyNecklace : MyCharModRelic
             return true;
         }
 
-        var card = Owner.RunState.Rng.CombatCardSelection.NextItem(candidates);
-        if (card == null)
+        for (var i = 0; i < CardsToDisplace && candidates.Count > 0; i++)
         {
-            return false;
+            var card = Owner.RunState.Rng.CombatCardSelection.NextItem(candidates);
+            if (card == null)
+            {
+                return false;
+            }
+
+            LucyDisplacement.AddToCard(card, 1);
+            candidates.Remove(card);
         }
 
-        LucyDisplacement.AddToCard(card, 1);
         return true;
     }
+}
+
+/// <summary>
+/// Orobas-upgraded starter relic: give three random draw-pile cards
+/// Displacement 1.
+/// </summary>
+public class LucyNecklaceUpgraded : LucyNecklace
+{
+    protected override int CardsToDisplace => 3;
 }
 
