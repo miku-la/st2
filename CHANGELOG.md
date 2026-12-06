@@ -124,6 +124,9 @@
   damage now returns 1× instead of the damage amount, matching 磨砺.
 - 被遗忘的王之剑 now counts Weapon/Armor cards in all combat piles, not only
   the hand, and displays its current attack count in parentheses.
+- Fixed the Kings Sword description variable so it shows the numeric attack
+  count instead of `Damage:diff()`. 
+
 - Added attack-count parentheses to 集中一击, 恶魔猎人, 双管散弹枪, and
   贝斯拉德.
 - Added Orobas's upgraded starter relic 露西的项链+, which gives 3 random

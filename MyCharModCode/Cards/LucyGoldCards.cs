@@ -228,7 +228,7 @@ public class LucyKingsSword : LucyCard
 
     protected override void AddExtraArgsToDescription(LocString description)
     {
-        description.Add("Hits", 1 + CountWeaponOrArmorCards());
+        DynamicVars["Hits"].BaseValue = 1 + CountWeaponOrArmorCards();
     }
 
     protected override async Task OnPlayInternal(
