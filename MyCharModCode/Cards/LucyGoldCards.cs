@@ -3,6 +3,7 @@ using MegaCrit.Sts2.Core.CardSelection;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Powers;
@@ -215,7 +216,20 @@ public class LucyKingsSword : LucyCard
     protected override HashSet<CardTag> CanonicalTags => [LucyTags.Weapon];
 
     protected override IEnumerable<DynamicVar> CanonicalVars =>
-        [new DamageVar(8, ValueProp.Move)];
+        [new DamageVar(8, ValueProp.Move), new DynamicVar("Hits", 1)];
+
+    private int CountWeaponOrArmorCards()
+    {
+        var allCards = Owner?.PlayerCombatState?.AllCards;
+        return allCards?.Count(card =>
+            card.Tags.Contains(LucyTags.Weapon)
+            || card.Tags.Contains(LucyTags.Armor)) ?? 0;
+    }
+
+    protected override void AddExtraArgsToDescription(LocString description)
+    {
+        description.Add("Hits", 1 + CountWeaponOrArmorCards());
+    }
 
     protected override async Task OnPlayInternal(
         PlayerChoiceContext choiceContext,
@@ -228,8 +242,7 @@ public class LucyKingsSword : LucyCard
         }
 
         var bonus = await ConsumeArmedForDamage();
-        var count = Owner.PlayerCombatState!.Hand.Cards.Count(card =>
-            card.Tags.Contains(LucyTags.Weapon) || card.Tags.Contains(LucyTags.Armor));
+        var count = CountWeaponOrArmorCards();
 
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue + bonus)
             .WithHitCount(1 + count)
