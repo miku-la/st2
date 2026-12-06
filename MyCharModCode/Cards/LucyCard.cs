@@ -18,8 +18,9 @@ public abstract class LucyCard(
     int cost,
     CardType type,
     CardRarity rarity,
-    TargetType target)
-    : MyCharModCard(cost, type, rarity, target)
+    TargetType target,
+    bool showInCardLibrary = true)
+    : MyCharModCard(cost, type, rarity, target, showInCardLibrary)
 {
     protected bool IsWeapon => CanonicalTags.Contains(LucyTags.Weapon);
 

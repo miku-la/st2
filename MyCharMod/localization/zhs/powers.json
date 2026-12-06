@@ -79,5 +79,8 @@
   "MYCHARMOD-ADMINISTRATOR_POWER.energy": "回复 1 点能量",
   "MYCHARMOD-DISPLACEMENT_KEYWORD_TRIGGER_POWER.title": "位移触发",
   "MYCHARMOD-DISPLACEMENT_KEYWORD_TRIGGER_POWER.description": "使状态牌等非露西卡牌上的“[gold][font_size=22][b]位移[/b][/font_size][/gold]”词条正常生效。",
-  "MYCHARMOD-DISPLACEMENT_KEYWORD_TRIGGER_POWER.smartDescription": "使状态牌上的[gold][font_size=22][b]位移[/b][/font_size][/gold]词条生效。"
+  "MYCHARMOD-DISPLACEMENT_KEYWORD_TRIGGER_POWER.smartDescription": "使状态牌上的[gold][font_size=22][b]位移[/b][/font_size][/gold]词条生效。",
+  "MYCHARMOD-TURN_DISPLACEMENT_ENTRY_COUNTER_POWER.title": "本回合位移次数",
+  "MYCHARMOD-TURN_DISPLACEMENT_ENTRY_COUNTER_POWER.description": "记录本回合进入“位移”状态的次数。",
+  "MYCHARMOD-TURN_DISPLACEMENT_ENTRY_COUNTER_POWER.smartDescription": "记录本回合的位移次数。"
 }

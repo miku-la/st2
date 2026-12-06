@@ -117,6 +117,12 @@
 - Fixed highlighted hover-tip terms shrinking because the hover-tip label's
   bold font size is smaller; they now use the normal 22px size while staying
   gold and bold.
+- Restricted 奇迹棱镜棒's damage bonus to actual `LucyCard` sources so enemy
+  attacks can no longer receive it.
+- 集中一击 now reads a per-turn global Displacement-entry counter, including
+  entries that happened before the card was drawn.
+- Hid the Unfinished Phantom Sword and 管理员的力量 choice cards from the card
+  library and generic card/potion generation.
 - Replaced the Displacement, Armed, Health Limit, and Temporary HP buff icons
   with transparent versions of the supplied desktop icons.
 - Added transparent buff icons for Overacceleration, Fishing, Anger, Copy,

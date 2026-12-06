@@ -1,4 +1,4 @@
-﻿using BaseLib.Abstracts;
+using BaseLib.Abstracts;
 using BaseLib.Extensions;
 using BaseLib.Utils;
 using MyCharMod.MyCharModCode.Character;
@@ -14,8 +14,13 @@ namespace MyCharMod.MyCharModCode.Cards;
 /// You can also just create the class manually; just make sure to inherit from this class.
 /// </summary>
 [Pool(typeof(MyCharModCardPool))]
-public abstract class MyCharModCard(int cost, CardType type, CardRarity rarity, TargetType target) :
-    CustomCardModel(cost, type, rarity, target)
+public abstract class MyCharModCard(
+    int cost,
+    CardType type,
+    CardRarity rarity,
+    TargetType target,
+    bool showInCardLibrary = true) :
+    CustomCardModel(cost, type, rarity, target, showInCardLibrary)
 {
     //Image size:
     //Normal art: 1000x760 (Using 500x380 should also work, it will simply be scaled.)

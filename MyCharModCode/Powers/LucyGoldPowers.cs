@@ -74,6 +74,7 @@ public class PrismPower : MyCharModPower
         CardPlay? cardPlay)
     {
         if (cardSource == null
+            || cardSource is not LucyCard
             || dealer != Owner
             || cardSource.Owner != Owner.Player
             || !LucyDisplacement.HasDisplacement(cardSource))
@@ -216,6 +217,30 @@ public class SpadeLockPower : MyCharModPower
         {
             GoldLocked = false;
             DarkLocked = false;
+        }
+
+        return Task.CompletedTask;
+    }
+}
+
+/// <summary>Counts Displacement entries this turn for 集中一击.</summary>
+public class TurnDisplacementEntryCounterPower : MyCharModPower
+{
+    public int Entries { get; set; }
+
+    public override PowerType Type => PowerType.Buff;
+
+    public override PowerStackType StackType => PowerStackType.Single;
+
+    protected override bool IsVisibleInternal => false;
+
+    public override Task AfterPlayerTurnStart(
+        PlayerChoiceContext choiceContext,
+        Player player)
+    {
+        if (player == Owner.Player)
+        {
+            Entries = 0;
         }
 
         return Task.CompletedTask;

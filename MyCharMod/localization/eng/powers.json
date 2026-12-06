@@ -79,5 +79,8 @@
   "MYCHARMOD-ADMINISTRATOR_POWER.energy": "Gain 1 Energy",
   "MYCHARMOD-DISPLACEMENT_KEYWORD_TRIGGER_POWER.title": "Displacement Trigger",
   "MYCHARMOD-DISPLACEMENT_KEYWORD_TRIGGER_POWER.description": "Resolves [gold][font_size=22][b]Displacement[/b][/font_size][/gold] keywords on status and other non-Lucy cards.",
-  "MYCHARMOD-DISPLACEMENT_KEYWORD_TRIGGER_POWER.smartDescription": "Resolves [gold][font_size=22][b]Displacement[/b][/font_size][/gold] on status cards."
+  "MYCHARMOD-DISPLACEMENT_KEYWORD_TRIGGER_POWER.smartDescription": "Resolves [gold][font_size=22][b]Displacement[/b][/font_size][/gold] on status cards.",
+  "MYCHARMOD-TURN_DISPLACEMENT_ENTRY_COUNTER_POWER.title": "Displacement Entries This Turn",
+  "MYCHARMOD-TURN_DISPLACEMENT_ENTRY_COUNTER_POWER.description": "Counts how many times you entered Displacement this turn.",
+  "MYCHARMOD-TURN_DISPLACEMENT_ENTRY_COUNTER_POWER.smartDescription": "Counts this turn's Displacement entries."
 }

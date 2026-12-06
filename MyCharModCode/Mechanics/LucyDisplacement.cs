@@ -139,6 +139,12 @@ public static class LucyDisplacement
                 choiceContext, owner, 1, owner, source);
         }
 
+        var turnCounter = owner.GetPower<TurnDisplacementEntryCounterPower>();
+        if (turnCounter != null)
+        {
+            turnCounter.Entries++;
+        }
+
         if (StateEntered == null)
         {
             return;

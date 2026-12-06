@@ -19,9 +19,13 @@ namespace MyCharMod.MyCharModCode.Cards;
 public class LucyUnfinishedPhantomSword : LucyCard
 {
     public LucyUnfinishedPhantomSword()
-        : base(1, CardType.Attack, CardRarity.Token, TargetType.AnyEnemy)
+        : base(1, CardType.Attack, CardRarity.Token, TargetType.AnyEnemy, false)
     {
     }
+
+    public override bool CanBeGeneratedInCombat => false;
+
+    public override bool CanBeGeneratedByModifiers => false;
 
     public override string CustomPortraitPath =>
         $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".BigCardImagePath();

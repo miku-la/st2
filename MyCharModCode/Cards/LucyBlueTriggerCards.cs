@@ -1,4 +1,4 @@
-﻿using BaseLib.Utils;
+using BaseLib.Utils;
 using MegaCrit.Sts2.Core.CardSelection;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -156,9 +156,6 @@ public class LucyVaserald : LucyCard
 [Pool(typeof(MyCharMod.MyCharModCode.Character.MyCharModCardPool))]
 public class LucyFocusedStrike : LucyCard
 {
-    private bool _subscribed;
-    private int _entriesThisTurn;
-
     public LucyFocusedStrike()
         : base(1, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy)
     {
@@ -167,65 +164,15 @@ public class LucyFocusedStrike : LucyCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new DamageVar(7, ValueProp.Move), new DynamicVar("Attacks", 1)];
 
-    public override Task AfterCardEnteredCombat(CardModel card)
-    {
-        if (card == this && !_subscribed)
-        {
-            LucyDisplacement.StateEntered += OnDisplacementEntered;
-            _subscribed = true;
-        }
-
-        return Task.CompletedTask;
-    }
-
-    public override Task BeforeCardRemoved(CardModel card)
-    {
-        if (card == this && _subscribed)
-        {
-            LucyDisplacement.StateEntered -= OnDisplacementEntered;
-            _subscribed = false;
-        }
-
-        return Task.CompletedTask;
-    }
-
-    public override Task AfterCombatEnd(CombatRoom room)
-    {
-        if (_subscribed)
-        {
-            LucyDisplacement.StateEntered -= OnDisplacementEntered;
-            _subscribed = false;
-        }
-
-        return Task.CompletedTask;
-    }
-
     public override Task AfterPlayerTurnStart(
         PlayerChoiceContext choiceContext,
         Player player)
     {
         if (player == Owner)
         {
-            _entriesThisTurn = 0;
             DynamicVars["Attacks"].BaseValue = 1;
         }
 
-        return Task.CompletedTask;
-    }
-
-    private Task OnDisplacementEntered(
-        PlayerChoiceContext choiceContext,
-        Creature owner,
-        int amount,
-        CardModel source)
-    {
-        if (Owner == null || owner != Owner.Creature)
-        {
-            return Task.CompletedTask;
-        }
-
-        _entriesThisTurn += 1;
-        DynamicVars["Attacks"].BaseValue = 1 + _entriesThisTurn;
         return Task.CompletedTask;
     }
 
@@ -239,8 +186,13 @@ public class LucyFocusedStrike : LucyCard
             return;
         }
 
+        var entries = Owner.Creature
+            .GetPower<TurnDisplacementEntryCounterPower>()?.Entries ?? 0;
+        var attacks = 1 + entries;
+        DynamicVars["Attacks"].BaseValue = attacks;
+
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
-            .WithHitCount(1 + _entriesThisTurn)
+            .WithHitCount(attacks)
             .FromCard(this, cardPlay)
             .Targeting(target)
             .Execute(choiceContext);

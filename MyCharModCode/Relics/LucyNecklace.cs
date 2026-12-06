@@ -1,4 +1,4 @@
-﻿using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Relics;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
@@ -41,6 +41,12 @@ public class LucyNecklace : MyCharModRelic
         if (!player.Creature.HasPower<DisplacementKeywordTriggerPower>())
         {
             await PowerCmd.Apply<DisplacementKeywordTriggerPower>(
+                choiceContext, player.Creature, 1, player.Creature, null);
+        }
+
+        if (!player.Creature.HasPower<TurnDisplacementEntryCounterPower>())
+        {
+            await PowerCmd.Apply<TurnDisplacementEntryCounterPower>(
                 choiceContext, player.Creature, 1, player.Creature, null);
         }
 

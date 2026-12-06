@@ -11,9 +11,13 @@ namespace MyCharMod.MyCharModCode.Cards;
 public class LucyAdministratorDraw : LucyCard, KnowledgeDemon.IChoosable
 {
     public LucyAdministratorDraw()
-        : base(0, CardType.Skill, CardRarity.Token, TargetType.None)
+        : base(0, CardType.Skill, CardRarity.Token, TargetType.None, false)
     {
     }
+
+    public override bool CanBeGeneratedInCombat => false;
+
+    public override bool CanBeGeneratedByModifiers => false;
 
     public async Task OnChosen()
     {
@@ -33,9 +37,13 @@ public class LucyAdministratorDraw : LucyCard, KnowledgeDemon.IChoosable
 public class LucyAdministratorEnergy : LucyCard, KnowledgeDemon.IChoosable
 {
     public LucyAdministratorEnergy()
-        : base(0, CardType.Skill, CardRarity.Token, TargetType.None)
+        : base(0, CardType.Skill, CardRarity.Token, TargetType.None, false)
     {
     }
+
+    public override bool CanBeGeneratedInCombat => false;
+
+    public override bool CanBeGeneratedByModifiers => false;
 
     public async Task OnChosen()
     {
